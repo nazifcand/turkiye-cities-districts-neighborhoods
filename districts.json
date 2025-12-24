@@ -1,0 +1,4867 @@
+[
+  {
+    "id": "aff4e4b9-e7ef-41da-afbb-9692cee673fe",
+    "name": "Aladağ",
+    "cityId": "9cc75dac-977f-4a01-8087-e4116e70d806"
+  },
+  {
+    "id": "ad29bc15-4ae7-49da-828b-1b8bcfef09b6",
+    "name": "Ceyhan",
+    "cityId": "9cc75dac-977f-4a01-8087-e4116e70d806"
+  },
+  {
+    "id": "03d1c6a5-a5b8-4390-9458-bb9ba9fbd182",
+    "name": "Çukurova",
+    "cityId": "9cc75dac-977f-4a01-8087-e4116e70d806"
+  },
+  {
+    "id": "9ca34275-7dc5-4ed3-b87c-a543b5bef1f6",
+    "name": "Feke",
+    "cityId": "9cc75dac-977f-4a01-8087-e4116e70d806"
+  },
+  {
+    "id": "6ac9a60d-ded7-4e45-bf7c-4860a8ad6e31",
+    "name": "İmamoğlu",
+    "cityId": "9cc75dac-977f-4a01-8087-e4116e70d806"
+  },
+  {
+    "id": "3cd5e155-ff82-47e9-9f8d-b206c8ccc2df",
+    "name": "Karaisalı",
+    "cityId": "9cc75dac-977f-4a01-8087-e4116e70d806"
+  },
+  {
+    "id": "4a439a57-0b19-4aca-a4eb-094775abe3ea",
+    "name": "Karataş",
+    "cityId": "9cc75dac-977f-4a01-8087-e4116e70d806"
+  },
+  {
+    "id": "84bc6c14-9c86-4bbb-801c-6d602276b0a9",
+    "name": "Kozan",
+    "cityId": "9cc75dac-977f-4a01-8087-e4116e70d806"
+  },
+  {
+    "id": "b89b5e57-5a47-46f2-9ca0-6d4baf839cdb",
+    "name": "Pozantı",
+    "cityId": "9cc75dac-977f-4a01-8087-e4116e70d806"
+  },
+  {
+    "id": "0c44cea0-8bf5-452a-be93-f79c8e543569",
+    "name": "Saimbeyli",
+    "cityId": "9cc75dac-977f-4a01-8087-e4116e70d806"
+  },
+  {
+    "id": "6fb569f7-dbea-4695-b1f6-bd960d3ff8bf",
+    "name": "Sarıçam",
+    "cityId": "9cc75dac-977f-4a01-8087-e4116e70d806"
+  },
+  {
+    "id": "eeea07c9-6462-4682-bc81-3c5d26ea4585",
+    "name": "Seyhan",
+    "cityId": "9cc75dac-977f-4a01-8087-e4116e70d806"
+  },
+  {
+    "id": "51c04ea8-1bd5-4774-b2f3-98fb6ee1edc6",
+    "name": "Tufanbeyli",
+    "cityId": "9cc75dac-977f-4a01-8087-e4116e70d806"
+  },
+  {
+    "id": "343a6982-5d1d-4a15-8815-4fc8acf65a65",
+    "name": "Yumurtalık",
+    "cityId": "9cc75dac-977f-4a01-8087-e4116e70d806"
+  },
+  {
+    "id": "dd4ffe8e-3831-40fa-9218-c084a07dc06a",
+    "name": "Yüreğir",
+    "cityId": "9cc75dac-977f-4a01-8087-e4116e70d806"
+  },
+  {
+    "id": "0005e4c4-ee82-4d12-8abc-48d87043c5ed",
+    "name": "Besni",
+    "cityId": "cf6b150a-3cb9-49cc-856f-261ab84a4fc2"
+  },
+  {
+    "id": "49827ad8-ffd3-43a0-9609-083261756da0",
+    "name": "Çelikhan",
+    "cityId": "cf6b150a-3cb9-49cc-856f-261ab84a4fc2"
+  },
+  {
+    "id": "8bcc7d69-d742-42cb-bfe9-613a43330baf",
+    "name": "Gerger",
+    "cityId": "cf6b150a-3cb9-49cc-856f-261ab84a4fc2"
+  },
+  {
+    "id": "6d43efbc-3183-4f82-839e-6504ecad7015",
+    "name": "Gölbaşı",
+    "cityId": "cf6b150a-3cb9-49cc-856f-261ab84a4fc2"
+  },
+  {
+    "id": "4cd6b3c5-eecf-44e8-ac50-5750bbb292cc",
+    "name": "Kahta",
+    "cityId": "cf6b150a-3cb9-49cc-856f-261ab84a4fc2"
+  },
+  {
+    "id": "275b8b5c-1318-4e12-ad4c-52f6346cfaac",
+    "name": "Merkez",
+    "cityId": "cf6b150a-3cb9-49cc-856f-261ab84a4fc2"
+  },
+  {
+    "id": "6e2269e8-e7dc-4bd7-a57e-7251913f85ed",
+    "name": "Samsat",
+    "cityId": "cf6b150a-3cb9-49cc-856f-261ab84a4fc2"
+  },
+  {
+    "id": "6d4850d0-9345-49e8-b031-25f3ab6cb65b",
+    "name": "Sincik",
+    "cityId": "cf6b150a-3cb9-49cc-856f-261ab84a4fc2"
+  },
+  {
+    "id": "6ab36591-f748-4210-9c60-3ee2ddf6d147",
+    "name": "Tut",
+    "cityId": "cf6b150a-3cb9-49cc-856f-261ab84a4fc2"
+  },
+  {
+    "id": "2b20407a-ef6b-40e7-89f0-b9e256ef387f",
+    "name": "Başmakçı",
+    "cityId": "31cda2f2-632c-480b-a3ba-da3fa15f738b"
+  },
+  {
+    "id": "28b3dd25-8f31-4f45-bfd7-e4b5aa5ba0d9",
+    "name": "Bayat",
+    "cityId": "31cda2f2-632c-480b-a3ba-da3fa15f738b"
+  },
+  {
+    "id": "fc988d4d-5c89-49cf-b38f-e3afa61c6029",
+    "name": "Bolvadin",
+    "cityId": "31cda2f2-632c-480b-a3ba-da3fa15f738b"
+  },
+  {
+    "id": "a2239596-6df9-49a7-bc6f-02bb6b4257be",
+    "name": "Çay",
+    "cityId": "31cda2f2-632c-480b-a3ba-da3fa15f738b"
+  },
+  {
+    "id": "96eb7bf0-0626-44a1-af5a-bf5cbdfc5b3f",
+    "name": "Çobanlar",
+    "cityId": "31cda2f2-632c-480b-a3ba-da3fa15f738b"
+  },
+  {
+    "id": "70d246cd-ab30-4313-9911-07ee1cbc652e",
+    "name": "Dazkırı",
+    "cityId": "31cda2f2-632c-480b-a3ba-da3fa15f738b"
+  },
+  {
+    "id": "dd4b3e24-db99-4fb6-aff4-aba27691f344",
+    "name": "Dinar",
+    "cityId": "31cda2f2-632c-480b-a3ba-da3fa15f738b"
+  },
+  {
+    "id": "8ebb77c8-0f14-4602-a8be-92b7ea56cc9b",
+    "name": "Emirdağ",
+    "cityId": "31cda2f2-632c-480b-a3ba-da3fa15f738b"
+  },
+  {
+    "id": "b84d5fcf-9f90-42a5-9f0a-42bbdc824a30",
+    "name": "Evciler",
+    "cityId": "31cda2f2-632c-480b-a3ba-da3fa15f738b"
+  },
+  {
+    "id": "7251ed5f-6078-4b03-973a-af995714837e",
+    "name": "Hocalar",
+    "cityId": "31cda2f2-632c-480b-a3ba-da3fa15f738b"
+  },
+  {
+    "id": "4efb6ece-0368-40fc-9bf7-a2b25df8c70d",
+    "name": "İhsaniye",
+    "cityId": "31cda2f2-632c-480b-a3ba-da3fa15f738b"
+  },
+  {
+    "id": "558aa11a-97c0-4f60-a895-d514ba2246c1",
+    "name": "İscehisar",
+    "cityId": "31cda2f2-632c-480b-a3ba-da3fa15f738b"
+  },
+  {
+    "id": "b945f259-9bff-4369-80c1-e76afbbce01e",
+    "name": "Kızılören",
+    "cityId": "31cda2f2-632c-480b-a3ba-da3fa15f738b"
+  },
+  {
+    "id": "b2fa2f1a-739d-4a9b-94ee-caa82868c64d",
+    "name": "Merkez",
+    "cityId": "31cda2f2-632c-480b-a3ba-da3fa15f738b"
+  },
+  {
+    "id": "5beaca5e-08e0-43c7-98b8-8ec8f9284924",
+    "name": "Sandıklı",
+    "cityId": "31cda2f2-632c-480b-a3ba-da3fa15f738b"
+  },
+  {
+    "id": "f9993995-a75b-4463-bfa7-f91c68e702fa",
+    "name": "Sinanpaşa",
+    "cityId": "31cda2f2-632c-480b-a3ba-da3fa15f738b"
+  },
+  {
+    "id": "a9fb5c34-3d25-46fb-a4a2-4e4e5ad90b45",
+    "name": "Sultandağı",
+    "cityId": "31cda2f2-632c-480b-a3ba-da3fa15f738b"
+  },
+  {
+    "id": "15272735-8636-47b0-8add-071100e40f77",
+    "name": "Şuhut",
+    "cityId": "31cda2f2-632c-480b-a3ba-da3fa15f738b"
+  },
+  {
+    "id": "fe0d478e-ed5d-406b-bd29-0c129fe857bf",
+    "name": "Diyadin",
+    "cityId": "9ff24049-3b43-4c73-991d-19e1eb2e564c"
+  },
+  {
+    "id": "ef8b4d38-c763-4fef-9200-4ed873b320d4",
+    "name": "Doğubayazıt",
+    "cityId": "9ff24049-3b43-4c73-991d-19e1eb2e564c"
+  },
+  {
+    "id": "30f7d689-a144-42d4-9031-c122bf4878ec",
+    "name": "Eleşkirt",
+    "cityId": "9ff24049-3b43-4c73-991d-19e1eb2e564c"
+  },
+  {
+    "id": "f1e8de48-5040-45e7-b274-5129a3e9ca8c",
+    "name": "Hamur",
+    "cityId": "9ff24049-3b43-4c73-991d-19e1eb2e564c"
+  },
+  {
+    "id": "027d036d-2007-4528-b8cd-b429b8bb0ac5",
+    "name": "Merkez",
+    "cityId": "9ff24049-3b43-4c73-991d-19e1eb2e564c"
+  },
+  {
+    "id": "0732d3ea-b0be-44b0-9823-eac88f23cf65",
+    "name": "Patnos",
+    "cityId": "9ff24049-3b43-4c73-991d-19e1eb2e564c"
+  },
+  {
+    "id": "e57a9c7e-57fb-43e5-99f7-65c6bd85fca5",
+    "name": "Taşlıçay",
+    "cityId": "9ff24049-3b43-4c73-991d-19e1eb2e564c"
+  },
+  {
+    "id": "b715c9dc-9722-43ca-b60a-8b0c1da26bd7",
+    "name": "Tutak",
+    "cityId": "9ff24049-3b43-4c73-991d-19e1eb2e564c"
+  },
+  {
+    "id": "6144caef-e614-4482-af91-567d95bd7e07",
+    "name": "Ağaçören",
+    "cityId": "356b182c-d875-46f1-b6b2-0ab5d8c69e1a"
+  },
+  {
+    "id": "a9a6bf16-131c-46f3-839a-ea9abd08dc3e",
+    "name": "Eskil",
+    "cityId": "356b182c-d875-46f1-b6b2-0ab5d8c69e1a"
+  },
+  {
+    "id": "b4f42b33-ec88-4799-b6bd-f2ecc7a1f6ac",
+    "name": "Gülağaç",
+    "cityId": "356b182c-d875-46f1-b6b2-0ab5d8c69e1a"
+  },
+  {
+    "id": "92c5b9d7-0260-4544-975e-d6eeb3d2f155",
+    "name": "Güzelyurt",
+    "cityId": "356b182c-d875-46f1-b6b2-0ab5d8c69e1a"
+  },
+  {
+    "id": "7a482379-6f46-4b12-9eae-dcc635e3d2f0",
+    "name": "Merkez",
+    "cityId": "356b182c-d875-46f1-b6b2-0ab5d8c69e1a"
+  },
+  {
+    "id": "b2922e13-8047-4943-a385-f45920bbc3ce",
+    "name": "Ortaköy",
+    "cityId": "356b182c-d875-46f1-b6b2-0ab5d8c69e1a"
+  },
+  {
+    "id": "3f2bf6e4-054e-45e4-893a-09f12d84b626",
+    "name": "Sarıyahşi",
+    "cityId": "356b182c-d875-46f1-b6b2-0ab5d8c69e1a"
+  },
+  {
+    "id": "6cd068c7-8e6d-478e-b4f0-cac4adedb349",
+    "name": "Sultanhanı",
+    "cityId": "356b182c-d875-46f1-b6b2-0ab5d8c69e1a"
+  },
+  {
+    "id": "d1c97048-87c4-4bac-af1e-388dbd6b9ecb",
+    "name": "Göynücek",
+    "cityId": "e3908421-bbaa-4fda-835e-8cec29d5bf1d"
+  },
+  {
+    "id": "74ab6c0d-a501-4bea-8a0f-149fd3c8ce98",
+    "name": "Gümüşhacıköy",
+    "cityId": "e3908421-bbaa-4fda-835e-8cec29d5bf1d"
+  },
+  {
+    "id": "f8014573-c76e-4ca2-9eda-04c4d38cd6d8",
+    "name": "Hamamözü",
+    "cityId": "e3908421-bbaa-4fda-835e-8cec29d5bf1d"
+  },
+  {
+    "id": "bcf22bbd-10ef-4747-b96d-37e47e03f465",
+    "name": "Merkez",
+    "cityId": "e3908421-bbaa-4fda-835e-8cec29d5bf1d"
+  },
+  {
+    "id": "56e6938b-1de6-4cc0-9193-b5c8f213a248",
+    "name": "Merzifon",
+    "cityId": "e3908421-bbaa-4fda-835e-8cec29d5bf1d"
+  },
+  {
+    "id": "6f24d3a3-e763-47fa-87cb-37c77d1f551e",
+    "name": "Suluova",
+    "cityId": "e3908421-bbaa-4fda-835e-8cec29d5bf1d"
+  },
+  {
+    "id": "899c0b5a-5dbc-44df-8410-4297048ef37d",
+    "name": "Taşova",
+    "cityId": "e3908421-bbaa-4fda-835e-8cec29d5bf1d"
+  },
+  {
+    "id": "3da9da6e-2b06-4915-a25d-d65b8bdb822c",
+    "name": "Akyurt",
+    "cityId": "63a0ed87-b2cc-4957-885c-aec518190ad4"
+  },
+  {
+    "id": "a059e5ca-2c2a-4b17-bbd3-dbe2689c352d",
+    "name": "Altındağ",
+    "cityId": "63a0ed87-b2cc-4957-885c-aec518190ad4"
+  },
+  {
+    "id": "a96e337e-46bf-4373-9d37-11b1207d0e80",
+    "name": "Ayaş",
+    "cityId": "63a0ed87-b2cc-4957-885c-aec518190ad4"
+  },
+  {
+    "id": "863dfefe-a646-4009-b0c5-b2de75cdda95",
+    "name": "Bala",
+    "cityId": "63a0ed87-b2cc-4957-885c-aec518190ad4"
+  },
+  {
+    "id": "6ab0c1b3-43ff-4ebe-8e78-746363990921",
+    "name": "Beypazarı",
+    "cityId": "63a0ed87-b2cc-4957-885c-aec518190ad4"
+  },
+  {
+    "id": "b8e73c4a-3f31-42fa-8330-a863f23461c0",
+    "name": "Çamlıdere",
+    "cityId": "63a0ed87-b2cc-4957-885c-aec518190ad4"
+  },
+  {
+    "id": "d7e483ab-9cc6-4f2d-83df-d0697407c6ba",
+    "name": "Çankaya",
+    "cityId": "63a0ed87-b2cc-4957-885c-aec518190ad4"
+  },
+  {
+    "id": "29f560cf-9a88-418e-b663-c57774b88b05",
+    "name": "Çubuk",
+    "cityId": "63a0ed87-b2cc-4957-885c-aec518190ad4"
+  },
+  {
+    "id": "2500f8a3-3863-4bac-881b-a8aaaa9981a5",
+    "name": "Elmadağ",
+    "cityId": "63a0ed87-b2cc-4957-885c-aec518190ad4"
+  },
+  {
+    "id": "a922ea5c-694f-4298-b3b5-5d377d6fcecd",
+    "name": "Etimesgut",
+    "cityId": "63a0ed87-b2cc-4957-885c-aec518190ad4"
+  },
+  {
+    "id": "2eecde43-8c20-4100-b1f3-17b645bd5f48",
+    "name": "Evren",
+    "cityId": "63a0ed87-b2cc-4957-885c-aec518190ad4"
+  },
+  {
+    "id": "548ec397-6a7f-496f-8466-f259204022a8",
+    "name": "Gölbaşı",
+    "cityId": "63a0ed87-b2cc-4957-885c-aec518190ad4"
+  },
+  {
+    "id": "4f53defe-dbea-45bd-a528-7339621fc2e2",
+    "name": "Güdül",
+    "cityId": "63a0ed87-b2cc-4957-885c-aec518190ad4"
+  },
+  {
+    "id": "7d1ce1be-0e7c-478c-b4f5-0227d40f7948",
+    "name": "Haymana",
+    "cityId": "63a0ed87-b2cc-4957-885c-aec518190ad4"
+  },
+  {
+    "id": "267cb69f-9f68-452e-bd20-c7f753fef7bb",
+    "name": "Kahramankazan",
+    "cityId": "63a0ed87-b2cc-4957-885c-aec518190ad4"
+  },
+  {
+    "id": "48ed0f3f-b6c4-4dfe-a4c5-df2167373aca",
+    "name": "Kalecik",
+    "cityId": "63a0ed87-b2cc-4957-885c-aec518190ad4"
+  },
+  {
+    "id": "1c302a3e-33a2-4bdb-97dd-e2c005e905dc",
+    "name": "Keçiören",
+    "cityId": "63a0ed87-b2cc-4957-885c-aec518190ad4"
+  },
+  {
+    "id": "e8091dc6-6258-422e-be29-694bd26960ba",
+    "name": "Kızılcahamam",
+    "cityId": "63a0ed87-b2cc-4957-885c-aec518190ad4"
+  },
+  {
+    "id": "8926df81-3bd8-4fb3-8611-852b7f0dd876",
+    "name": "Mamak",
+    "cityId": "63a0ed87-b2cc-4957-885c-aec518190ad4"
+  },
+  {
+    "id": "3e8f9d96-1172-4032-a213-3a84a5132c74",
+    "name": "Nallıhan",
+    "cityId": "63a0ed87-b2cc-4957-885c-aec518190ad4"
+  },
+  {
+    "id": "1d88aa0d-1726-46aa-8ac1-47eb790fc823",
+    "name": "Polatlı",
+    "cityId": "63a0ed87-b2cc-4957-885c-aec518190ad4"
+  },
+  {
+    "id": "82cba390-d280-460e-a551-0ad5ee6566dd",
+    "name": "Pursaklar",
+    "cityId": "63a0ed87-b2cc-4957-885c-aec518190ad4"
+  },
+  {
+    "id": "91f40a08-247e-46e7-9584-3079fba16563",
+    "name": "Sincan",
+    "cityId": "63a0ed87-b2cc-4957-885c-aec518190ad4"
+  },
+  {
+    "id": "31d0ae28-304c-4579-904e-76501bafe3b3",
+    "name": "Şereflikoçhisar",
+    "cityId": "63a0ed87-b2cc-4957-885c-aec518190ad4"
+  },
+  {
+    "id": "202db5b1-82b4-4f0f-a487-290b4ae199d6",
+    "name": "Yenimahalle",
+    "cityId": "63a0ed87-b2cc-4957-885c-aec518190ad4"
+  },
+  {
+    "id": "4742d61e-0865-4095-871e-eccce025164a",
+    "name": "Akseki",
+    "cityId": "93dcfbe3-c5e2-469f-98b5-4e4c98e88c69"
+  },
+  {
+    "id": "01ab629d-df71-45f1-9d2e-3a3b7440f0a1",
+    "name": "Aksu",
+    "cityId": "93dcfbe3-c5e2-469f-98b5-4e4c98e88c69"
+  },
+  {
+    "id": "644f14e3-f831-45ad-af6c-af49d8e7d0e6",
+    "name": "Alanya",
+    "cityId": "93dcfbe3-c5e2-469f-98b5-4e4c98e88c69"
+  },
+  {
+    "id": "e65966b3-72b7-4257-8bda-df8d7b1809ae",
+    "name": "Demre",
+    "cityId": "93dcfbe3-c5e2-469f-98b5-4e4c98e88c69"
+  },
+  {
+    "id": "d533ab39-413c-4646-8cfa-90c6993d41b9",
+    "name": "Döşemealtı",
+    "cityId": "93dcfbe3-c5e2-469f-98b5-4e4c98e88c69"
+  },
+  {
+    "id": "66c4c6b8-5d00-435b-98d8-070496d832d6",
+    "name": "Elmalı",
+    "cityId": "93dcfbe3-c5e2-469f-98b5-4e4c98e88c69"
+  },
+  {
+    "id": "336349cd-81b6-4d11-87c3-2f9c5d1f11aa",
+    "name": "Finike",
+    "cityId": "93dcfbe3-c5e2-469f-98b5-4e4c98e88c69"
+  },
+  {
+    "id": "4d026f16-e827-4dd4-bd09-f6c5a895b1a9",
+    "name": "Gazipaşa",
+    "cityId": "93dcfbe3-c5e2-469f-98b5-4e4c98e88c69"
+  },
+  {
+    "id": "c30a6f5c-e9f2-4c12-8bbf-63de8f05ca80",
+    "name": "Gündoğmuş",
+    "cityId": "93dcfbe3-c5e2-469f-98b5-4e4c98e88c69"
+  },
+  {
+    "id": "d8c8767b-5a84-44e6-8915-7728d4eebf6a",
+    "name": "İbradı",
+    "cityId": "93dcfbe3-c5e2-469f-98b5-4e4c98e88c69"
+  },
+  {
+    "id": "c3a9143f-e500-4609-ad7d-8e2f120d3e28",
+    "name": "Kaş",
+    "cityId": "93dcfbe3-c5e2-469f-98b5-4e4c98e88c69"
+  },
+  {
+    "id": "7d7d2dce-a89f-4818-9a26-f8cf003b17ff",
+    "name": "Kemer",
+    "cityId": "93dcfbe3-c5e2-469f-98b5-4e4c98e88c69"
+  },
+  {
+    "id": "fa8b9f69-3362-4b5d-9d75-5800252c258b",
+    "name": "Kepez",
+    "cityId": "93dcfbe3-c5e2-469f-98b5-4e4c98e88c69"
+  },
+  {
+    "id": "ac793438-6b4a-4b4c-b434-306aadb522d4",
+    "name": "Konyaaltı",
+    "cityId": "93dcfbe3-c5e2-469f-98b5-4e4c98e88c69"
+  },
+  {
+    "id": "c7e14c17-ea45-4aad-a858-350f8e6b8120",
+    "name": "Korkuteli",
+    "cityId": "93dcfbe3-c5e2-469f-98b5-4e4c98e88c69"
+  },
+  {
+    "id": "f3d1c97f-3e9f-47d6-9af1-0114f6bac254",
+    "name": "Kumluca",
+    "cityId": "93dcfbe3-c5e2-469f-98b5-4e4c98e88c69"
+  },
+  {
+    "id": "063df3c9-abfe-43fd-9e3f-5028c2146649",
+    "name": "Manavgat",
+    "cityId": "93dcfbe3-c5e2-469f-98b5-4e4c98e88c69"
+  },
+  {
+    "id": "deeff6e1-20de-4ff8-8b3c-09536221ae05",
+    "name": "Muratpaşa",
+    "cityId": "93dcfbe3-c5e2-469f-98b5-4e4c98e88c69"
+  },
+  {
+    "id": "4a498640-8f30-4dee-964a-9031735bfe52",
+    "name": "Serik",
+    "cityId": "93dcfbe3-c5e2-469f-98b5-4e4c98e88c69"
+  },
+  {
+    "id": "5f18b3ef-1c10-4b18-a1fe-0f7b470611ec",
+    "name": "Çıldır",
+    "cityId": "4e820994-ca18-4757-b7ed-05d323c18040"
+  },
+  {
+    "id": "b6c0170d-1700-4c03-b76d-2605c30fe1be",
+    "name": "Damal",
+    "cityId": "4e820994-ca18-4757-b7ed-05d323c18040"
+  },
+  {
+    "id": "cb582941-db17-476a-af3e-1cab04e7868f",
+    "name": "Göle",
+    "cityId": "4e820994-ca18-4757-b7ed-05d323c18040"
+  },
+  {
+    "id": "d63c6660-c7f6-4f03-9c94-c52778ef1d22",
+    "name": "Hanak",
+    "cityId": "4e820994-ca18-4757-b7ed-05d323c18040"
+  },
+  {
+    "id": "54c2504b-08cc-43df-b912-92a995357fe1",
+    "name": "Merkez",
+    "cityId": "4e820994-ca18-4757-b7ed-05d323c18040"
+  },
+  {
+    "id": "c37bb0cc-5d4a-441c-8932-7fcd8a7a13be",
+    "name": "Posof",
+    "cityId": "4e820994-ca18-4757-b7ed-05d323c18040"
+  },
+  {
+    "id": "30fe538e-e449-4ae4-ba31-59ad03708d6d",
+    "name": "Ardanuç",
+    "cityId": "e50602be-f0ad-4f37-b1c7-5df916959f1d"
+  },
+  {
+    "id": "cbf73292-3b02-474e-989e-8f75d4c3f988",
+    "name": "Arhavi",
+    "cityId": "e50602be-f0ad-4f37-b1c7-5df916959f1d"
+  },
+  {
+    "id": "b53e38ef-0580-460d-a6eb-0d93a653d7fd",
+    "name": "Borçka",
+    "cityId": "e50602be-f0ad-4f37-b1c7-5df916959f1d"
+  },
+  {
+    "id": "50221a2a-b55d-4fd0-a481-964e94a8b04c",
+    "name": "Hopa",
+    "cityId": "e50602be-f0ad-4f37-b1c7-5df916959f1d"
+  },
+  {
+    "id": "4bec96a6-d312-40bd-8e78-9b48e1e87578",
+    "name": "Kemalpaşa",
+    "cityId": "e50602be-f0ad-4f37-b1c7-5df916959f1d"
+  },
+  {
+    "id": "504e895f-d721-4283-ac78-eee4cd046ce9",
+    "name": "Merkez",
+    "cityId": "e50602be-f0ad-4f37-b1c7-5df916959f1d"
+  },
+  {
+    "id": "059785cf-4f2b-4115-9d0e-adea25962255",
+    "name": "Murgul",
+    "cityId": "e50602be-f0ad-4f37-b1c7-5df916959f1d"
+  },
+  {
+    "id": "ea0f68e4-90e9-4460-b876-32f8e7c09880",
+    "name": "Şavşat",
+    "cityId": "e50602be-f0ad-4f37-b1c7-5df916959f1d"
+  },
+  {
+    "id": "b234d60e-18ab-44f4-ab06-51b1dbd674dc",
+    "name": "Yusufeli",
+    "cityId": "e50602be-f0ad-4f37-b1c7-5df916959f1d"
+  },
+  {
+    "id": "46ecb94e-a3d2-48ec-a5fc-ceddbe757cbc",
+    "name": "Bozdoğan",
+    "cityId": "4af06bdf-d077-4126-86c4-a30ad0a7f7a4"
+  },
+  {
+    "id": "585fc362-f2c0-4587-bf60-fe7219e8d91f",
+    "name": "Buharkent",
+    "cityId": "4af06bdf-d077-4126-86c4-a30ad0a7f7a4"
+  },
+  {
+    "id": "202a153c-9203-4ad8-b4f7-87581557a828",
+    "name": "Çine",
+    "cityId": "4af06bdf-d077-4126-86c4-a30ad0a7f7a4"
+  },
+  {
+    "id": "b526669f-fbe6-4223-b343-a9f0e7609974",
+    "name": "Didim",
+    "cityId": "4af06bdf-d077-4126-86c4-a30ad0a7f7a4"
+  },
+  {
+    "id": "36346b5b-f9d9-4c6e-884a-626376cf380f",
+    "name": "Efeler",
+    "cityId": "4af06bdf-d077-4126-86c4-a30ad0a7f7a4"
+  },
+  {
+    "id": "8e1ca7a3-e2ec-48e0-ad21-091ed4b77360",
+    "name": "Germencik",
+    "cityId": "4af06bdf-d077-4126-86c4-a30ad0a7f7a4"
+  },
+  {
+    "id": "d509d494-28cb-4da3-96b3-3dcb0c96a374",
+    "name": "İncirliova",
+    "cityId": "4af06bdf-d077-4126-86c4-a30ad0a7f7a4"
+  },
+  {
+    "id": "b0758684-d327-45b6-aee5-2962dc5667bc",
+    "name": "Karacasu",
+    "cityId": "4af06bdf-d077-4126-86c4-a30ad0a7f7a4"
+  },
+  {
+    "id": "3c9d5c43-cb7b-4e9e-9047-be731c9330bf",
+    "name": "Karpuzlu",
+    "cityId": "4af06bdf-d077-4126-86c4-a30ad0a7f7a4"
+  },
+  {
+    "id": "5a4bd8bc-13d4-4b22-8c70-a31e8ef8c3f0",
+    "name": "Koçarlı",
+    "cityId": "4af06bdf-d077-4126-86c4-a30ad0a7f7a4"
+  },
+  {
+    "id": "9939078d-22bb-4914-ab3a-81f0445f5ec4",
+    "name": "Köşk",
+    "cityId": "4af06bdf-d077-4126-86c4-a30ad0a7f7a4"
+  },
+  {
+    "id": "6518cc63-2210-433f-86c2-c2357bfc7473",
+    "name": "Kuşadası",
+    "cityId": "4af06bdf-d077-4126-86c4-a30ad0a7f7a4"
+  },
+  {
+    "id": "0834368f-6f02-4c63-a0f3-a5176c43b33e",
+    "name": "Kuyucak",
+    "cityId": "4af06bdf-d077-4126-86c4-a30ad0a7f7a4"
+  },
+  {
+    "id": "b4148fb7-6253-46ac-ad8d-0a5ca4e36952",
+    "name": "Nazilli",
+    "cityId": "4af06bdf-d077-4126-86c4-a30ad0a7f7a4"
+  },
+  {
+    "id": "af80b941-2b34-4bb9-9c29-297055fc8965",
+    "name": "Söke",
+    "cityId": "4af06bdf-d077-4126-86c4-a30ad0a7f7a4"
+  },
+  {
+    "id": "17c5ee47-98a7-4eae-aa02-0f5e9e1096f7",
+    "name": "Sultanhisar",
+    "cityId": "4af06bdf-d077-4126-86c4-a30ad0a7f7a4"
+  },
+  {
+    "id": "1be196ce-03ff-4a95-840b-aa07db9e922f",
+    "name": "Yenipazar",
+    "cityId": "4af06bdf-d077-4126-86c4-a30ad0a7f7a4"
+  },
+  {
+    "id": "8ec94d46-ba3b-4652-9325-6db64a7aea3a",
+    "name": "Altıeylül",
+    "cityId": "04b23187-9123-491f-8f94-feaeb2fa58d6"
+  },
+  {
+    "id": "ba1f2f95-4c35-40f6-b139-c4d08e23e9f7",
+    "name": "Ayvalık",
+    "cityId": "04b23187-9123-491f-8f94-feaeb2fa58d6"
+  },
+  {
+    "id": "a11860fd-5691-48d2-b913-aa3722249928",
+    "name": "Balya",
+    "cityId": "04b23187-9123-491f-8f94-feaeb2fa58d6"
+  },
+  {
+    "id": "6b1c1978-d0a7-4ca7-843f-b5e86b951ca3",
+    "name": "Bandırma",
+    "cityId": "04b23187-9123-491f-8f94-feaeb2fa58d6"
+  },
+  {
+    "id": "df9a0f9e-6d1a-43e1-b942-6485189b6310",
+    "name": "Bigadiç",
+    "cityId": "04b23187-9123-491f-8f94-feaeb2fa58d6"
+  },
+  {
+    "id": "d65ae0f6-1e4c-4f9d-be4a-0ba1900c3ddf",
+    "name": "Burhaniye",
+    "cityId": "04b23187-9123-491f-8f94-feaeb2fa58d6"
+  },
+  {
+    "id": "b051d6f5-5921-45f4-856c-3f91b159f0ae",
+    "name": "Dursunbey",
+    "cityId": "04b23187-9123-491f-8f94-feaeb2fa58d6"
+  },
+  {
+    "id": "780aa665-ad4c-499a-bb86-6c1903fc2eed",
+    "name": "Edremit",
+    "cityId": "04b23187-9123-491f-8f94-feaeb2fa58d6"
+  },
+  {
+    "id": "48d3cd14-950f-4118-9d3a-d64806f45a8b",
+    "name": "Erdek",
+    "cityId": "04b23187-9123-491f-8f94-feaeb2fa58d6"
+  },
+  {
+    "id": "e87ab379-2563-4520-a06a-a1024e1772a6",
+    "name": "Gömeç",
+    "cityId": "04b23187-9123-491f-8f94-feaeb2fa58d6"
+  },
+  {
+    "id": "4ab667de-430f-4e0f-b614-4f6041639b51",
+    "name": "Gönen",
+    "cityId": "04b23187-9123-491f-8f94-feaeb2fa58d6"
+  },
+  {
+    "id": "d0beebb0-915e-4477-97e7-ab664d196aad",
+    "name": "Havran",
+    "cityId": "04b23187-9123-491f-8f94-feaeb2fa58d6"
+  },
+  {
+    "id": "63378bff-7fe5-4660-ad11-3d230ec84241",
+    "name": "İvrindi",
+    "cityId": "04b23187-9123-491f-8f94-feaeb2fa58d6"
+  },
+  {
+    "id": "b3c3f9e3-cd88-4846-8801-c71bc8f135b2",
+    "name": "Karesi",
+    "cityId": "04b23187-9123-491f-8f94-feaeb2fa58d6"
+  },
+  {
+    "id": "8a743802-49f7-4689-a13d-c280ab98fe5b",
+    "name": "Kepsut",
+    "cityId": "04b23187-9123-491f-8f94-feaeb2fa58d6"
+  },
+  {
+    "id": "bc3e0e38-b882-4300-8622-3af6801c0fbd",
+    "name": "Manyas",
+    "cityId": "04b23187-9123-491f-8f94-feaeb2fa58d6"
+  },
+  {
+    "id": "ea0b7b64-c0ae-4d61-bf46-0b2e6cf2d458",
+    "name": "Marmara",
+    "cityId": "04b23187-9123-491f-8f94-feaeb2fa58d6"
+  },
+  {
+    "id": "dbcb3a83-6da7-4647-863c-5936885b0f59",
+    "name": "Savaştepe",
+    "cityId": "04b23187-9123-491f-8f94-feaeb2fa58d6"
+  },
+  {
+    "id": "5176218e-3a79-473c-8084-0ea8a7176775",
+    "name": "Sındırgı",
+    "cityId": "04b23187-9123-491f-8f94-feaeb2fa58d6"
+  },
+  {
+    "id": "8bab3be5-707b-439b-a1f4-537b5f397dce",
+    "name": "Susurluk",
+    "cityId": "04b23187-9123-491f-8f94-feaeb2fa58d6"
+  },
+  {
+    "id": "f100305f-a946-422c-92bf-86370e356cb7",
+    "name": "Amasra",
+    "cityId": "cc29c9b1-1246-4b76-9d5e-bb3f2db513ac"
+  },
+  {
+    "id": "f8c973a9-3064-4ead-9ca5-996541344317",
+    "name": "Kurucaşile",
+    "cityId": "cc29c9b1-1246-4b76-9d5e-bb3f2db513ac"
+  },
+  {
+    "id": "da9be278-1bc9-449b-8631-6a4ac0b34b4d",
+    "name": "Merkez",
+    "cityId": "cc29c9b1-1246-4b76-9d5e-bb3f2db513ac"
+  },
+  {
+    "id": "42acc58e-df36-4a3b-aa64-bdabd8ad3326",
+    "name": "Ulus",
+    "cityId": "cc29c9b1-1246-4b76-9d5e-bb3f2db513ac"
+  },
+  {
+    "id": "5c345a6e-ff93-4089-b1ca-916f06720606",
+    "name": "Beşiri",
+    "cityId": "070f7574-18dc-4578-ab93-aadb83e50657"
+  },
+  {
+    "id": "0d84673d-2a61-4a96-b780-2f26af3e784b",
+    "name": "Gercüş",
+    "cityId": "070f7574-18dc-4578-ab93-aadb83e50657"
+  },
+  {
+    "id": "880472cb-03e6-417a-aa40-888dfa3a9417",
+    "name": "Hasankeyf",
+    "cityId": "070f7574-18dc-4578-ab93-aadb83e50657"
+  },
+  {
+    "id": "0d9b6ebd-01d7-4af7-9acf-e188655cd04e",
+    "name": "Kozluk",
+    "cityId": "070f7574-18dc-4578-ab93-aadb83e50657"
+  },
+  {
+    "id": "0f161b3c-8452-4519-860e-cfaa8493914c",
+    "name": "Merkez",
+    "cityId": "070f7574-18dc-4578-ab93-aadb83e50657"
+  },
+  {
+    "id": "99fd92f3-33a4-488b-b98c-7ea402c7e81b",
+    "name": "Sason",
+    "cityId": "070f7574-18dc-4578-ab93-aadb83e50657"
+  },
+  {
+    "id": "49b16740-dde0-41c1-8966-98ab155419ae",
+    "name": "Aydıntepe",
+    "cityId": "89480c36-cf0f-4ae6-87cf-b14e4869c1e6"
+  },
+  {
+    "id": "221bf5a3-2791-4e5b-8c17-5ee7c22ffb58",
+    "name": "Demirözü",
+    "cityId": "89480c36-cf0f-4ae6-87cf-b14e4869c1e6"
+  },
+  {
+    "id": "e98c017f-5871-4ea3-8892-0860bd1b11fa",
+    "name": "Merkez",
+    "cityId": "89480c36-cf0f-4ae6-87cf-b14e4869c1e6"
+  },
+  {
+    "id": "d6108d52-e66b-46c3-9602-a17ed2af9103",
+    "name": "Bozüyük",
+    "cityId": "f28afe6a-7e97-42ec-b21a-7d8950f02658"
+  },
+  {
+    "id": "541de79f-10f0-49a6-8bde-229f8d87cc45",
+    "name": "Gölpazarı",
+    "cityId": "f28afe6a-7e97-42ec-b21a-7d8950f02658"
+  },
+  {
+    "id": "b73d17ba-a113-4610-bb59-648f14ae6b17",
+    "name": "İnhisar",
+    "cityId": "f28afe6a-7e97-42ec-b21a-7d8950f02658"
+  },
+  {
+    "id": "deef2fbe-b0ad-4870-a399-c208ce2fa0a2",
+    "name": "Merkez",
+    "cityId": "f28afe6a-7e97-42ec-b21a-7d8950f02658"
+  },
+  {
+    "id": "f0863798-d2d0-4c76-831e-ef84119bd8b3",
+    "name": "Osmaneli",
+    "cityId": "f28afe6a-7e97-42ec-b21a-7d8950f02658"
+  },
+  {
+    "id": "102ba165-2c74-4e15-87b6-1f3be75de9e7",
+    "name": "Pazaryeri",
+    "cityId": "f28afe6a-7e97-42ec-b21a-7d8950f02658"
+  },
+  {
+    "id": "cca464ae-5064-4fda-a072-7f57ed084041",
+    "name": "Söğüt",
+    "cityId": "f28afe6a-7e97-42ec-b21a-7d8950f02658"
+  },
+  {
+    "id": "6105a7fa-ceea-40c2-a2f7-13607f4588b1",
+    "name": "Yenipazar",
+    "cityId": "f28afe6a-7e97-42ec-b21a-7d8950f02658"
+  },
+  {
+    "id": "82bc1d50-36a4-46db-a56d-543322de1f1b",
+    "name": "Adaklı",
+    "cityId": "d59380ad-3903-4635-b433-288c540d64e5"
+  },
+  {
+    "id": "cd3b0396-4c5d-420f-a45f-9b7eff83904e",
+    "name": "Genç",
+    "cityId": "d59380ad-3903-4635-b433-288c540d64e5"
+  },
+  {
+    "id": "138f6f49-762a-45a3-9e4a-e699290f9dd3",
+    "name": "Karlıova",
+    "cityId": "d59380ad-3903-4635-b433-288c540d64e5"
+  },
+  {
+    "id": "bc4eb278-104b-4b08-b401-ea08cfa48fbe",
+    "name": "Kiğı",
+    "cityId": "d59380ad-3903-4635-b433-288c540d64e5"
+  },
+  {
+    "id": "217cbad6-9a91-4724-9915-54135b4751a2",
+    "name": "Merkez",
+    "cityId": "d59380ad-3903-4635-b433-288c540d64e5"
+  },
+  {
+    "id": "d374f12c-4fa6-473a-8bb6-408c8de15179",
+    "name": "Solhan",
+    "cityId": "d59380ad-3903-4635-b433-288c540d64e5"
+  },
+  {
+    "id": "57407a84-268d-4f0e-9a40-923936d845cb",
+    "name": "Yayladere",
+    "cityId": "d59380ad-3903-4635-b433-288c540d64e5"
+  },
+  {
+    "id": "d1f60c49-ff95-483c-a91e-d5c0fedbe286",
+    "name": "Yedisu",
+    "cityId": "d59380ad-3903-4635-b433-288c540d64e5"
+  },
+  {
+    "id": "65e9b242-09c2-4d7c-8351-728dee5bebfb",
+    "name": "Adilcevaz",
+    "cityId": "b13db116-574e-4af3-a269-e574c5d76137"
+  },
+  {
+    "id": "7d4b9e6a-e5e6-4b46-a365-a0ce52670534",
+    "name": "Ahlat",
+    "cityId": "b13db116-574e-4af3-a269-e574c5d76137"
+  },
+  {
+    "id": "469fe425-7d1d-4bff-80fb-e47a8e3ba31b",
+    "name": "Güroymak",
+    "cityId": "b13db116-574e-4af3-a269-e574c5d76137"
+  },
+  {
+    "id": "ac2c1936-d387-4c5a-ae39-e1e368723023",
+    "name": "Hizan",
+    "cityId": "b13db116-574e-4af3-a269-e574c5d76137"
+  },
+  {
+    "id": "af808280-b69e-47a0-818f-6f2a1bd41670",
+    "name": "Merkez",
+    "cityId": "b13db116-574e-4af3-a269-e574c5d76137"
+  },
+  {
+    "id": "7b4a715a-232a-42ec-a732-af872da4db2a",
+    "name": "Mutki",
+    "cityId": "b13db116-574e-4af3-a269-e574c5d76137"
+  },
+  {
+    "id": "6d33dec2-30c8-47f5-9001-4bc8534f76e8",
+    "name": "Tatvan",
+    "cityId": "b13db116-574e-4af3-a269-e574c5d76137"
+  },
+  {
+    "id": "e410bbcf-f678-4eb0-8a96-6669b8e6dcc7",
+    "name": "Dörtdivan",
+    "cityId": "f0b8a135-bf50-4221-b042-371627e2e15c"
+  },
+  {
+    "id": "fdc5daa2-9f60-46d1-a326-4aad9c6c218f",
+    "name": "Gerede",
+    "cityId": "f0b8a135-bf50-4221-b042-371627e2e15c"
+  },
+  {
+    "id": "784926e8-c1ea-4a26-8d32-969d0e62c892",
+    "name": "Göynük",
+    "cityId": "f0b8a135-bf50-4221-b042-371627e2e15c"
+  },
+  {
+    "id": "82d57775-9011-4e0b-aa14-348215d562da",
+    "name": "Kıbrıscık",
+    "cityId": "f0b8a135-bf50-4221-b042-371627e2e15c"
+  },
+  {
+    "id": "fcd4a146-90e5-4c3a-8c38-889e2d2b5d74",
+    "name": "Mengen",
+    "cityId": "f0b8a135-bf50-4221-b042-371627e2e15c"
+  },
+  {
+    "id": "6dddf501-ec40-4d34-8c34-1015d4026eec",
+    "name": "Merkez",
+    "cityId": "f0b8a135-bf50-4221-b042-371627e2e15c"
+  },
+  {
+    "id": "defb9c39-ea8d-4bdb-b5ca-13be62a957b8",
+    "name": "Mudurnu",
+    "cityId": "f0b8a135-bf50-4221-b042-371627e2e15c"
+  },
+  {
+    "id": "8b4bf9f2-721c-4875-9702-242d2c94af8e",
+    "name": "Seben",
+    "cityId": "f0b8a135-bf50-4221-b042-371627e2e15c"
+  },
+  {
+    "id": "7e2e1be1-d8f0-4269-93d4-b9270e9a9e0d",
+    "name": "Yeniçağa",
+    "cityId": "f0b8a135-bf50-4221-b042-371627e2e15c"
+  },
+  {
+    "id": "cf8fa61a-39d7-4f18-9c23-73aee5547c81",
+    "name": "Ağlasun",
+    "cityId": "3d43f641-9423-4158-bbb8-d4c773196b83"
+  },
+  {
+    "id": "2117c7ef-4e08-4666-8397-8881995fc4f3",
+    "name": "Altınyayla",
+    "cityId": "3d43f641-9423-4158-bbb8-d4c773196b83"
+  },
+  {
+    "id": "574bdd46-202c-47ec-856c-2802353a1410",
+    "name": "Bucak",
+    "cityId": "3d43f641-9423-4158-bbb8-d4c773196b83"
+  },
+  {
+    "id": "5ecbf9a3-6f56-4e7a-9aca-f392603f8a72",
+    "name": "Çavdır",
+    "cityId": "3d43f641-9423-4158-bbb8-d4c773196b83"
+  },
+  {
+    "id": "2208c365-474b-4001-8fe1-b988d29fc90f",
+    "name": "Çeltikçi",
+    "cityId": "3d43f641-9423-4158-bbb8-d4c773196b83"
+  },
+  {
+    "id": "976bce10-8ec0-44d2-94f6-969b013e366f",
+    "name": "Gölhisar",
+    "cityId": "3d43f641-9423-4158-bbb8-d4c773196b83"
+  },
+  {
+    "id": "e3a41ac8-3fab-486b-8f4e-f6a1258fd2d7",
+    "name": "Karamanlı",
+    "cityId": "3d43f641-9423-4158-bbb8-d4c773196b83"
+  },
+  {
+    "id": "11d766ad-8c4b-4d5c-b31f-ed5e4876f8c6",
+    "name": "Kemer",
+    "cityId": "3d43f641-9423-4158-bbb8-d4c773196b83"
+  },
+  {
+    "id": "1d020116-08c3-461f-b4a3-1913c2276681",
+    "name": "Merkez",
+    "cityId": "3d43f641-9423-4158-bbb8-d4c773196b83"
+  },
+  {
+    "id": "1b8da04c-c388-44e3-b5e3-a63c8eaa4f1d",
+    "name": "Tefenni",
+    "cityId": "3d43f641-9423-4158-bbb8-d4c773196b83"
+  },
+  {
+    "id": "80d958b9-0974-4777-9ae9-8317f10fb06b",
+    "name": "Yeşilova",
+    "cityId": "3d43f641-9423-4158-bbb8-d4c773196b83"
+  },
+  {
+    "id": "1c5a8a1b-cc08-4674-a982-2fb97366497e",
+    "name": "Büyükorhan",
+    "cityId": "288b9a09-554b-4588-b989-699d8b6017b9"
+  },
+  {
+    "id": "677d098f-0e47-48c2-b84a-3801bd53c8d0",
+    "name": "Gemlik",
+    "cityId": "288b9a09-554b-4588-b989-699d8b6017b9"
+  },
+  {
+    "id": "997066ff-125e-49ba-a509-963cf3f14fb3",
+    "name": "Gürsu",
+    "cityId": "288b9a09-554b-4588-b989-699d8b6017b9"
+  },
+  {
+    "id": "7cf2afaf-e7d6-4bfa-be61-94c25ac2bf5a",
+    "name": "Harmancık",
+    "cityId": "288b9a09-554b-4588-b989-699d8b6017b9"
+  },
+  {
+    "id": "a03c72e6-c25c-4ca4-9bb9-cf5d26e24a25",
+    "name": "İnegöl",
+    "cityId": "288b9a09-554b-4588-b989-699d8b6017b9"
+  },
+  {
+    "id": "c4a04b58-bd56-43ff-b3e5-aee9ef842838",
+    "name": "İznik",
+    "cityId": "288b9a09-554b-4588-b989-699d8b6017b9"
+  },
+  {
+    "id": "1238a524-2e32-43c2-8216-e2ffa00e7ff6",
+    "name": "Karacabey",
+    "cityId": "288b9a09-554b-4588-b989-699d8b6017b9"
+  },
+  {
+    "id": "d4e63eef-5c87-4e34-b17c-4704a587cefb",
+    "name": "Keles",
+    "cityId": "288b9a09-554b-4588-b989-699d8b6017b9"
+  },
+  {
+    "id": "fba102cf-0cc4-40b0-9695-89084c889d81",
+    "name": "Kestel",
+    "cityId": "288b9a09-554b-4588-b989-699d8b6017b9"
+  },
+  {
+    "id": "7fe5b7c4-a0c7-4a0c-80ac-e292ae8b75ae",
+    "name": "Mudanya",
+    "cityId": "288b9a09-554b-4588-b989-699d8b6017b9"
+  },
+  {
+    "id": "b344b851-8a50-4654-9339-0c6ffc0e4b34",
+    "name": "Mustafakemalpaşa",
+    "cityId": "288b9a09-554b-4588-b989-699d8b6017b9"
+  },
+  {
+    "id": "71009e0f-f1fd-43af-b39f-aa40d62c725a",
+    "name": "Nilüfer",
+    "cityId": "288b9a09-554b-4588-b989-699d8b6017b9"
+  },
+  {
+    "id": "c4a23220-8fee-4d1e-8af0-8b7f9498adb9",
+    "name": "Orhaneli",
+    "cityId": "288b9a09-554b-4588-b989-699d8b6017b9"
+  },
+  {
+    "id": "b5a916b9-a3f7-4fc8-b1d5-5b5cfd9e71bf",
+    "name": "Orhangazi",
+    "cityId": "288b9a09-554b-4588-b989-699d8b6017b9"
+  },
+  {
+    "id": "36c234ec-7994-4cd5-8451-981fa4a5d9b6",
+    "name": "Osmangazi",
+    "cityId": "288b9a09-554b-4588-b989-699d8b6017b9"
+  },
+  {
+    "id": "b1672927-9027-4456-8e06-a5cdbfe0a1ff",
+    "name": "Yenişehir",
+    "cityId": "288b9a09-554b-4588-b989-699d8b6017b9"
+  },
+  {
+    "id": "6cef1162-92d6-4fe5-ac63-d507d51b290e",
+    "name": "Yıldırım",
+    "cityId": "288b9a09-554b-4588-b989-699d8b6017b9"
+  },
+  {
+    "id": "9ae09303-8d0b-4987-83c3-fa16300b5e9d",
+    "name": "Ayvacık",
+    "cityId": "52015c55-31a2-4a9c-8fdc-d5e1f55f71a2"
+  },
+  {
+    "id": "baa2bff0-5576-46bf-9b3d-9092a7628c58",
+    "name": "Bayramiç",
+    "cityId": "52015c55-31a2-4a9c-8fdc-d5e1f55f71a2"
+  },
+  {
+    "id": "a2203380-5010-4416-a617-9413290bb78a",
+    "name": "Biga",
+    "cityId": "52015c55-31a2-4a9c-8fdc-d5e1f55f71a2"
+  },
+  {
+    "id": "d69755ff-2bcf-42c0-94c3-6f461bf0280c",
+    "name": "Bozcaada",
+    "cityId": "52015c55-31a2-4a9c-8fdc-d5e1f55f71a2"
+  },
+  {
+    "id": "6b3d6338-84ea-4243-8ff5-085d230bbc35",
+    "name": "Çan",
+    "cityId": "52015c55-31a2-4a9c-8fdc-d5e1f55f71a2"
+  },
+  {
+    "id": "174d9e5e-ed4b-4ed6-a2d9-b5008b253eea",
+    "name": "Eceabat",
+    "cityId": "52015c55-31a2-4a9c-8fdc-d5e1f55f71a2"
+  },
+  {
+    "id": "3892cf19-dac5-4e1a-a0b1-1747188ed71a",
+    "name": "Ezine",
+    "cityId": "52015c55-31a2-4a9c-8fdc-d5e1f55f71a2"
+  },
+  {
+    "id": "77007360-506e-4ade-915c-bfd53b967a54",
+    "name": "Gelibolu",
+    "cityId": "52015c55-31a2-4a9c-8fdc-d5e1f55f71a2"
+  },
+  {
+    "id": "2cc96bf3-9dc2-44ee-aa14-032ce0d490b5",
+    "name": "Gökçeada",
+    "cityId": "52015c55-31a2-4a9c-8fdc-d5e1f55f71a2"
+  },
+  {
+    "id": "1e3cf154-d06f-4ef9-ac16-7b0fdabba763",
+    "name": "Lapseki",
+    "cityId": "52015c55-31a2-4a9c-8fdc-d5e1f55f71a2"
+  },
+  {
+    "id": "d63a7226-1f82-4246-8854-1b6e6432aebe",
+    "name": "Merkez",
+    "cityId": "52015c55-31a2-4a9c-8fdc-d5e1f55f71a2"
+  },
+  {
+    "id": "d012959d-2506-483b-a2bf-ae0e90060773",
+    "name": "Yenice",
+    "cityId": "52015c55-31a2-4a9c-8fdc-d5e1f55f71a2"
+  },
+  {
+    "id": "9d5cbe04-d0cb-4b0f-bc1d-5b85341e2a81",
+    "name": "Atkaracalar",
+    "cityId": "ec6da5ab-03f6-4c9f-a86a-967d833fddec"
+  },
+  {
+    "id": "636ba205-0448-44c3-b659-8f4e2f50d172",
+    "name": "Bayramören",
+    "cityId": "ec6da5ab-03f6-4c9f-a86a-967d833fddec"
+  },
+  {
+    "id": "e0890b2c-9ad9-44c6-b2e0-3af34c4b83ef",
+    "name": "Çerkeş",
+    "cityId": "ec6da5ab-03f6-4c9f-a86a-967d833fddec"
+  },
+  {
+    "id": "6c4a02ea-d7a0-4017-9266-1aab3b141e98",
+    "name": "Eldivan",
+    "cityId": "ec6da5ab-03f6-4c9f-a86a-967d833fddec"
+  },
+  {
+    "id": "406f3d91-c4b4-4634-9f84-70929ed4d860",
+    "name": "Ilgaz",
+    "cityId": "ec6da5ab-03f6-4c9f-a86a-967d833fddec"
+  },
+  {
+    "id": "e7634396-0e2d-466c-95d5-a23c06264cee",
+    "name": "Kızılırmak",
+    "cityId": "ec6da5ab-03f6-4c9f-a86a-967d833fddec"
+  },
+  {
+    "id": "e2695c30-3a94-41f3-b9ea-a2b77aad5d5e",
+    "name": "Korgun",
+    "cityId": "ec6da5ab-03f6-4c9f-a86a-967d833fddec"
+  },
+  {
+    "id": "d2ac1271-59ba-422a-bdb4-f1a546c7a1cb",
+    "name": "Kurşunlu",
+    "cityId": "ec6da5ab-03f6-4c9f-a86a-967d833fddec"
+  },
+  {
+    "id": "1dbfe818-0280-456b-925a-05b5eba0ba78",
+    "name": "Merkez",
+    "cityId": "ec6da5ab-03f6-4c9f-a86a-967d833fddec"
+  },
+  {
+    "id": "f905b701-2768-4ef5-87ac-c2c282881eb8",
+    "name": "Orta",
+    "cityId": "ec6da5ab-03f6-4c9f-a86a-967d833fddec"
+  },
+  {
+    "id": "6fef24c9-692a-40ee-84f6-b2e308aa3179",
+    "name": "Şabanözü",
+    "cityId": "ec6da5ab-03f6-4c9f-a86a-967d833fddec"
+  },
+  {
+    "id": "fe06f93c-fbcc-4320-9bab-2c1ef38f886d",
+    "name": "Yapraklı",
+    "cityId": "ec6da5ab-03f6-4c9f-a86a-967d833fddec"
+  },
+  {
+    "id": "4a847a8c-09ca-4665-badf-4ee04342d3b3",
+    "name": "Alaca",
+    "cityId": "347771ff-b92f-4d99-bb06-9eb148508961"
+  },
+  {
+    "id": "165d9f96-524f-405b-823d-9985038a1bfe",
+    "name": "Bayat",
+    "cityId": "347771ff-b92f-4d99-bb06-9eb148508961"
+  },
+  {
+    "id": "6e3cd0fb-81ed-4c44-bdae-1a1626a95ee7",
+    "name": "Boğazkale",
+    "cityId": "347771ff-b92f-4d99-bb06-9eb148508961"
+  },
+  {
+    "id": "e8af28d6-dcd4-4a59-a259-ec4798d1b188",
+    "name": "Dodurga",
+    "cityId": "347771ff-b92f-4d99-bb06-9eb148508961"
+  },
+  {
+    "id": "cdc6c038-b011-48db-987c-85c3a7bf0dbe",
+    "name": "İskilip",
+    "cityId": "347771ff-b92f-4d99-bb06-9eb148508961"
+  },
+  {
+    "id": "50ea9990-861b-4072-8880-f5a3d2b937b2",
+    "name": "Kargı",
+    "cityId": "347771ff-b92f-4d99-bb06-9eb148508961"
+  },
+  {
+    "id": "84681689-303e-4828-8836-56e3eed9c8c3",
+    "name": "Laçin",
+    "cityId": "347771ff-b92f-4d99-bb06-9eb148508961"
+  },
+  {
+    "id": "3e1c603f-876b-4da8-a7d3-65656a22f7e1",
+    "name": "Mecitözü",
+    "cityId": "347771ff-b92f-4d99-bb06-9eb148508961"
+  },
+  {
+    "id": "aa24dba6-c1b9-4164-ad4d-9f7be18054fb",
+    "name": "Merkez",
+    "cityId": "347771ff-b92f-4d99-bb06-9eb148508961"
+  },
+  {
+    "id": "9e33cb8a-22b8-44a9-8aac-e2d2d7898ce0",
+    "name": "Oğuzlar",
+    "cityId": "347771ff-b92f-4d99-bb06-9eb148508961"
+  },
+  {
+    "id": "85cde8f4-e737-47f7-9a6a-63fa27a7635b",
+    "name": "Ortaköy",
+    "cityId": "347771ff-b92f-4d99-bb06-9eb148508961"
+  },
+  {
+    "id": "0c0dd8b2-aba2-460e-8d0c-47025cc93f5e",
+    "name": "Osmancık",
+    "cityId": "347771ff-b92f-4d99-bb06-9eb148508961"
+  },
+  {
+    "id": "e89b8b7d-ad73-4b75-bfb9-3f0f7d3679a3",
+    "name": "Sungurlu",
+    "cityId": "347771ff-b92f-4d99-bb06-9eb148508961"
+  },
+  {
+    "id": "11a4cf23-993e-40f1-b7a2-c4e463c4f1db",
+    "name": "Uğurludağ",
+    "cityId": "347771ff-b92f-4d99-bb06-9eb148508961"
+  },
+  {
+    "id": "5d4abeb4-f59a-42cf-b13d-9b79240d9e5d",
+    "name": "Acıpayam",
+    "cityId": "99695ae1-5541-482e-b078-cecc8c5c97e2"
+  },
+  {
+    "id": "7b8fe5ae-bc4d-4735-82e1-9b3d7223689f",
+    "name": "Babadağ",
+    "cityId": "99695ae1-5541-482e-b078-cecc8c5c97e2"
+  },
+  {
+    "id": "1c56a264-8735-4f62-98c3-699feccc1410",
+    "name": "Baklan",
+    "cityId": "99695ae1-5541-482e-b078-cecc8c5c97e2"
+  },
+  {
+    "id": "c385e7e8-078f-4bd0-bfbc-b82a6fee3438",
+    "name": "Bekilli",
+    "cityId": "99695ae1-5541-482e-b078-cecc8c5c97e2"
+  },
+  {
+    "id": "69d36d6d-a5cc-4918-9f19-b6754df9355d",
+    "name": "Beyağaç",
+    "cityId": "99695ae1-5541-482e-b078-cecc8c5c97e2"
+  },
+  {
+    "id": "9eb7a373-5ce1-415f-bc96-170ad3f3e48f",
+    "name": "Bozkurt",
+    "cityId": "99695ae1-5541-482e-b078-cecc8c5c97e2"
+  },
+  {
+    "id": "5d329d5a-d805-4f4d-9ba5-570b5b13b8d5",
+    "name": "Buldan",
+    "cityId": "99695ae1-5541-482e-b078-cecc8c5c97e2"
+  },
+  {
+    "id": "0ba2cd53-f050-4260-8ca8-e3edf62df5d4",
+    "name": "Çal",
+    "cityId": "99695ae1-5541-482e-b078-cecc8c5c97e2"
+  },
+  {
+    "id": "b07d7a7c-b6f3-4a74-aa22-18a365243728",
+    "name": "Çameli",
+    "cityId": "99695ae1-5541-482e-b078-cecc8c5c97e2"
+  },
+  {
+    "id": "af814402-f993-49a8-85dd-60d87e3f5a58",
+    "name": "Çardak",
+    "cityId": "99695ae1-5541-482e-b078-cecc8c5c97e2"
+  },
+  {
+    "id": "f4048ebb-2e19-49e8-bac4-427fcfdf9e4a",
+    "name": "Çivril",
+    "cityId": "99695ae1-5541-482e-b078-cecc8c5c97e2"
+  },
+  {
+    "id": "1e071614-dc36-44e6-90f1-2f405ad73698",
+    "name": "Güney",
+    "cityId": "99695ae1-5541-482e-b078-cecc8c5c97e2"
+  },
+  {
+    "id": "4087d984-91b8-4b7f-973e-dd4d5bb2a445",
+    "name": "Honaz",
+    "cityId": "99695ae1-5541-482e-b078-cecc8c5c97e2"
+  },
+  {
+    "id": "9ec8af77-3438-4ed2-9fd4-8053b9c5d786",
+    "name": "Kale",
+    "cityId": "99695ae1-5541-482e-b078-cecc8c5c97e2"
+  },
+  {
+    "id": "3a70a6aa-8f88-472d-9f2d-85cdd28d3a40",
+    "name": "Merkezefendi",
+    "cityId": "99695ae1-5541-482e-b078-cecc8c5c97e2"
+  },
+  {
+    "id": "b25d2e76-a1d2-4227-87e0-d8bc4626bdc4",
+    "name": "Pamukkale",
+    "cityId": "99695ae1-5541-482e-b078-cecc8c5c97e2"
+  },
+  {
+    "id": "8d235251-708a-42ca-a16b-354854c234ea",
+    "name": "Sarayköy",
+    "cityId": "99695ae1-5541-482e-b078-cecc8c5c97e2"
+  },
+  {
+    "id": "c85ec258-0fd4-4a06-99e5-5bc546d7a4a5",
+    "name": "Serinhisar",
+    "cityId": "99695ae1-5541-482e-b078-cecc8c5c97e2"
+  },
+  {
+    "id": "e3d66449-bdab-41ba-8208-eb30f62d2ee8",
+    "name": "Tavas",
+    "cityId": "99695ae1-5541-482e-b078-cecc8c5c97e2"
+  },
+  {
+    "id": "ca03cdaf-7dfb-4198-bf59-9930c4ff08d9",
+    "name": "Bağlar",
+    "cityId": "668a7d3b-0b85-4400-8516-be7e162843f8"
+  },
+  {
+    "id": "1c1cc678-0526-4220-93fd-c45a6f088c53",
+    "name": "Bismil",
+    "cityId": "668a7d3b-0b85-4400-8516-be7e162843f8"
+  },
+  {
+    "id": "48164b71-fbd6-4929-b681-e01f5de8c564",
+    "name": "Çermik",
+    "cityId": "668a7d3b-0b85-4400-8516-be7e162843f8"
+  },
+  {
+    "id": "f84a46a3-741d-4e55-bf62-e26ca1e117b1",
+    "name": "Çınar",
+    "cityId": "668a7d3b-0b85-4400-8516-be7e162843f8"
+  },
+  {
+    "id": "73f80d40-e49a-406b-a1fe-d5ff1c67c8a3",
+    "name": "Çüngüş",
+    "cityId": "668a7d3b-0b85-4400-8516-be7e162843f8"
+  },
+  {
+    "id": "c2ca693d-16e1-4b2e-a467-4a98836cf402",
+    "name": "Dicle",
+    "cityId": "668a7d3b-0b85-4400-8516-be7e162843f8"
+  },
+  {
+    "id": "95b38fea-5aa9-4288-baa0-1111e85caafb",
+    "name": "Eğil",
+    "cityId": "668a7d3b-0b85-4400-8516-be7e162843f8"
+  },
+  {
+    "id": "68195144-ac72-4db2-99c5-77d3aef79072",
+    "name": "Ergani",
+    "cityId": "668a7d3b-0b85-4400-8516-be7e162843f8"
+  },
+  {
+    "id": "3f833206-e2ed-426b-a996-a2c8c3eeb7db",
+    "name": "Hani",
+    "cityId": "668a7d3b-0b85-4400-8516-be7e162843f8"
+  },
+  {
+    "id": "d550d30a-1604-45c1-969a-b230e41f2b0e",
+    "name": "Hazro",
+    "cityId": "668a7d3b-0b85-4400-8516-be7e162843f8"
+  },
+  {
+    "id": "149c5363-e0d5-4175-8a79-3b58796e1f70",
+    "name": "Kayapınar",
+    "cityId": "668a7d3b-0b85-4400-8516-be7e162843f8"
+  },
+  {
+    "id": "fe3e2033-1e36-44f1-87b5-1cec498daa4a",
+    "name": "Kocaköy",
+    "cityId": "668a7d3b-0b85-4400-8516-be7e162843f8"
+  },
+  {
+    "id": "5113dea8-cf48-40f5-9721-08f3c2abea39",
+    "name": "Kulp",
+    "cityId": "668a7d3b-0b85-4400-8516-be7e162843f8"
+  },
+  {
+    "id": "7734adf3-abb1-4015-8783-cfad65e9289f",
+    "name": "Lice",
+    "cityId": "668a7d3b-0b85-4400-8516-be7e162843f8"
+  },
+  {
+    "id": "b8fc489d-7fa0-498e-a32f-c9848f9dd119",
+    "name": "Silvan",
+    "cityId": "668a7d3b-0b85-4400-8516-be7e162843f8"
+  },
+  {
+    "id": "be3cd4c1-789f-40db-a777-fb54780d24e7",
+    "name": "Sur",
+    "cityId": "668a7d3b-0b85-4400-8516-be7e162843f8"
+  },
+  {
+    "id": "cd1e6854-307c-4565-819d-67d682918659",
+    "name": "Yenişehir",
+    "cityId": "668a7d3b-0b85-4400-8516-be7e162843f8"
+  },
+  {
+    "id": "677d9bfe-38ce-4ba1-87c8-c3d93bab8c6c",
+    "name": "Akçakoca",
+    "cityId": "0cecec0c-bbdc-4a84-821f-c4cf771bb70b"
+  },
+  {
+    "id": "4e6c2ba8-5708-4665-b6f7-379d8097d12e",
+    "name": "Cumayeri",
+    "cityId": "0cecec0c-bbdc-4a84-821f-c4cf771bb70b"
+  },
+  {
+    "id": "5e03be30-24d9-4aa1-ada7-07f59db8b999",
+    "name": "Çilimli",
+    "cityId": "0cecec0c-bbdc-4a84-821f-c4cf771bb70b"
+  },
+  {
+    "id": "492cf1ae-c25d-4ed1-9d0c-be82bcd3be36",
+    "name": "Gölyaka",
+    "cityId": "0cecec0c-bbdc-4a84-821f-c4cf771bb70b"
+  },
+  {
+    "id": "8b8e8789-eb83-4798-aaea-60e43e4a68af",
+    "name": "Gümüşova",
+    "cityId": "0cecec0c-bbdc-4a84-821f-c4cf771bb70b"
+  },
+  {
+    "id": "7eab7d5d-a3de-4160-b2d2-6584bac3ac56",
+    "name": "Kaynaşlı",
+    "cityId": "0cecec0c-bbdc-4a84-821f-c4cf771bb70b"
+  },
+  {
+    "id": "509f5aed-4fd1-4be4-bf9b-53414da51118",
+    "name": "Merkez",
+    "cityId": "0cecec0c-bbdc-4a84-821f-c4cf771bb70b"
+  },
+  {
+    "id": "4ab1914b-ef74-4db1-aff9-84e8bdacef9c",
+    "name": "Yığılca",
+    "cityId": "0cecec0c-bbdc-4a84-821f-c4cf771bb70b"
+  },
+  {
+    "id": "4fe17aaf-1535-4848-9e16-4b424a0e7494",
+    "name": "Enez",
+    "cityId": "08bfd33c-6d78-4958-a890-29091eb357ef"
+  },
+  {
+    "id": "3cd2dd2b-e3a9-4381-9e51-d01955dc54d0",
+    "name": "Havsa",
+    "cityId": "08bfd33c-6d78-4958-a890-29091eb357ef"
+  },
+  {
+    "id": "5c6af9c9-199d-4d39-b7f4-bc1ca53bfcb4",
+    "name": "İpsala",
+    "cityId": "08bfd33c-6d78-4958-a890-29091eb357ef"
+  },
+  {
+    "id": "3b69aabf-fe19-4bfc-b046-5d6ec4eb9027",
+    "name": "Keşan",
+    "cityId": "08bfd33c-6d78-4958-a890-29091eb357ef"
+  },
+  {
+    "id": "c89f56a5-e99d-4298-ba66-379a2d401b99",
+    "name": "Lalapaşa",
+    "cityId": "08bfd33c-6d78-4958-a890-29091eb357ef"
+  },
+  {
+    "id": "fc9233f0-27d2-489d-b87f-847e523969f0",
+    "name": "Meriç",
+    "cityId": "08bfd33c-6d78-4958-a890-29091eb357ef"
+  },
+  {
+    "id": "fc937d24-8f8a-444f-b1d6-3b46f062b96e",
+    "name": "Merkez",
+    "cityId": "08bfd33c-6d78-4958-a890-29091eb357ef"
+  },
+  {
+    "id": "c1043d43-f26d-4a67-87e7-873c42f5c5de",
+    "name": "Süloğlu",
+    "cityId": "08bfd33c-6d78-4958-a890-29091eb357ef"
+  },
+  {
+    "id": "95b32f59-c3ec-4a69-9ef0-550f16f46079",
+    "name": "Uzunköprü",
+    "cityId": "08bfd33c-6d78-4958-a890-29091eb357ef"
+  },
+  {
+    "id": "74f75362-ada1-4492-a197-5e1ae5bce3aa",
+    "name": "Ağın",
+    "cityId": "35439a7f-020d-4af2-9fc1-7f0f00acf19b"
+  },
+  {
+    "id": "43f8ce4b-7d0a-4cb3-bd32-526ea8160053",
+    "name": "Alacakaya",
+    "cityId": "35439a7f-020d-4af2-9fc1-7f0f00acf19b"
+  },
+  {
+    "id": "82a9a9ef-8fec-4ffe-8d23-8681dcb7dc48",
+    "name": "Arıcak",
+    "cityId": "35439a7f-020d-4af2-9fc1-7f0f00acf19b"
+  },
+  {
+    "id": "322f693c-f53e-4b0d-826d-50ebc47ac42b",
+    "name": "Baskil",
+    "cityId": "35439a7f-020d-4af2-9fc1-7f0f00acf19b"
+  },
+  {
+    "id": "17c95e0c-788a-497e-8588-2f04c282a14b",
+    "name": "Karakoçan",
+    "cityId": "35439a7f-020d-4af2-9fc1-7f0f00acf19b"
+  },
+  {
+    "id": "ef317442-099c-470c-9689-3d3b2f14e3f8",
+    "name": "Keban",
+    "cityId": "35439a7f-020d-4af2-9fc1-7f0f00acf19b"
+  },
+  {
+    "id": "a08d23ed-a897-4227-9f00-4fc2156593f3",
+    "name": "Kovancılar",
+    "cityId": "35439a7f-020d-4af2-9fc1-7f0f00acf19b"
+  },
+  {
+    "id": "196dd2c6-ef72-47d2-920a-060687ef515e",
+    "name": "Maden",
+    "cityId": "35439a7f-020d-4af2-9fc1-7f0f00acf19b"
+  },
+  {
+    "id": "ad6d95a4-db3f-483b-8259-6df891ad09c8",
+    "name": "Merkez",
+    "cityId": "35439a7f-020d-4af2-9fc1-7f0f00acf19b"
+  },
+  {
+    "id": "4b256809-0adf-420c-abd1-3618f6e38160",
+    "name": "Palu",
+    "cityId": "35439a7f-020d-4af2-9fc1-7f0f00acf19b"
+  },
+  {
+    "id": "364d775c-24e5-4c3b-84ba-b4a26540a2c1",
+    "name": "Sivrice",
+    "cityId": "35439a7f-020d-4af2-9fc1-7f0f00acf19b"
+  },
+  {
+    "id": "3b271d91-b1dc-4010-8ec4-8fa126628d6a",
+    "name": "Çayırlı",
+    "cityId": "6f1abf3f-723a-4906-aea7-74d90b0a46b0"
+  },
+  {
+    "id": "ab2d4e22-155a-472d-9a56-0dbd136bf90b",
+    "name": "İliç",
+    "cityId": "6f1abf3f-723a-4906-aea7-74d90b0a46b0"
+  },
+  {
+    "id": "faa93b38-a93a-4df4-95b8-c652a57dc6b9",
+    "name": "Kemah",
+    "cityId": "6f1abf3f-723a-4906-aea7-74d90b0a46b0"
+  },
+  {
+    "id": "31f742e7-8ee8-46e2-9064-6d437fa7f22b",
+    "name": "Kemaliye",
+    "cityId": "6f1abf3f-723a-4906-aea7-74d90b0a46b0"
+  },
+  {
+    "id": "fc5c3876-2d40-4b39-9e2d-7447f0f850fc",
+    "name": "Merkez",
+    "cityId": "6f1abf3f-723a-4906-aea7-74d90b0a46b0"
+  },
+  {
+    "id": "a5fd55c7-ba3a-4360-a41e-2cfafe3aa4db",
+    "name": "Otlukbeli",
+    "cityId": "6f1abf3f-723a-4906-aea7-74d90b0a46b0"
+  },
+  {
+    "id": "daa44fc6-c54a-4cdf-9d24-2d3e8cbbf100",
+    "name": "Refahiye",
+    "cityId": "6f1abf3f-723a-4906-aea7-74d90b0a46b0"
+  },
+  {
+    "id": "1386da41-d131-4d47-8c92-7087b9920e42",
+    "name": "Tercan",
+    "cityId": "6f1abf3f-723a-4906-aea7-74d90b0a46b0"
+  },
+  {
+    "id": "cc5daf28-c0eb-4255-af15-f69d31e2a46a",
+    "name": "Üzümlü",
+    "cityId": "6f1abf3f-723a-4906-aea7-74d90b0a46b0"
+  },
+  {
+    "id": "e8bbe787-3e2d-4ddb-ac30-721e9701092e",
+    "name": "Aşkale",
+    "cityId": "0eca5e61-06c2-458e-860d-08fec8a0c8b4"
+  },
+  {
+    "id": "f5fba60f-e6c7-4823-8690-cfc229845275",
+    "name": "Aziziye",
+    "cityId": "0eca5e61-06c2-458e-860d-08fec8a0c8b4"
+  },
+  {
+    "id": "7c63a385-3231-4d4f-999e-e708418f577d",
+    "name": "Çat",
+    "cityId": "0eca5e61-06c2-458e-860d-08fec8a0c8b4"
+  },
+  {
+    "id": "ae91292f-f821-43ba-bf18-42f4f1d99c22",
+    "name": "Hınıs",
+    "cityId": "0eca5e61-06c2-458e-860d-08fec8a0c8b4"
+  },
+  {
+    "id": "ae3cdc5c-c8ad-4d5d-8931-2558c7acbbc5",
+    "name": "Horasan",
+    "cityId": "0eca5e61-06c2-458e-860d-08fec8a0c8b4"
+  },
+  {
+    "id": "4d513163-c15c-4899-b471-91caf047a8ff",
+    "name": "İspir",
+    "cityId": "0eca5e61-06c2-458e-860d-08fec8a0c8b4"
+  },
+  {
+    "id": "dcc86eb5-b00b-4618-b039-0314fff22ac2",
+    "name": "Karaçoban",
+    "cityId": "0eca5e61-06c2-458e-860d-08fec8a0c8b4"
+  },
+  {
+    "id": "b8a4fcb8-1c30-4721-91ce-08f14ca5d2ff",
+    "name": "Karayazı",
+    "cityId": "0eca5e61-06c2-458e-860d-08fec8a0c8b4"
+  },
+  {
+    "id": "29c6eee9-1229-4929-8085-91459a6a40ef",
+    "name": "Köprüköy",
+    "cityId": "0eca5e61-06c2-458e-860d-08fec8a0c8b4"
+  },
+  {
+    "id": "725517e2-bceb-44d4-98b4-e66521fda136",
+    "name": "Narman",
+    "cityId": "0eca5e61-06c2-458e-860d-08fec8a0c8b4"
+  },
+  {
+    "id": "2fea4d16-adc1-47d6-a3ba-001763c24f4c",
+    "name": "Oltu",
+    "cityId": "0eca5e61-06c2-458e-860d-08fec8a0c8b4"
+  },
+  {
+    "id": "5e63c5f1-8720-4f08-9690-4a1c34db6bcb",
+    "name": "Olur",
+    "cityId": "0eca5e61-06c2-458e-860d-08fec8a0c8b4"
+  },
+  {
+    "id": "181d728d-fb8c-4c0b-a097-ca9aa2338eb6",
+    "name": "Palandöken",
+    "cityId": "0eca5e61-06c2-458e-860d-08fec8a0c8b4"
+  },
+  {
+    "id": "390ff13c-7979-49bb-900e-610834a494de",
+    "name": "Pasinler",
+    "cityId": "0eca5e61-06c2-458e-860d-08fec8a0c8b4"
+  },
+  {
+    "id": "1c2a1e42-777b-4409-81dc-331747acc492",
+    "name": "Pazaryolu",
+    "cityId": "0eca5e61-06c2-458e-860d-08fec8a0c8b4"
+  },
+  {
+    "id": "fc5bfaf7-596c-46a9-b68f-5d0fbef0f5d8",
+    "name": "Şenkaya",
+    "cityId": "0eca5e61-06c2-458e-860d-08fec8a0c8b4"
+  },
+  {
+    "id": "879f5d53-a1b1-4527-ac10-bf25c3b3227b",
+    "name": "Tekman",
+    "cityId": "0eca5e61-06c2-458e-860d-08fec8a0c8b4"
+  },
+  {
+    "id": "80070b27-5980-47fd-aa11-4c5edfc08a2d",
+    "name": "Tortum",
+    "cityId": "0eca5e61-06c2-458e-860d-08fec8a0c8b4"
+  },
+  {
+    "id": "2dbfbc8b-73b4-44dd-a5c1-2ce24206af5b",
+    "name": "Uzundere",
+    "cityId": "0eca5e61-06c2-458e-860d-08fec8a0c8b4"
+  },
+  {
+    "id": "3bdd3d96-71d0-42b4-b326-08f2e58578f1",
+    "name": "Yakutiye",
+    "cityId": "0eca5e61-06c2-458e-860d-08fec8a0c8b4"
+  },
+  {
+    "id": "39e61647-29e9-4457-ae77-923f7fb61c0c",
+    "name": "Alpu",
+    "cityId": "bc16d811-0cf1-4331-a5c3-264e675cdd7e"
+  },
+  {
+    "id": "4a4d88bf-4be1-4723-bef8-39304a6af33e",
+    "name": "Beylikova",
+    "cityId": "bc16d811-0cf1-4331-a5c3-264e675cdd7e"
+  },
+  {
+    "id": "90de2848-0d70-42ad-a26d-b37092eb40df",
+    "name": "Çifteler",
+    "cityId": "bc16d811-0cf1-4331-a5c3-264e675cdd7e"
+  },
+  {
+    "id": "9747e862-8437-4e72-8018-899cff3b2708",
+    "name": "Günyüzü",
+    "cityId": "bc16d811-0cf1-4331-a5c3-264e675cdd7e"
+  },
+  {
+    "id": "9e9ee9a2-45ea-4ffc-a98c-557ed84865bc",
+    "name": "Han",
+    "cityId": "bc16d811-0cf1-4331-a5c3-264e675cdd7e"
+  },
+  {
+    "id": "b93be605-9bbe-449b-be83-0b296798a807",
+    "name": "İnönü",
+    "cityId": "bc16d811-0cf1-4331-a5c3-264e675cdd7e"
+  },
+  {
+    "id": "f385c5e4-3ea9-472c-a33e-88e23c9c5ad2",
+    "name": "Mahmudiye",
+    "cityId": "bc16d811-0cf1-4331-a5c3-264e675cdd7e"
+  },
+  {
+    "id": "8252fc02-1249-4695-88da-ac1459f0a2e1",
+    "name": "Mihalgazi",
+    "cityId": "bc16d811-0cf1-4331-a5c3-264e675cdd7e"
+  },
+  {
+    "id": "df1b562d-76c8-4412-a3dd-7b550c153978",
+    "name": "Mihalıççık",
+    "cityId": "bc16d811-0cf1-4331-a5c3-264e675cdd7e"
+  },
+  {
+    "id": "8db9b27f-71b3-4eeb-909a-aac34eedf7bd",
+    "name": "Odunpazarı",
+    "cityId": "bc16d811-0cf1-4331-a5c3-264e675cdd7e"
+  },
+  {
+    "id": "7e3e6360-2a7e-41b8-8c35-e3dffc848d6f",
+    "name": "Sarıcakaya",
+    "cityId": "bc16d811-0cf1-4331-a5c3-264e675cdd7e"
+  },
+  {
+    "id": "ff37f55c-5a48-4da3-a4a7-311b50fa7d49",
+    "name": "Seyitgazi",
+    "cityId": "bc16d811-0cf1-4331-a5c3-264e675cdd7e"
+  },
+  {
+    "id": "9b2f2e1c-d297-4929-b6af-97a0f8050c17",
+    "name": "Sivrihisar",
+    "cityId": "bc16d811-0cf1-4331-a5c3-264e675cdd7e"
+  },
+  {
+    "id": "207b00f3-8775-474c-ba51-0cd73b57b11d",
+    "name": "Tepebaşı",
+    "cityId": "bc16d811-0cf1-4331-a5c3-264e675cdd7e"
+  },
+  {
+    "id": "a5ba5948-ceb0-485a-8fec-6cadf373235b",
+    "name": "Araban",
+    "cityId": "76bc86f4-403d-4fe1-b427-ca5c5c1b7038"
+  },
+  {
+    "id": "da7c07c6-f912-4c64-b033-ce55612599b8",
+    "name": "İslahiye",
+    "cityId": "76bc86f4-403d-4fe1-b427-ca5c5c1b7038"
+  },
+  {
+    "id": "b39bf636-cd0c-4442-961b-37622c737896",
+    "name": "Karkamış",
+    "cityId": "76bc86f4-403d-4fe1-b427-ca5c5c1b7038"
+  },
+  {
+    "id": "25368cd6-d364-41fa-845c-4b7ff4e4fce4",
+    "name": "Nizip",
+    "cityId": "76bc86f4-403d-4fe1-b427-ca5c5c1b7038"
+  },
+  {
+    "id": "7c39691e-f9fd-41fb-95c3-585b6e018592",
+    "name": "Nurdağı",
+    "cityId": "76bc86f4-403d-4fe1-b427-ca5c5c1b7038"
+  },
+  {
+    "id": "c7ad6385-e130-4131-9768-2dc7759db58d",
+    "name": "Oğuzeli",
+    "cityId": "76bc86f4-403d-4fe1-b427-ca5c5c1b7038"
+  },
+  {
+    "id": "8af16fec-63ad-4cb8-beb1-722b9ac62d16",
+    "name": "Şahinbey",
+    "cityId": "76bc86f4-403d-4fe1-b427-ca5c5c1b7038"
+  },
+  {
+    "id": "ef6ea940-f00c-413c-b066-1b64d0322d8a",
+    "name": "Şehitkamil",
+    "cityId": "76bc86f4-403d-4fe1-b427-ca5c5c1b7038"
+  },
+  {
+    "id": "3fa58871-aeaa-4cd0-9567-602bcee15377",
+    "name": "Yavuzeli",
+    "cityId": "76bc86f4-403d-4fe1-b427-ca5c5c1b7038"
+  },
+  {
+    "id": "26c405d3-a29c-49bc-9c21-e04bd3e0e47a",
+    "name": "Alucra",
+    "cityId": "23ade6e4-3bc1-4959-9b9b-4dbf97cb8b05"
+  },
+  {
+    "id": "4f48e37b-c1ee-47aa-8252-3181bb10ed3c",
+    "name": "Bulancak",
+    "cityId": "23ade6e4-3bc1-4959-9b9b-4dbf97cb8b05"
+  },
+  {
+    "id": "c254eac8-3f16-483d-916e-a16db428e76a",
+    "name": "Çamoluk",
+    "cityId": "23ade6e4-3bc1-4959-9b9b-4dbf97cb8b05"
+  },
+  {
+    "id": "35c33415-1a4f-4274-ae38-cfc9a8e424e3",
+    "name": "Çanakçı",
+    "cityId": "23ade6e4-3bc1-4959-9b9b-4dbf97cb8b05"
+  },
+  {
+    "id": "e3afc3a2-8961-449c-b26c-bc30bedb5057",
+    "name": "Dereli",
+    "cityId": "23ade6e4-3bc1-4959-9b9b-4dbf97cb8b05"
+  },
+  {
+    "id": "e3abd948-12b7-468a-954f-e90033ad3432",
+    "name": "Doğankent",
+    "cityId": "23ade6e4-3bc1-4959-9b9b-4dbf97cb8b05"
+  },
+  {
+    "id": "2b82c48d-b95d-40ca-af73-163b2a19ba1b",
+    "name": "Espiye",
+    "cityId": "23ade6e4-3bc1-4959-9b9b-4dbf97cb8b05"
+  },
+  {
+    "id": "d6b2292a-8b2c-475b-b5b7-d91fa4d553e2",
+    "name": "Eynesil",
+    "cityId": "23ade6e4-3bc1-4959-9b9b-4dbf97cb8b05"
+  },
+  {
+    "id": "dc82f6b3-33bc-42b3-b52f-c0bec550c500",
+    "name": "Görele",
+    "cityId": "23ade6e4-3bc1-4959-9b9b-4dbf97cb8b05"
+  },
+  {
+    "id": "21f49191-1315-4785-a106-34e77d770cdf",
+    "name": "Güce",
+    "cityId": "23ade6e4-3bc1-4959-9b9b-4dbf97cb8b05"
+  },
+  {
+    "id": "d78cdbda-12c0-485c-8d55-52b14b988df3",
+    "name": "Keşap",
+    "cityId": "23ade6e4-3bc1-4959-9b9b-4dbf97cb8b05"
+  },
+  {
+    "id": "e5aa77c2-f946-4a23-b04b-70cc2644ff5b",
+    "name": "Merkez",
+    "cityId": "23ade6e4-3bc1-4959-9b9b-4dbf97cb8b05"
+  },
+  {
+    "id": "fdf702a5-4128-45fb-9afd-351ffd5bfc55",
+    "name": "Piraziz",
+    "cityId": "23ade6e4-3bc1-4959-9b9b-4dbf97cb8b05"
+  },
+  {
+    "id": "92c72570-8889-40ae-b21b-f93a4d788ec7",
+    "name": "Şebinkarahisar",
+    "cityId": "23ade6e4-3bc1-4959-9b9b-4dbf97cb8b05"
+  },
+  {
+    "id": "d7f564f4-fba8-4086-962a-ce9550058223",
+    "name": "Tirebolu",
+    "cityId": "23ade6e4-3bc1-4959-9b9b-4dbf97cb8b05"
+  },
+  {
+    "id": "b34555d3-3122-4a0d-b87d-c5771bbb9864",
+    "name": "Yağlıdere",
+    "cityId": "23ade6e4-3bc1-4959-9b9b-4dbf97cb8b05"
+  },
+  {
+    "id": "ab651fe9-039c-4e69-af05-4ad7e0b783e4",
+    "name": "Kelkit",
+    "cityId": "f2f9e0b5-0ee7-416b-b998-2b10917b9cf4"
+  },
+  {
+    "id": "464e800f-8b2d-4fd9-9452-630942db9f6b",
+    "name": "Köse",
+    "cityId": "f2f9e0b5-0ee7-416b-b998-2b10917b9cf4"
+  },
+  {
+    "id": "33502d7f-85d1-44c0-86fb-ea5528e9d2b2",
+    "name": "Kürtün",
+    "cityId": "f2f9e0b5-0ee7-416b-b998-2b10917b9cf4"
+  },
+  {
+    "id": "3353606b-271a-4196-95a9-2356add8e0a8",
+    "name": "Merkez",
+    "cityId": "f2f9e0b5-0ee7-416b-b998-2b10917b9cf4"
+  },
+  {
+    "id": "002f2b8c-f001-4a59-b75d-252d8c77069c",
+    "name": "Şiran",
+    "cityId": "f2f9e0b5-0ee7-416b-b998-2b10917b9cf4"
+  },
+  {
+    "id": "95580ab9-f409-49ad-9265-e0f14106d801",
+    "name": "Torul",
+    "cityId": "f2f9e0b5-0ee7-416b-b998-2b10917b9cf4"
+  },
+  {
+    "id": "84b2a013-a276-4c71-86ae-bddd41685694",
+    "name": "Çukurca",
+    "cityId": "41bc52cd-5c70-454b-8401-bb9fd18212f7"
+  },
+  {
+    "id": "07bc2c1b-fc67-4fcc-8a4c-7f7ac924708b",
+    "name": "Derecik",
+    "cityId": "41bc52cd-5c70-454b-8401-bb9fd18212f7"
+  },
+  {
+    "id": "390bf01f-cea6-4879-af0d-15345ed2c57e",
+    "name": "Merkez",
+    "cityId": "41bc52cd-5c70-454b-8401-bb9fd18212f7"
+  },
+  {
+    "id": "132e3f78-c9bb-4abf-a57e-2eb4ef29fa1a",
+    "name": "Şemdinli",
+    "cityId": "41bc52cd-5c70-454b-8401-bb9fd18212f7"
+  },
+  {
+    "id": "626234e1-9172-4771-83ab-b31655a2f38a",
+    "name": "Yüksekova",
+    "cityId": "41bc52cd-5c70-454b-8401-bb9fd18212f7"
+  },
+  {
+    "id": "3c6a8a1b-2bdb-43e9-8407-38bcd76b591e",
+    "name": "Altınözü",
+    "cityId": "ac8c14eb-9674-43bb-83b9-826a08a6c666"
+  },
+  {
+    "id": "df93024e-8484-4c43-a05c-2c0f2542c9e0",
+    "name": "Antakya",
+    "cityId": "ac8c14eb-9674-43bb-83b9-826a08a6c666"
+  },
+  {
+    "id": "d65bbe85-eb51-4e74-bde5-93829bca642d",
+    "name": "Arsuz",
+    "cityId": "ac8c14eb-9674-43bb-83b9-826a08a6c666"
+  },
+  {
+    "id": "986b54be-dff8-43be-9be3-bc8a3ddc19f9",
+    "name": "Belen",
+    "cityId": "ac8c14eb-9674-43bb-83b9-826a08a6c666"
+  },
+  {
+    "id": "a1a192c0-6186-4960-a9db-a0e1bd3268bd",
+    "name": "Defne",
+    "cityId": "ac8c14eb-9674-43bb-83b9-826a08a6c666"
+  },
+  {
+    "id": "a90a4cb6-a8c4-4c70-acbe-12a7161e703b",
+    "name": "Dörtyol",
+    "cityId": "ac8c14eb-9674-43bb-83b9-826a08a6c666"
+  },
+  {
+    "id": "a3f7d687-c428-43d7-a8ce-5a8019677f5e",
+    "name": "Erzin",
+    "cityId": "ac8c14eb-9674-43bb-83b9-826a08a6c666"
+  },
+  {
+    "id": "649f8f90-15a9-41c3-be81-355aae8c85bb",
+    "name": "Hassa",
+    "cityId": "ac8c14eb-9674-43bb-83b9-826a08a6c666"
+  },
+  {
+    "id": "de27aaa1-f2b4-4a7f-82e0-ba9d96c59ae7",
+    "name": "İskenderun",
+    "cityId": "ac8c14eb-9674-43bb-83b9-826a08a6c666"
+  },
+  {
+    "id": "bcb0ff9d-996d-464a-b68e-20de27380dc0",
+    "name": "Kırıkhan",
+    "cityId": "ac8c14eb-9674-43bb-83b9-826a08a6c666"
+  },
+  {
+    "id": "d2c85666-b485-4379-8dfe-4eef26786296",
+    "name": "Kumlu",
+    "cityId": "ac8c14eb-9674-43bb-83b9-826a08a6c666"
+  },
+  {
+    "id": "e431ebc9-57bc-46a6-bdfd-8612d6a1f79c",
+    "name": "Payas",
+    "cityId": "ac8c14eb-9674-43bb-83b9-826a08a6c666"
+  },
+  {
+    "id": "af2d810c-d1f1-4332-b7f8-4f9df0ddd1ee",
+    "name": "Reyhanlı",
+    "cityId": "ac8c14eb-9674-43bb-83b9-826a08a6c666"
+  },
+  {
+    "id": "9ea1a644-75b4-46f6-af0b-b2c5fe5d7888",
+    "name": "Samandağ",
+    "cityId": "ac8c14eb-9674-43bb-83b9-826a08a6c666"
+  },
+  {
+    "id": "d7dda033-3f4e-4fc3-aa63-310590fa603e",
+    "name": "Yayladağı",
+    "cityId": "ac8c14eb-9674-43bb-83b9-826a08a6c666"
+  },
+  {
+    "id": "e1973133-5db1-4bdb-b32d-8742eeb534d0",
+    "name": "Aralık",
+    "cityId": "9f5224a5-9b5a-4432-9b57-7c21538baff9"
+  },
+  {
+    "id": "c9f7520a-5e55-4d4e-9fc1-5dc384e72be4",
+    "name": "Karakoyunlu",
+    "cityId": "9f5224a5-9b5a-4432-9b57-7c21538baff9"
+  },
+  {
+    "id": "866eb226-522e-4f80-bb83-984b17d8010b",
+    "name": "Merkez",
+    "cityId": "9f5224a5-9b5a-4432-9b57-7c21538baff9"
+  },
+  {
+    "id": "ca47f9dd-bf87-42a7-853d-b42396e8a33b",
+    "name": "Tuzluca",
+    "cityId": "9f5224a5-9b5a-4432-9b57-7c21538baff9"
+  },
+  {
+    "id": "1055f69d-b721-4534-b8bf-a41cd7899c8b",
+    "name": "Aksu",
+    "cityId": "3ff45819-a93a-4fd5-bd7e-bb879ef618b7"
+  },
+  {
+    "id": "26ec86d6-1b62-45d4-9d42-f110c6c46783",
+    "name": "Atabey",
+    "cityId": "3ff45819-a93a-4fd5-bd7e-bb879ef618b7"
+  },
+  {
+    "id": "ed0d5f03-4e07-43dd-87f9-7379737abc73",
+    "name": "Eğirdir",
+    "cityId": "3ff45819-a93a-4fd5-bd7e-bb879ef618b7"
+  },
+  {
+    "id": "9960f4d0-46c3-46b0-bb8c-6f20eecfb97c",
+    "name": "Gelendost",
+    "cityId": "3ff45819-a93a-4fd5-bd7e-bb879ef618b7"
+  },
+  {
+    "id": "a1c0882d-67ea-465b-8e1e-534e5f967049",
+    "name": "Gönen",
+    "cityId": "3ff45819-a93a-4fd5-bd7e-bb879ef618b7"
+  },
+  {
+    "id": "daac5082-fef8-4bbf-98b9-0611459b7e5e",
+    "name": "Keçiborlu",
+    "cityId": "3ff45819-a93a-4fd5-bd7e-bb879ef618b7"
+  },
+  {
+    "id": "c023b29c-7852-45cd-a3c8-ce5411d43297",
+    "name": "Merkez",
+    "cityId": "3ff45819-a93a-4fd5-bd7e-bb879ef618b7"
+  },
+  {
+    "id": "4c83ae35-eb19-42c8-8f4c-b66bfc17a526",
+    "name": "Senirkent",
+    "cityId": "3ff45819-a93a-4fd5-bd7e-bb879ef618b7"
+  },
+  {
+    "id": "48603028-8ed6-46d2-8c6a-6ea350e77b95",
+    "name": "Sütçüler",
+    "cityId": "3ff45819-a93a-4fd5-bd7e-bb879ef618b7"
+  },
+  {
+    "id": "523d58e8-981f-4467-8a30-9e3adff381a0",
+    "name": "Şarkikaraağaç",
+    "cityId": "3ff45819-a93a-4fd5-bd7e-bb879ef618b7"
+  },
+  {
+    "id": "5a9ce0ca-1a9a-4e2b-9ce2-dd8154a63644",
+    "name": "Uluborlu",
+    "cityId": "3ff45819-a93a-4fd5-bd7e-bb879ef618b7"
+  },
+  {
+    "id": "8121b1d6-16af-4175-9a5d-bffd8b38904c",
+    "name": "Yalvaç",
+    "cityId": "3ff45819-a93a-4fd5-bd7e-bb879ef618b7"
+  },
+  {
+    "id": "ad5d8447-9f39-48c8-9109-1bdcc96c0149",
+    "name": "Yenişarbademli",
+    "cityId": "3ff45819-a93a-4fd5-bd7e-bb879ef618b7"
+  },
+  {
+    "id": "9e62f671-9f1b-48c6-ba8b-63246de4bc1d",
+    "name": "Adalar",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "9b2c5af6-8ea4-4b02-94f0-ed20c3718ccb",
+    "name": "Arnavutköy",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "6ff04ca9-0266-4ed0-accf-61a2b976c065",
+    "name": "Ataşehir",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "c088260a-8a25-46d6-aa84-64bab33a63df",
+    "name": "Avcılar",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "6dddf5a7-d474-4fc5-8978-8bcb1637c45c",
+    "name": "Bağcılar",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "1ea7069e-4bf4-44c4-8fde-177a90c7cb42",
+    "name": "Bahçelievler",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "0407120c-f8c6-47f5-9b0e-4b42457531e3",
+    "name": "Bakırköy",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "51a4b78b-e21d-41e9-aab9-4b1281ae679e",
+    "name": "Başakşehir",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "5a3739ed-6594-4539-80e5-83d5c481ea99",
+    "name": "Bayrampaşa",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "bde818ab-2e43-4faa-956b-7ab19d41a052",
+    "name": "Beşiktaş",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "17677183-aeaa-4c11-b428-3cc58cede145",
+    "name": "Beykoz",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "2e457c44-2656-4d88-b257-2a3e1ff3dda5",
+    "name": "Beylikdüzü",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "030b3c52-9f25-4b95-bbc7-ba75604d009b",
+    "name": "Beyoğlu",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "c8e00180-b3ee-45c1-a848-795a1b391166",
+    "name": "Büyükçekmece",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "256e7b2d-47e7-461a-b219-b6e542196dce",
+    "name": "Çatalca",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "7b6edc7a-646a-47f9-a09e-97d658d18e54",
+    "name": "Çekmeköy",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "83bd4666-ca73-4261-a327-162a7d400d09",
+    "name": "Esenler",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "a794265e-2526-4a86-bc13-acb181362816",
+    "name": "Esenyurt",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "490162c5-c853-4c57-9df1-c72efc8ea5cb",
+    "name": "Eyüpsultan",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "3bd4fbd4-dda9-4a7e-8d9d-45e46e39cf6d",
+    "name": "Fatih",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "5ee6fce4-0fe7-4fc1-b317-7507bdd61ee0",
+    "name": "Gaziosmanpaşa",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "8634a447-987b-462c-8162-26d05a88d497",
+    "name": "Güngören",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "8f4bad77-958f-4082-b99a-e087a94f0bef",
+    "name": "Kadıköy",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "9f6c6e56-0e39-4589-b6f7-844e86c66b4c",
+    "name": "Kağıthane",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "691d4d12-6442-4c56-82a9-826f144e0f67",
+    "name": "Kartal",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "90bae72c-f83e-4ee8-b3ec-ffc8666b926d",
+    "name": "Küçükçekmece",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "429deebd-01fa-4147-b042-0e465f70b060",
+    "name": "Maltepe",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "7fb98b11-6439-4da1-851d-9c69f43df8cc",
+    "name": "Pendik",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "b8ea4d25-ee45-442b-a264-2b6a06565279",
+    "name": "Sancaktepe",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "93723d6e-292c-4c2f-9660-7a65b0b14890",
+    "name": "Sarıyer",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "921867d8-f931-4d2c-8fa9-f1eb90a6c3db",
+    "name": "Silivri",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "a33a28e2-f960-4ab9-87f2-75dfb5dbd0b2",
+    "name": "Sultanbeyli",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "d294b7d1-b70e-46f8-9229-44d2e19b6373",
+    "name": "Sultangazi",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "d52044b0-e30b-4269-8d9c-e8aab25875aa",
+    "name": "Şile",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "e43cd603-91d7-460d-b9be-240a152a75df",
+    "name": "Şişli",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "1552acab-f07f-4b55-a334-1825ff93f4c9",
+    "name": "Tuzla",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "de722d60-d24c-4c79-add5-730c3467e875",
+    "name": "Ümraniye",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "208b202f-d366-4563-8104-5e9c4b5e6554",
+    "name": "Üsküdar",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "d07a19f5-66a5-4ea3-a12c-05fbb3ef89d6",
+    "name": "Zeytinburnu",
+    "cityId": "8086828b-94c4-4da3-b5c8-43d20988fea0"
+  },
+  {
+    "id": "ebefbdca-8ff7-4f2f-bfb1-5fb7560aa882",
+    "name": "Aliağa",
+    "cityId": "dfd40fec-0f97-41a2-af07-876193faa874"
+  },
+  {
+    "id": "3bf4bbac-3b74-430d-bc53-fdbf054fa89e",
+    "name": "Balçova",
+    "cityId": "dfd40fec-0f97-41a2-af07-876193faa874"
+  },
+  {
+    "id": "89fb6a15-62a7-414e-abbd-2ba65b21d79b",
+    "name": "Bayındır",
+    "cityId": "dfd40fec-0f97-41a2-af07-876193faa874"
+  },
+  {
+    "id": "c3bff1c6-ffd3-4986-8096-3ddad5846852",
+    "name": "Bayraklı",
+    "cityId": "dfd40fec-0f97-41a2-af07-876193faa874"
+  },
+  {
+    "id": "210b9050-4358-4c37-8061-a9c476cb946f",
+    "name": "Bergama",
+    "cityId": "dfd40fec-0f97-41a2-af07-876193faa874"
+  },
+  {
+    "id": "677bf149-c86e-45cd-99ee-e9f1846b3b91",
+    "name": "Beydağ",
+    "cityId": "dfd40fec-0f97-41a2-af07-876193faa874"
+  },
+  {
+    "id": "b15230df-d319-426b-a3ec-2c26b77aa898",
+    "name": "Bornova",
+    "cityId": "dfd40fec-0f97-41a2-af07-876193faa874"
+  },
+  {
+    "id": "8cc4734c-15a5-4386-8762-a604c4af6682",
+    "name": "Buca",
+    "cityId": "dfd40fec-0f97-41a2-af07-876193faa874"
+  },
+  {
+    "id": "75fe7705-5d79-47ad-945e-0d50a7804da6",
+    "name": "Çeşme",
+    "cityId": "dfd40fec-0f97-41a2-af07-876193faa874"
+  },
+  {
+    "id": "12e0fa5c-a7c4-45ed-ba15-f5c7b0c1ab61",
+    "name": "Çiğli",
+    "cityId": "dfd40fec-0f97-41a2-af07-876193faa874"
+  },
+  {
+    "id": "1a18075d-2e37-4459-98f3-5cd010469c86",
+    "name": "Dikili",
+    "cityId": "dfd40fec-0f97-41a2-af07-876193faa874"
+  },
+  {
+    "id": "2ddc7a78-367c-4c71-9434-467926558385",
+    "name": "Foça",
+    "cityId": "dfd40fec-0f97-41a2-af07-876193faa874"
+  },
+  {
+    "id": "d73111e0-f181-407f-b50f-78eb75b23076",
+    "name": "Gaziemir",
+    "cityId": "dfd40fec-0f97-41a2-af07-876193faa874"
+  },
+  {
+    "id": "5a5bc5ff-fad7-412d-b44d-a3415ff9debd",
+    "name": "Güzelbahçe",
+    "cityId": "dfd40fec-0f97-41a2-af07-876193faa874"
+  },
+  {
+    "id": "5a75ae8c-692f-4374-9731-165d321d6f2f",
+    "name": "Karabağlar",
+    "cityId": "dfd40fec-0f97-41a2-af07-876193faa874"
+  },
+  {
+    "id": "e54982f4-f4d4-448f-94ae-eb1c6bd82cb5",
+    "name": "Karaburun",
+    "cityId": "dfd40fec-0f97-41a2-af07-876193faa874"
+  },
+  {
+    "id": "41000eef-74e7-412e-b428-e728760587f7",
+    "name": "Karşıyaka",
+    "cityId": "dfd40fec-0f97-41a2-af07-876193faa874"
+  },
+  {
+    "id": "a6cad756-e3e4-4b65-91c1-a506468f65df",
+    "name": "Kemalpaşa",
+    "cityId": "dfd40fec-0f97-41a2-af07-876193faa874"
+  },
+  {
+    "id": "4521fc9c-d59a-4c69-b54c-c6363a28658c",
+    "name": "Kınık",
+    "cityId": "dfd40fec-0f97-41a2-af07-876193faa874"
+  },
+  {
+    "id": "01127286-424f-4611-9a9b-979400f291fb",
+    "name": "Kiraz",
+    "cityId": "dfd40fec-0f97-41a2-af07-876193faa874"
+  },
+  {
+    "id": "55a4ebdc-1777-4997-84fc-f2c25948eb71",
+    "name": "Konak",
+    "cityId": "dfd40fec-0f97-41a2-af07-876193faa874"
+  },
+  {
+    "id": "180edf1e-b774-4e08-8441-883a544db34d",
+    "name": "Menderes",
+    "cityId": "dfd40fec-0f97-41a2-af07-876193faa874"
+  },
+  {
+    "id": "b2b187be-9d84-49b9-88e7-a1f654df6706",
+    "name": "Menemen",
+    "cityId": "dfd40fec-0f97-41a2-af07-876193faa874"
+  },
+  {
+    "id": "c2a98eba-da7d-4f8e-a348-1f2911742b2e",
+    "name": "Narlıdere",
+    "cityId": "dfd40fec-0f97-41a2-af07-876193faa874"
+  },
+  {
+    "id": "914d9875-f2a8-4aed-9a44-ba217c756844",
+    "name": "Ödemiş",
+    "cityId": "dfd40fec-0f97-41a2-af07-876193faa874"
+  },
+  {
+    "id": "f7e8e00a-bcfb-4842-a7c4-34cea9dc9a0e",
+    "name": "Seferihisar",
+    "cityId": "dfd40fec-0f97-41a2-af07-876193faa874"
+  },
+  {
+    "id": "6a50d558-c454-4e6e-aa6c-aa20f218abca",
+    "name": "Selçuk",
+    "cityId": "dfd40fec-0f97-41a2-af07-876193faa874"
+  },
+  {
+    "id": "7e629138-8c15-4ebd-826c-4e55318392fd",
+    "name": "Tire",
+    "cityId": "dfd40fec-0f97-41a2-af07-876193faa874"
+  },
+  {
+    "id": "e9183a64-ca6c-4e7f-ac21-e9fddf4e8fc6",
+    "name": "Torbalı",
+    "cityId": "dfd40fec-0f97-41a2-af07-876193faa874"
+  },
+  {
+    "id": "eeae4c5d-b5bf-45a0-bf83-aae077953a44",
+    "name": "Urla",
+    "cityId": "dfd40fec-0f97-41a2-af07-876193faa874"
+  },
+  {
+    "id": "bbda2783-32c0-4b83-a627-d48aaae1608f",
+    "name": "Afşin",
+    "cityId": "caa7e3a4-de26-4208-b993-16310e9749c7"
+  },
+  {
+    "id": "fbb44019-7b53-427c-9705-969e7f338589",
+    "name": "Andırın",
+    "cityId": "caa7e3a4-de26-4208-b993-16310e9749c7"
+  },
+  {
+    "id": "26da0461-7d2f-4ba6-b620-6ceffbd3da8b",
+    "name": "Çağlayancerit",
+    "cityId": "caa7e3a4-de26-4208-b993-16310e9749c7"
+  },
+  {
+    "id": "62f3ff6f-d1b3-4c60-926f-bce1c59c9557",
+    "name": "Dulkadiroğlu",
+    "cityId": "caa7e3a4-de26-4208-b993-16310e9749c7"
+  },
+  {
+    "id": "e3cf6b71-b54a-4ce7-84ae-30ea12517661",
+    "name": "Ekinözü",
+    "cityId": "caa7e3a4-de26-4208-b993-16310e9749c7"
+  },
+  {
+    "id": "74a154a0-ea5b-4b4f-ae5a-25368fe8e06e",
+    "name": "Elbistan",
+    "cityId": "caa7e3a4-de26-4208-b993-16310e9749c7"
+  },
+  {
+    "id": "45dd5c61-ba06-46f0-8a43-64bf45ae6cb7",
+    "name": "Göksun",
+    "cityId": "caa7e3a4-de26-4208-b993-16310e9749c7"
+  },
+  {
+    "id": "2342371a-ece9-4aa6-b1e6-030cb8d4a1a3",
+    "name": "Nurhak",
+    "cityId": "caa7e3a4-de26-4208-b993-16310e9749c7"
+  },
+  {
+    "id": "626919fb-14e6-4531-b3b8-af66f610cb19",
+    "name": "Onikişubat",
+    "cityId": "caa7e3a4-de26-4208-b993-16310e9749c7"
+  },
+  {
+    "id": "adf25706-59b5-4ed3-87d6-bd904b9add56",
+    "name": "Pazarcık",
+    "cityId": "caa7e3a4-de26-4208-b993-16310e9749c7"
+  },
+  {
+    "id": "0ca3cb60-d4bc-4c08-aab3-fa367405caec",
+    "name": "Türkoğlu",
+    "cityId": "caa7e3a4-de26-4208-b993-16310e9749c7"
+  },
+  {
+    "id": "2ecc86c7-fe6d-4390-848b-8e17c8d1da68",
+    "name": "Eflani",
+    "cityId": "dcc2e5be-e8d5-456c-86b7-d9c0505bb065"
+  },
+  {
+    "id": "3b56ed5a-939c-46f6-ac49-842eea8bd0d3",
+    "name": "Eskipazar",
+    "cityId": "dcc2e5be-e8d5-456c-86b7-d9c0505bb065"
+  },
+  {
+    "id": "9d3d5802-1116-481d-8509-7acb20a96796",
+    "name": "Merkez",
+    "cityId": "dcc2e5be-e8d5-456c-86b7-d9c0505bb065"
+  },
+  {
+    "id": "0bb8a7b5-1f58-4d69-9afb-8b31b0cba952",
+    "name": "Ovacık",
+    "cityId": "dcc2e5be-e8d5-456c-86b7-d9c0505bb065"
+  },
+  {
+    "id": "6638a59d-717f-4f3b-a119-495078c26b15",
+    "name": "Safranbolu",
+    "cityId": "dcc2e5be-e8d5-456c-86b7-d9c0505bb065"
+  },
+  {
+    "id": "f0a5b01e-abfe-4f63-abaa-911eb1c3d524",
+    "name": "Yenice",
+    "cityId": "dcc2e5be-e8d5-456c-86b7-d9c0505bb065"
+  },
+  {
+    "id": "8c15e5d0-c4ce-44f6-bc91-294f147ed4fb",
+    "name": "Ayrancı",
+    "cityId": "497b063a-4ca3-40be-b9d5-d9ab70b27944"
+  },
+  {
+    "id": "37ed8be4-7f7a-476b-92f8-28fd9790c8a1",
+    "name": "Başyayla",
+    "cityId": "497b063a-4ca3-40be-b9d5-d9ab70b27944"
+  },
+  {
+    "id": "1bafc576-452f-4e47-8a90-e935b4b695ab",
+    "name": "Ermenek",
+    "cityId": "497b063a-4ca3-40be-b9d5-d9ab70b27944"
+  },
+  {
+    "id": "048655ca-0514-4261-861d-658dbd037d0e",
+    "name": "Kazımkarabekir",
+    "cityId": "497b063a-4ca3-40be-b9d5-d9ab70b27944"
+  },
+  {
+    "id": "a003f6a6-8ce3-4e88-b1bd-b60f0c8c06d9",
+    "name": "Merkez",
+    "cityId": "497b063a-4ca3-40be-b9d5-d9ab70b27944"
+  },
+  {
+    "id": "e658f74f-1e3b-46aa-b869-fd9e18f6f7e5",
+    "name": "Sarıveliler",
+    "cityId": "497b063a-4ca3-40be-b9d5-d9ab70b27944"
+  },
+  {
+    "id": "5d463f6b-2dc8-4049-b750-60ef7a5be16a",
+    "name": "Akyaka",
+    "cityId": "75c7ae96-ef9b-4a4c-bfbb-9acb81d1c078"
+  },
+  {
+    "id": "2dd91fe0-58d4-40b2-a7ea-dd508c1b695c",
+    "name": "Arpaçay",
+    "cityId": "75c7ae96-ef9b-4a4c-bfbb-9acb81d1c078"
+  },
+  {
+    "id": "c94467eb-fb03-491c-bd35-67d5a38bb152",
+    "name": "Digor",
+    "cityId": "75c7ae96-ef9b-4a4c-bfbb-9acb81d1c078"
+  },
+  {
+    "id": "ddfbc17c-8eab-4a90-b251-aedf96fab708",
+    "name": "Kağızman",
+    "cityId": "75c7ae96-ef9b-4a4c-bfbb-9acb81d1c078"
+  },
+  {
+    "id": "dc857ee8-4602-447e-9f0c-041eac597e03",
+    "name": "Merkez",
+    "cityId": "75c7ae96-ef9b-4a4c-bfbb-9acb81d1c078"
+  },
+  {
+    "id": "bbddeedf-30d7-4714-96a6-034087e4f541",
+    "name": "Sarıkamış",
+    "cityId": "75c7ae96-ef9b-4a4c-bfbb-9acb81d1c078"
+  },
+  {
+    "id": "c14afa06-7fd1-482a-b5ac-98f9925f0df2",
+    "name": "Selim",
+    "cityId": "75c7ae96-ef9b-4a4c-bfbb-9acb81d1c078"
+  },
+  {
+    "id": "6fdd3b41-a955-46c7-8d28-61f1fde56d10",
+    "name": "Susuz",
+    "cityId": "75c7ae96-ef9b-4a4c-bfbb-9acb81d1c078"
+  },
+  {
+    "id": "500ee54f-4826-456b-a4bf-59120734b41c",
+    "name": "Abana",
+    "cityId": "4235cc3b-33a0-4c13-9ab8-f2848bbd4f99"
+  },
+  {
+    "id": "65db5c1e-f7b9-49c9-926d-634165860ee7",
+    "name": "Ağlı",
+    "cityId": "4235cc3b-33a0-4c13-9ab8-f2848bbd4f99"
+  },
+  {
+    "id": "52ac4400-a296-4f34-94aa-7e0b844a0bbd",
+    "name": "Araç",
+    "cityId": "4235cc3b-33a0-4c13-9ab8-f2848bbd4f99"
+  },
+  {
+    "id": "cbb72cfa-1477-4bca-904f-68c59d9f6d9f",
+    "name": "Azdavay",
+    "cityId": "4235cc3b-33a0-4c13-9ab8-f2848bbd4f99"
+  },
+  {
+    "id": "d62896a9-491c-41df-9d1e-2406a64ffba3",
+    "name": "Bozkurt",
+    "cityId": "4235cc3b-33a0-4c13-9ab8-f2848bbd4f99"
+  },
+  {
+    "id": "f0a0dfdf-98c8-49cb-bed9-f6793517fd4c",
+    "name": "Cide",
+    "cityId": "4235cc3b-33a0-4c13-9ab8-f2848bbd4f99"
+  },
+  {
+    "id": "4a29a9a0-9a53-4bc8-8c5a-351f21a6f67c",
+    "name": "Çatalzeytin",
+    "cityId": "4235cc3b-33a0-4c13-9ab8-f2848bbd4f99"
+  },
+  {
+    "id": "104181dc-4724-4f55-9368-cdf91d946488",
+    "name": "Daday",
+    "cityId": "4235cc3b-33a0-4c13-9ab8-f2848bbd4f99"
+  },
+  {
+    "id": "91b2f2b4-aabf-4e17-9bf2-73e827fd6d2e",
+    "name": "Devrekani",
+    "cityId": "4235cc3b-33a0-4c13-9ab8-f2848bbd4f99"
+  },
+  {
+    "id": "280051ac-fd95-42de-86e8-434a0e048f20",
+    "name": "Doğanyurt",
+    "cityId": "4235cc3b-33a0-4c13-9ab8-f2848bbd4f99"
+  },
+  {
+    "id": "3d0f7540-72bc-4025-808a-251215fe8ba4",
+    "name": "Hanönü",
+    "cityId": "4235cc3b-33a0-4c13-9ab8-f2848bbd4f99"
+  },
+  {
+    "id": "3e6113be-39c6-46c6-b784-0645cfcf51b9",
+    "name": "İhsangazi",
+    "cityId": "4235cc3b-33a0-4c13-9ab8-f2848bbd4f99"
+  },
+  {
+    "id": "62d1f988-82f6-4c70-a44d-044d6cdaa44e",
+    "name": "İnebolu",
+    "cityId": "4235cc3b-33a0-4c13-9ab8-f2848bbd4f99"
+  },
+  {
+    "id": "a747559c-c6dd-446c-8947-b8ec4f83bd08",
+    "name": "Küre",
+    "cityId": "4235cc3b-33a0-4c13-9ab8-f2848bbd4f99"
+  },
+  {
+    "id": "df0183bf-304e-4e94-a5a2-ddaadf2bc3f6",
+    "name": "Merkez",
+    "cityId": "4235cc3b-33a0-4c13-9ab8-f2848bbd4f99"
+  },
+  {
+    "id": "f10633f1-87f9-4af5-8972-56a33d1765d9",
+    "name": "Pınarbaşı",
+    "cityId": "4235cc3b-33a0-4c13-9ab8-f2848bbd4f99"
+  },
+  {
+    "id": "790ee19e-1571-471f-9e22-82e6fa1e9fb4",
+    "name": "Seydiler",
+    "cityId": "4235cc3b-33a0-4c13-9ab8-f2848bbd4f99"
+  },
+  {
+    "id": "18aa551c-c897-432c-9bb7-defadf204afc",
+    "name": "Şenpazar",
+    "cityId": "4235cc3b-33a0-4c13-9ab8-f2848bbd4f99"
+  },
+  {
+    "id": "aa222c72-6e26-413c-932e-c0d5d397a3a3",
+    "name": "Taşköprü",
+    "cityId": "4235cc3b-33a0-4c13-9ab8-f2848bbd4f99"
+  },
+  {
+    "id": "4e1cc74f-5b09-4fbc-8592-fc6000239ce2",
+    "name": "Tosya",
+    "cityId": "4235cc3b-33a0-4c13-9ab8-f2848bbd4f99"
+  },
+  {
+    "id": "da7c1bed-a1e5-4918-b6b2-d2751f11c26a",
+    "name": "Akkışla",
+    "cityId": "c90ab6c6-55a1-4ad3-87db-1fbc2157be17"
+  },
+  {
+    "id": "84aa7570-c51f-45a0-9dac-74175ce6d786",
+    "name": "Bünyan",
+    "cityId": "c90ab6c6-55a1-4ad3-87db-1fbc2157be17"
+  },
+  {
+    "id": "aec0218b-ccd0-4752-baac-24666490a51c",
+    "name": "Develi",
+    "cityId": "c90ab6c6-55a1-4ad3-87db-1fbc2157be17"
+  },
+  {
+    "id": "862e3079-591f-4c90-ab5e-afe752150f34",
+    "name": "Felahiye",
+    "cityId": "c90ab6c6-55a1-4ad3-87db-1fbc2157be17"
+  },
+  {
+    "id": "9448523c-e44b-4c51-82e0-5bb88848365c",
+    "name": "Hacılar",
+    "cityId": "c90ab6c6-55a1-4ad3-87db-1fbc2157be17"
+  },
+  {
+    "id": "2e39127e-cbc0-44de-b5c5-828b8be5196c",
+    "name": "İncesu",
+    "cityId": "c90ab6c6-55a1-4ad3-87db-1fbc2157be17"
+  },
+  {
+    "id": "989cf231-295b-47fd-be6f-51ce1c3cdcd7",
+    "name": "Kocasinan",
+    "cityId": "c90ab6c6-55a1-4ad3-87db-1fbc2157be17"
+  },
+  {
+    "id": "6140dc85-ab15-45eb-91f6-bc5cdea4a8c6",
+    "name": "Melikgazi",
+    "cityId": "c90ab6c6-55a1-4ad3-87db-1fbc2157be17"
+  },
+  {
+    "id": "87151198-b81d-4b23-aeba-f5fe2a9c46db",
+    "name": "Özvatan",
+    "cityId": "c90ab6c6-55a1-4ad3-87db-1fbc2157be17"
+  },
+  {
+    "id": "a4c06098-818a-41b1-89d6-2779dcaf3cc7",
+    "name": "Pınarbaşı",
+    "cityId": "c90ab6c6-55a1-4ad3-87db-1fbc2157be17"
+  },
+  {
+    "id": "b8936f86-d050-40cb-8a87-ca53486570f0",
+    "name": "Sarıoğlan",
+    "cityId": "c90ab6c6-55a1-4ad3-87db-1fbc2157be17"
+  },
+  {
+    "id": "bc2a2f79-e6a2-4e41-b7a6-b68f8813cd8b",
+    "name": "Sarız",
+    "cityId": "c90ab6c6-55a1-4ad3-87db-1fbc2157be17"
+  },
+  {
+    "id": "64ba2c57-676a-4b46-9a54-c49ffad9345a",
+    "name": "Talas",
+    "cityId": "c90ab6c6-55a1-4ad3-87db-1fbc2157be17"
+  },
+  {
+    "id": "3a94a7cc-0e5f-427b-ab39-85df7a32dda1",
+    "name": "Tomarza",
+    "cityId": "c90ab6c6-55a1-4ad3-87db-1fbc2157be17"
+  },
+  {
+    "id": "5c16a715-bafe-4251-beec-99436946bd3f",
+    "name": "Yahyalı",
+    "cityId": "c90ab6c6-55a1-4ad3-87db-1fbc2157be17"
+  },
+  {
+    "id": "14ccf057-134f-49aa-8a75-30d7ca911cf8",
+    "name": "Yeşilhisar",
+    "cityId": "c90ab6c6-55a1-4ad3-87db-1fbc2157be17"
+  },
+  {
+    "id": "d08b1319-d3c4-438f-a7df-57c8b340082d",
+    "name": "Bahşılı",
+    "cityId": "e31dbb90-dc4a-4c90-b613-d6f17f6ccede"
+  },
+  {
+    "id": "9b2081c4-5389-40da-bd1b-5db739b7498d",
+    "name": "Balışeyh",
+    "cityId": "e31dbb90-dc4a-4c90-b613-d6f17f6ccede"
+  },
+  {
+    "id": "72b719f7-ee5e-46b6-b3bb-e0d4de61de79",
+    "name": "Çelebi",
+    "cityId": "e31dbb90-dc4a-4c90-b613-d6f17f6ccede"
+  },
+  {
+    "id": "079618cb-e8b0-4279-ba3b-56642e39d3db",
+    "name": "Delice",
+    "cityId": "e31dbb90-dc4a-4c90-b613-d6f17f6ccede"
+  },
+  {
+    "id": "3cbe0d75-aa21-46c6-b603-959e2ebe383e",
+    "name": "Karakeçili",
+    "cityId": "e31dbb90-dc4a-4c90-b613-d6f17f6ccede"
+  },
+  {
+    "id": "83a38646-3d3e-410e-b619-994fb7df25ef",
+    "name": "Keskin",
+    "cityId": "e31dbb90-dc4a-4c90-b613-d6f17f6ccede"
+  },
+  {
+    "id": "e3808650-7d81-42b1-a246-ecf2ff1cca9d",
+    "name": "Merkez",
+    "cityId": "e31dbb90-dc4a-4c90-b613-d6f17f6ccede"
+  },
+  {
+    "id": "3e8a6a6c-2e7b-4c91-98f0-4a4870ce3089",
+    "name": "Sulakyurt",
+    "cityId": "e31dbb90-dc4a-4c90-b613-d6f17f6ccede"
+  },
+  {
+    "id": "5bd76a8a-27f8-42f6-94aa-0aa4ac72c940",
+    "name": "Yahşihan",
+    "cityId": "e31dbb90-dc4a-4c90-b613-d6f17f6ccede"
+  },
+  {
+    "id": "19fa1eb9-9666-438c-819f-d845bf70fd10",
+    "name": "Babaeski",
+    "cityId": "95f081cc-6964-487c-a3d4-4a5f5bc8bc17"
+  },
+  {
+    "id": "74b8395b-a25f-403d-a367-6ee5215dcbba",
+    "name": "Demirköy",
+    "cityId": "95f081cc-6964-487c-a3d4-4a5f5bc8bc17"
+  },
+  {
+    "id": "e98a3b66-7048-4f67-8afc-b9e2503023fa",
+    "name": "Kofçaz",
+    "cityId": "95f081cc-6964-487c-a3d4-4a5f5bc8bc17"
+  },
+  {
+    "id": "be03bf4c-bb80-4379-b107-f87a2f6d1e82",
+    "name": "Lüleburgaz",
+    "cityId": "95f081cc-6964-487c-a3d4-4a5f5bc8bc17"
+  },
+  {
+    "id": "0727bb76-4cc7-4c5b-8f0e-0a1d462e6450",
+    "name": "Merkez",
+    "cityId": "95f081cc-6964-487c-a3d4-4a5f5bc8bc17"
+  },
+  {
+    "id": "0a9e5b5e-42be-4027-be76-6aff4f681742",
+    "name": "Pehlivanköy",
+    "cityId": "95f081cc-6964-487c-a3d4-4a5f5bc8bc17"
+  },
+  {
+    "id": "e30a41e9-0134-40e3-aed2-4d3902d622ea",
+    "name": "Pınarhisar",
+    "cityId": "95f081cc-6964-487c-a3d4-4a5f5bc8bc17"
+  },
+  {
+    "id": "5214f62a-8908-4fcc-9d82-7f4f8dd1eb16",
+    "name": "Vize",
+    "cityId": "95f081cc-6964-487c-a3d4-4a5f5bc8bc17"
+  },
+  {
+    "id": "0ee85c51-3083-45f4-bf3e-f05acd1c90bb",
+    "name": "Akçakent",
+    "cityId": "4c9f45ac-9a11-4b5c-b899-ab96e84271e0"
+  },
+  {
+    "id": "70b40ed4-2e5f-47d0-abf7-79c9bceaa564",
+    "name": "Akpınar",
+    "cityId": "4c9f45ac-9a11-4b5c-b899-ab96e84271e0"
+  },
+  {
+    "id": "84b12b90-0d59-48b0-baa6-a080cdf23115",
+    "name": "Boztepe",
+    "cityId": "4c9f45ac-9a11-4b5c-b899-ab96e84271e0"
+  },
+  {
+    "id": "7c2b5311-1e85-49e5-aa0a-e3b6a195e43c",
+    "name": "Çiçekdağı",
+    "cityId": "4c9f45ac-9a11-4b5c-b899-ab96e84271e0"
+  },
+  {
+    "id": "4d338976-d160-4fcc-be0b-8e27e071facc",
+    "name": "Kaman",
+    "cityId": "4c9f45ac-9a11-4b5c-b899-ab96e84271e0"
+  },
+  {
+    "id": "a02979f7-a34e-4ad6-974b-7b07f2fed03e",
+    "name": "Merkez",
+    "cityId": "4c9f45ac-9a11-4b5c-b899-ab96e84271e0"
+  },
+  {
+    "id": "b7fec50d-d852-488b-8815-f70a8f02ca3e",
+    "name": "Mucur",
+    "cityId": "4c9f45ac-9a11-4b5c-b899-ab96e84271e0"
+  },
+  {
+    "id": "2426490d-9936-4fed-be66-6d2056d2e5ae",
+    "name": "Elbeyli",
+    "cityId": "0100d6d1-151c-41c9-8636-e4aad4d4a9dc"
+  },
+  {
+    "id": "bda61243-ce40-41e0-ade4-bf960d6d1477",
+    "name": "Merkez",
+    "cityId": "0100d6d1-151c-41c9-8636-e4aad4d4a9dc"
+  },
+  {
+    "id": "1548d0ee-0ad6-439e-b214-6655be9ccd45",
+    "name": "Musabeyli",
+    "cityId": "0100d6d1-151c-41c9-8636-e4aad4d4a9dc"
+  },
+  {
+    "id": "9b3b639b-fc0a-4d3c-a019-71c938ac0198",
+    "name": "Polateli",
+    "cityId": "0100d6d1-151c-41c9-8636-e4aad4d4a9dc"
+  },
+  {
+    "id": "74b72f78-9ea4-4c44-b91e-dbf311b4cdde",
+    "name": "Başiskele",
+    "cityId": "2a074ccc-7ff3-4fc3-be61-63ede6c7a5b5"
+  },
+  {
+    "id": "3f821b9f-bb88-4b74-a797-4db5eba89c48",
+    "name": "Çayırova",
+    "cityId": "2a074ccc-7ff3-4fc3-be61-63ede6c7a5b5"
+  },
+  {
+    "id": "adacf002-c00b-4b71-b161-d423ce6f0655",
+    "name": "Darıca",
+    "cityId": "2a074ccc-7ff3-4fc3-be61-63ede6c7a5b5"
+  },
+  {
+    "id": "4d688f5b-f7e0-4abf-8ac7-1c85f47c59a2",
+    "name": "Derince",
+    "cityId": "2a074ccc-7ff3-4fc3-be61-63ede6c7a5b5"
+  },
+  {
+    "id": "b96c00fd-0db1-4f99-a0b9-12e828f11ee2",
+    "name": "Dilovası",
+    "cityId": "2a074ccc-7ff3-4fc3-be61-63ede6c7a5b5"
+  },
+  {
+    "id": "b355e380-4928-4eed-bce4-d65cad1b09a4",
+    "name": "Gebze",
+    "cityId": "2a074ccc-7ff3-4fc3-be61-63ede6c7a5b5"
+  },
+  {
+    "id": "5c961814-f205-4c86-af96-bf528ae00b51",
+    "name": "Gölcük",
+    "cityId": "2a074ccc-7ff3-4fc3-be61-63ede6c7a5b5"
+  },
+  {
+    "id": "db44cf37-0e87-40e5-9e51-8d9190422d4f",
+    "name": "İzmit",
+    "cityId": "2a074ccc-7ff3-4fc3-be61-63ede6c7a5b5"
+  },
+  {
+    "id": "9cef3017-6389-45a5-8b40-d421ee65f5ec",
+    "name": "Kandıra",
+    "cityId": "2a074ccc-7ff3-4fc3-be61-63ede6c7a5b5"
+  },
+  {
+    "id": "84d41e74-b612-4feb-ad17-cda6d20e1f5c",
+    "name": "Karamürsel",
+    "cityId": "2a074ccc-7ff3-4fc3-be61-63ede6c7a5b5"
+  },
+  {
+    "id": "6f45b962-a321-4d48-a1bf-a6540b1511c0",
+    "name": "Kartepe",
+    "cityId": "2a074ccc-7ff3-4fc3-be61-63ede6c7a5b5"
+  },
+  {
+    "id": "2a3ec956-34aa-4d3e-89ff-2f27f011860c",
+    "name": "Körfez",
+    "cityId": "2a074ccc-7ff3-4fc3-be61-63ede6c7a5b5"
+  },
+  {
+    "id": "0a7ce893-d41a-4b99-9830-05e17593cb76",
+    "name": "Ahırlı",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "360b7984-d91c-42a8-a121-c7c368f8d9ff",
+    "name": "Akören",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "b2c00db2-11b1-46b0-9a4a-bbb60912b5b6",
+    "name": "Akşehir",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "2a7c3f89-1277-43d7-a77f-6cedc15fc876",
+    "name": "Altınekin",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "65b4d6f0-d4c8-469e-8da8-808e75009f4d",
+    "name": "Beyşehir",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "0fdfc8f3-a24b-46f2-bf78-9d3a55858a9a",
+    "name": "Bozkır",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "048435a2-745f-4b88-a98e-adb3b39f053f",
+    "name": "Cihanbeyli",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "5427448b-ef48-4ee5-ada2-c34652aee299",
+    "name": "Çeltik",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "939ca8c4-28b9-4da5-9741-d2d5c772db89",
+    "name": "Çumra",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "659d5ba5-982e-4866-af5e-fdc6e7c527bd",
+    "name": "Derbent",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "232f3075-ce1c-494d-88bd-f6e5a449db99",
+    "name": "Derebucak",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "913220a6-742f-4b5e-a74d-f8eef1cd6244",
+    "name": "Doğanhisar",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "74b44f35-4305-4f28-b23a-cc69e6a905c4",
+    "name": "Emirgazi",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "fc57c71a-2210-4dbc-a0d6-1e9dfff18d39",
+    "name": "Ereğli",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "70f562c2-98e7-4969-a975-9953b53dcace",
+    "name": "Güneysınır",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "b31a0d25-e4d3-47da-af0e-df9339dd3d75",
+    "name": "Hadim",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "2ba98418-b10f-43ed-af94-e9bdbce27ccf",
+    "name": "Halkapınar",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "42bc9ba8-de93-463e-a02a-8170cf6e1b5d",
+    "name": "Hüyük",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "306eb46a-9bad-4567-bb66-3bf31c7d5821",
+    "name": "Ilgın",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "99ad8620-070f-4afd-a99a-154ec42a1127",
+    "name": "Kadınhanı",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "82a6d258-2d11-48e5-8648-7b5bc2475d26",
+    "name": "Karapınar",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "78686a2a-bf1d-454b-9ee4-47a3daa67048",
+    "name": "Karatay",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "30868a01-613c-49b0-a46d-ab93b4812558",
+    "name": "Kulu",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "6671805f-bece-4793-b887-921d73661a0e",
+    "name": "Meram",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "f46e1b0f-c690-4286-b2ad-fdd95afc0122",
+    "name": "Sarayönü",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "c90d0e2d-b664-4072-bb82-ed82e8f2b38b",
+    "name": "Selçuklu",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "ad5f6b12-0efa-40cc-b5b3-95fa3dbb21f8",
+    "name": "Seydişehir",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "8e1fa2f5-3c9a-4e8c-bdd2-121bcbf2cf30",
+    "name": "Taşkent",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "1486d78b-9744-41d3-9320-8bd27d2d08cf",
+    "name": "Tuzlukçu",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "6f66da32-6629-4a7b-aa4e-e33a44c2d489",
+    "name": "Yalıhüyük",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "c7cb7e2e-2291-4040-a391-472b3ca352ca",
+    "name": "Yunak",
+    "cityId": "3df1a81a-fc0e-41a3-a221-add8db806b22"
+  },
+  {
+    "id": "7f5dead4-766e-4af9-95d7-2953b2605e3f",
+    "name": "Altıntaş",
+    "cityId": "77cfeae0-3c4e-49ee-932c-763e9279aec5"
+  },
+  {
+    "id": "4b0e3f01-93c9-4843-ae8c-b991798b275e",
+    "name": "Aslanapa",
+    "cityId": "77cfeae0-3c4e-49ee-932c-763e9279aec5"
+  },
+  {
+    "id": "5e8780f0-397b-4d50-b863-38c3c94e02c9",
+    "name": "Çavdarhisar",
+    "cityId": "77cfeae0-3c4e-49ee-932c-763e9279aec5"
+  },
+  {
+    "id": "78f99944-425b-47e3-ba22-aef51c0f3c81",
+    "name": "Domaniç",
+    "cityId": "77cfeae0-3c4e-49ee-932c-763e9279aec5"
+  },
+  {
+    "id": "d9ab0bbc-0cdd-4206-ab44-68c95fb5a0d7",
+    "name": "Dumlupınar",
+    "cityId": "77cfeae0-3c4e-49ee-932c-763e9279aec5"
+  },
+  {
+    "id": "d0ad29e2-8e83-439c-9378-c7fe8823fc4b",
+    "name": "Emet",
+    "cityId": "77cfeae0-3c4e-49ee-932c-763e9279aec5"
+  },
+  {
+    "id": "4497745b-cd0e-40e9-b2a0-7bf94c02a507",
+    "name": "Gediz",
+    "cityId": "77cfeae0-3c4e-49ee-932c-763e9279aec5"
+  },
+  {
+    "id": "9ab42015-7b97-4467-9086-222fbbebbabc",
+    "name": "Hisarcık",
+    "cityId": "77cfeae0-3c4e-49ee-932c-763e9279aec5"
+  },
+  {
+    "id": "d6d6be52-4e6c-46ca-a6f6-c659b2c53e34",
+    "name": "Merkez",
+    "cityId": "77cfeae0-3c4e-49ee-932c-763e9279aec5"
+  },
+  {
+    "id": "6b308613-dffe-48b6-b15d-84c776570517",
+    "name": "Pazarlar",
+    "cityId": "77cfeae0-3c4e-49ee-932c-763e9279aec5"
+  },
+  {
+    "id": "79d79d1d-3f4f-42f9-bc3e-8b48f0cc6045",
+    "name": "Simav",
+    "cityId": "77cfeae0-3c4e-49ee-932c-763e9279aec5"
+  },
+  {
+    "id": "d2cbbee7-8caa-4541-ab2e-ae517ca972d4",
+    "name": "Şaphane",
+    "cityId": "77cfeae0-3c4e-49ee-932c-763e9279aec5"
+  },
+  {
+    "id": "5399cef3-ad08-4dc4-a14e-885708ceac22",
+    "name": "Tavşanlı",
+    "cityId": "77cfeae0-3c4e-49ee-932c-763e9279aec5"
+  },
+  {
+    "id": "1e74ba52-1953-4147-8c9b-783bd6d1d069",
+    "name": "Akçadağ",
+    "cityId": "b0c7a183-61fb-4f61-99ea-3a1081057aec"
+  },
+  {
+    "id": "8b450a9e-8b28-440f-b2b9-aa10aaaf7df8",
+    "name": "Arapgir",
+    "cityId": "b0c7a183-61fb-4f61-99ea-3a1081057aec"
+  },
+  {
+    "id": "b13ece33-37e9-4bb7-9973-79a1674d6c17",
+    "name": "Arguvan",
+    "cityId": "b0c7a183-61fb-4f61-99ea-3a1081057aec"
+  },
+  {
+    "id": "39e1e407-0653-45e8-8d77-2ee4918ede54",
+    "name": "Battalgazi",
+    "cityId": "b0c7a183-61fb-4f61-99ea-3a1081057aec"
+  },
+  {
+    "id": "09b089e6-5df3-4c2d-b559-a7388b11b754",
+    "name": "Darende",
+    "cityId": "b0c7a183-61fb-4f61-99ea-3a1081057aec"
+  },
+  {
+    "id": "f7b057f0-73fe-49bf-a80c-303674366d62",
+    "name": "Doğanşehir",
+    "cityId": "b0c7a183-61fb-4f61-99ea-3a1081057aec"
+  },
+  {
+    "id": "112cf81d-b6c7-4e50-bbee-53879f00fd19",
+    "name": "Doğanyol",
+    "cityId": "b0c7a183-61fb-4f61-99ea-3a1081057aec"
+  },
+  {
+    "id": "a4fc17cd-7ce7-493f-820d-b8416988501b",
+    "name": "Hekimhan",
+    "cityId": "b0c7a183-61fb-4f61-99ea-3a1081057aec"
+  },
+  {
+    "id": "90acb229-f317-4e92-8f42-adc4d29de0e8",
+    "name": "Kale",
+    "cityId": "b0c7a183-61fb-4f61-99ea-3a1081057aec"
+  },
+  {
+    "id": "9fa6875d-d117-4120-929a-e7d5d06f778e",
+    "name": "Kuluncak",
+    "cityId": "b0c7a183-61fb-4f61-99ea-3a1081057aec"
+  },
+  {
+    "id": "4153dc3c-19a9-4faa-bad2-b0c4b8aa0735",
+    "name": "Pütürge",
+    "cityId": "b0c7a183-61fb-4f61-99ea-3a1081057aec"
+  },
+  {
+    "id": "0ce7b682-2422-45c0-83aa-dbd6161ddc8b",
+    "name": "Yazıhan",
+    "cityId": "b0c7a183-61fb-4f61-99ea-3a1081057aec"
+  },
+  {
+    "id": "0a3012ea-72b2-4b10-baf4-df16f9b8b2b5",
+    "name": "Yeşilyurt",
+    "cityId": "b0c7a183-61fb-4f61-99ea-3a1081057aec"
+  },
+  {
+    "id": "7bc9ae1c-6564-458b-a24d-b076305fc74c",
+    "name": "Ahmetli",
+    "cityId": "42e73cc3-099d-44ac-86b6-428cf63bde28"
+  },
+  {
+    "id": "77028ece-8324-421c-9e71-a07282bb0f1c",
+    "name": "Akhisar",
+    "cityId": "42e73cc3-099d-44ac-86b6-428cf63bde28"
+  },
+  {
+    "id": "af1f9378-e72e-416d-a0d8-862519642815",
+    "name": "Alaşehir",
+    "cityId": "42e73cc3-099d-44ac-86b6-428cf63bde28"
+  },
+  {
+    "id": "9070021c-7717-4de0-b30b-7cf696fc7e2a",
+    "name": "Demirci",
+    "cityId": "42e73cc3-099d-44ac-86b6-428cf63bde28"
+  },
+  {
+    "id": "b2fe7ce5-a12b-4173-a002-f5ad2f7c61de",
+    "name": "Gölmarmara",
+    "cityId": "42e73cc3-099d-44ac-86b6-428cf63bde28"
+  },
+  {
+    "id": "f495a364-3859-4394-b08f-ecb861322376",
+    "name": "Gördes",
+    "cityId": "42e73cc3-099d-44ac-86b6-428cf63bde28"
+  },
+  {
+    "id": "64afbaed-ad1e-4ab7-95e3-6ebe4d998aff",
+    "name": "Kırkağaç",
+    "cityId": "42e73cc3-099d-44ac-86b6-428cf63bde28"
+  },
+  {
+    "id": "45a63bc3-ea9b-40f8-8937-dc75369ef125",
+    "name": "Köprübaşı",
+    "cityId": "42e73cc3-099d-44ac-86b6-428cf63bde28"
+  },
+  {
+    "id": "71f682f8-1735-4e8f-81a6-da1675925ac5",
+    "name": "Kula",
+    "cityId": "42e73cc3-099d-44ac-86b6-428cf63bde28"
+  },
+  {
+    "id": "132023d2-c724-41fe-be95-78368833d93d",
+    "name": "Salihli",
+    "cityId": "42e73cc3-099d-44ac-86b6-428cf63bde28"
+  },
+  {
+    "id": "eb40a314-04b2-43db-b72f-73ef3edaf644",
+    "name": "Sarıgöl",
+    "cityId": "42e73cc3-099d-44ac-86b6-428cf63bde28"
+  },
+  {
+    "id": "78e04ecc-acce-402b-9815-b8001dd3354b",
+    "name": "Saruhanlı",
+    "cityId": "42e73cc3-099d-44ac-86b6-428cf63bde28"
+  },
+  {
+    "id": "f15a18da-38ea-4809-b0d5-99c023956bdb",
+    "name": "Selendi",
+    "cityId": "42e73cc3-099d-44ac-86b6-428cf63bde28"
+  },
+  {
+    "id": "ca78e257-e00b-4f18-a2d6-ef0070a6c8d2",
+    "name": "Soma",
+    "cityId": "42e73cc3-099d-44ac-86b6-428cf63bde28"
+  },
+  {
+    "id": "b41d215f-a9d3-4954-9af3-471ba67d3ecb",
+    "name": "Şehzadeler",
+    "cityId": "42e73cc3-099d-44ac-86b6-428cf63bde28"
+  },
+  {
+    "id": "14f06cc4-2bd5-4c47-a8a2-866413992abb",
+    "name": "Turgutlu",
+    "cityId": "42e73cc3-099d-44ac-86b6-428cf63bde28"
+  },
+  {
+    "id": "8642fb94-3f48-4fbd-b648-2cf0b0bc4016",
+    "name": "Yunusemre",
+    "cityId": "42e73cc3-099d-44ac-86b6-428cf63bde28"
+  },
+  {
+    "id": "491a65b9-5676-4e9b-82e0-91749a98ea2e",
+    "name": "Artuklu",
+    "cityId": "89330d19-0f1a-49e6-87c6-0ccb88bde1b8"
+  },
+  {
+    "id": "e09e4d38-1ccd-4799-83b6-7316ce264c8a",
+    "name": "Dargeçit",
+    "cityId": "89330d19-0f1a-49e6-87c6-0ccb88bde1b8"
+  },
+  {
+    "id": "54595144-f172-4d2d-bada-953d6c9365f2",
+    "name": "Derik",
+    "cityId": "89330d19-0f1a-49e6-87c6-0ccb88bde1b8"
+  },
+  {
+    "id": "af72752f-fee1-4e41-aeb5-08557d7e0686",
+    "name": "Kızıltepe",
+    "cityId": "89330d19-0f1a-49e6-87c6-0ccb88bde1b8"
+  },
+  {
+    "id": "d6131611-5197-4b7a-be5f-c11f7c36ab4f",
+    "name": "Mazıdağı",
+    "cityId": "89330d19-0f1a-49e6-87c6-0ccb88bde1b8"
+  },
+  {
+    "id": "ed3771bf-7300-49c5-8434-2db197b6fccf",
+    "name": "Midyat",
+    "cityId": "89330d19-0f1a-49e6-87c6-0ccb88bde1b8"
+  },
+  {
+    "id": "abbe340b-c7e2-449d-bc6b-4a0832ae8a2c",
+    "name": "Nusaybin",
+    "cityId": "89330d19-0f1a-49e6-87c6-0ccb88bde1b8"
+  },
+  {
+    "id": "1ec13b93-2fb8-4c8d-9392-a02a5af9b6cd",
+    "name": "Ömerli",
+    "cityId": "89330d19-0f1a-49e6-87c6-0ccb88bde1b8"
+  },
+  {
+    "id": "ec81bfe3-7aad-4043-91d6-0c2617359eb0",
+    "name": "Savur",
+    "cityId": "89330d19-0f1a-49e6-87c6-0ccb88bde1b8"
+  },
+  {
+    "id": "878ad53c-2676-47a5-89ad-39cbec11cbfe",
+    "name": "Yeşilli",
+    "cityId": "89330d19-0f1a-49e6-87c6-0ccb88bde1b8"
+  },
+  {
+    "id": "06c4e7a2-ac7e-4cc6-b014-5fbbc88d9f8a",
+    "name": "Akdeniz",
+    "cityId": "530d1321-4bab-4ca9-b8f2-60e6f782fac1"
+  },
+  {
+    "id": "1d6eebf2-31d8-4315-affe-a74ae45a62ba",
+    "name": "Anamur",
+    "cityId": "530d1321-4bab-4ca9-b8f2-60e6f782fac1"
+  },
+  {
+    "id": "1b3f9685-8630-493b-a52e-66ff0764313b",
+    "name": "Aydıncık",
+    "cityId": "530d1321-4bab-4ca9-b8f2-60e6f782fac1"
+  },
+  {
+    "id": "bf906329-11aa-4256-9011-16d5db143a16",
+    "name": "Bozyazı",
+    "cityId": "530d1321-4bab-4ca9-b8f2-60e6f782fac1"
+  },
+  {
+    "id": "97a5d0c5-c2f0-40ec-9b9d-8f583016c6f0",
+    "name": "Çamlıyayla",
+    "cityId": "530d1321-4bab-4ca9-b8f2-60e6f782fac1"
+  },
+  {
+    "id": "ab8f7621-a5c2-4af5-b534-af5401dd6752",
+    "name": "Erdemli",
+    "cityId": "530d1321-4bab-4ca9-b8f2-60e6f782fac1"
+  },
+  {
+    "id": "22730e32-7f69-4d0e-a7b0-6a5e1a82a683",
+    "name": "Gülnar",
+    "cityId": "530d1321-4bab-4ca9-b8f2-60e6f782fac1"
+  },
+  {
+    "id": "12dcdf2e-2331-4062-aaf6-6aef57ae9fb4",
+    "name": "Mezitli",
+    "cityId": "530d1321-4bab-4ca9-b8f2-60e6f782fac1"
+  },
+  {
+    "id": "47ce9333-48f8-4f2f-a6c0-f7a73650981e",
+    "name": "Mut",
+    "cityId": "530d1321-4bab-4ca9-b8f2-60e6f782fac1"
+  },
+  {
+    "id": "7af56836-1a83-4663-b1b7-f22abc181972",
+    "name": "Silifke",
+    "cityId": "530d1321-4bab-4ca9-b8f2-60e6f782fac1"
+  },
+  {
+    "id": "187fbce2-a2e6-4bcc-9fc6-264173b14473",
+    "name": "Tarsus",
+    "cityId": "530d1321-4bab-4ca9-b8f2-60e6f782fac1"
+  },
+  {
+    "id": "b8564ff8-2b7f-47bc-b4ec-ab29a88a7cb2",
+    "name": "Toroslar",
+    "cityId": "530d1321-4bab-4ca9-b8f2-60e6f782fac1"
+  },
+  {
+    "id": "a849e641-c1cd-41ed-8dcf-ffdc7381234f",
+    "name": "Yenişehir",
+    "cityId": "530d1321-4bab-4ca9-b8f2-60e6f782fac1"
+  },
+  {
+    "id": "aaf7ae4c-a682-4276-b5e2-b5e0881ffac7",
+    "name": "Bodrum",
+    "cityId": "6d264b90-af93-4edc-8bcc-b41f82d7a6c7"
+  },
+  {
+    "id": "af09366b-a878-478a-8ba2-8d094f54dfc2",
+    "name": "Dalaman",
+    "cityId": "6d264b90-af93-4edc-8bcc-b41f82d7a6c7"
+  },
+  {
+    "id": "59ad6075-a4f8-4ca2-8b07-0d541256a976",
+    "name": "Datça",
+    "cityId": "6d264b90-af93-4edc-8bcc-b41f82d7a6c7"
+  },
+  {
+    "id": "f992bb81-3e14-46a6-b203-61c103b9f3fe",
+    "name": "Fethiye",
+    "cityId": "6d264b90-af93-4edc-8bcc-b41f82d7a6c7"
+  },
+  {
+    "id": "f4fc5ed3-deee-4c71-b48a-6b80c27b91ad",
+    "name": "Kavaklıdere",
+    "cityId": "6d264b90-af93-4edc-8bcc-b41f82d7a6c7"
+  },
+  {
+    "id": "3496af06-85a9-47a4-866c-f9b4b3c749db",
+    "name": "Köyceğiz",
+    "cityId": "6d264b90-af93-4edc-8bcc-b41f82d7a6c7"
+  },
+  {
+    "id": "73cd3b61-df62-4cf9-93eb-584d97c167e7",
+    "name": "Marmaris",
+    "cityId": "6d264b90-af93-4edc-8bcc-b41f82d7a6c7"
+  },
+  {
+    "id": "e68bfc9c-52bb-4595-8a8c-43f48a6b6cae",
+    "name": "Menteşe",
+    "cityId": "6d264b90-af93-4edc-8bcc-b41f82d7a6c7"
+  },
+  {
+    "id": "acca7f04-1b2a-4252-b43e-872101ca2da4",
+    "name": "Milas",
+    "cityId": "6d264b90-af93-4edc-8bcc-b41f82d7a6c7"
+  },
+  {
+    "id": "bdc7461f-812e-4179-ab0f-5e82da223ccb",
+    "name": "Ortaca",
+    "cityId": "6d264b90-af93-4edc-8bcc-b41f82d7a6c7"
+  },
+  {
+    "id": "73ed45a7-0e90-4412-8311-568a1b1541aa",
+    "name": "Seydikemer",
+    "cityId": "6d264b90-af93-4edc-8bcc-b41f82d7a6c7"
+  },
+  {
+    "id": "9c52f6c9-9e0b-4b9e-99b6-dd3fd661184c",
+    "name": "Ula",
+    "cityId": "6d264b90-af93-4edc-8bcc-b41f82d7a6c7"
+  },
+  {
+    "id": "31abec20-25fa-482b-bf62-c4413612d325",
+    "name": "Yatağan",
+    "cityId": "6d264b90-af93-4edc-8bcc-b41f82d7a6c7"
+  },
+  {
+    "id": "d8fa097a-29bd-4576-831a-7f1b94c83aaf",
+    "name": "Bulanık",
+    "cityId": "282b585b-9df4-4e91-a91d-8d9da20184ff"
+  },
+  {
+    "id": "70d96f6a-923a-41fc-934d-35c63d8cf54d",
+    "name": "Hasköy",
+    "cityId": "282b585b-9df4-4e91-a91d-8d9da20184ff"
+  },
+  {
+    "id": "6976234b-3103-4b31-bd13-586974ac7db4",
+    "name": "Korkut",
+    "cityId": "282b585b-9df4-4e91-a91d-8d9da20184ff"
+  },
+  {
+    "id": "ab2dc264-994f-4361-ac14-cd643878f312",
+    "name": "Malazgirt",
+    "cityId": "282b585b-9df4-4e91-a91d-8d9da20184ff"
+  },
+  {
+    "id": "65c6e36c-1dff-4a70-8529-074ea43301d3",
+    "name": "Merkez",
+    "cityId": "282b585b-9df4-4e91-a91d-8d9da20184ff"
+  },
+  {
+    "id": "c7b7fcc7-fe6d-495b-99bc-179618bdd290",
+    "name": "Varto",
+    "cityId": "282b585b-9df4-4e91-a91d-8d9da20184ff"
+  },
+  {
+    "id": "0271e329-b40b-4086-aa7c-6afe92434cb2",
+    "name": "Acıgöl",
+    "cityId": "31642fff-4329-48e2-9f01-416601fadc25"
+  },
+  {
+    "id": "ed1b3373-759d-40a9-9643-d79c734ca406",
+    "name": "Avanos",
+    "cityId": "31642fff-4329-48e2-9f01-416601fadc25"
+  },
+  {
+    "id": "24c80e5c-1232-43ea-bcc8-1fc4755a67a0",
+    "name": "Derinkuyu",
+    "cityId": "31642fff-4329-48e2-9f01-416601fadc25"
+  },
+  {
+    "id": "d5f1df17-c016-449c-802d-b710322e8650",
+    "name": "Gülşehir",
+    "cityId": "31642fff-4329-48e2-9f01-416601fadc25"
+  },
+  {
+    "id": "3f9085fb-34cd-4ee5-8733-1e1ec2deda5d",
+    "name": "Hacıbektaş",
+    "cityId": "31642fff-4329-48e2-9f01-416601fadc25"
+  },
+  {
+    "id": "776c4009-4811-408f-aa56-a2898aa0b7b4",
+    "name": "Kozaklı",
+    "cityId": "31642fff-4329-48e2-9f01-416601fadc25"
+  },
+  {
+    "id": "6cf8426d-760b-4d98-a422-154ac37a2145",
+    "name": "Merkez",
+    "cityId": "31642fff-4329-48e2-9f01-416601fadc25"
+  },
+  {
+    "id": "1199e9a0-8644-4b1b-a4f3-95ac822802cd",
+    "name": "Ürgüp",
+    "cityId": "31642fff-4329-48e2-9f01-416601fadc25"
+  },
+  {
+    "id": "1642b662-440f-4c2f-b148-2ec6cfdfc6a1",
+    "name": "Altunhisar",
+    "cityId": "e7c67691-7f25-4884-8601-cdc3fc23763a"
+  },
+  {
+    "id": "67da76df-9236-4ea5-92b3-aecccda3851b",
+    "name": "Bor",
+    "cityId": "e7c67691-7f25-4884-8601-cdc3fc23763a"
+  },
+  {
+    "id": "0924c0e0-7e64-4550-9cc4-ca5ed3d7921c",
+    "name": "Çamardı",
+    "cityId": "e7c67691-7f25-4884-8601-cdc3fc23763a"
+  },
+  {
+    "id": "8b5810b9-3719-4d16-a792-38fd04cd19f1",
+    "name": "Çiftlik",
+    "cityId": "e7c67691-7f25-4884-8601-cdc3fc23763a"
+  },
+  {
+    "id": "0191c73d-83fe-434f-b088-e7e0534f410a",
+    "name": "Merkez",
+    "cityId": "e7c67691-7f25-4884-8601-cdc3fc23763a"
+  },
+  {
+    "id": "50910adc-32c0-4109-a7f2-217c6d71df67",
+    "name": "Ulukışla",
+    "cityId": "e7c67691-7f25-4884-8601-cdc3fc23763a"
+  },
+  {
+    "id": "88c2d99e-910a-4bd1-8be8-c808daebf8da",
+    "name": "Akkuş",
+    "cityId": "c9501aa4-a7c7-4917-9bd6-ffcca47987d3"
+  },
+  {
+    "id": "09179de7-2ab0-406f-8757-a3fa605d7330",
+    "name": "Altınordu",
+    "cityId": "c9501aa4-a7c7-4917-9bd6-ffcca47987d3"
+  },
+  {
+    "id": "6e735c6f-2f5d-40cc-83e3-29b5492c4c0e",
+    "name": "Aybastı",
+    "cityId": "c9501aa4-a7c7-4917-9bd6-ffcca47987d3"
+  },
+  {
+    "id": "0c0d7fae-dce7-4a35-80cd-bda1e039737a",
+    "name": "Çamaş",
+    "cityId": "c9501aa4-a7c7-4917-9bd6-ffcca47987d3"
+  },
+  {
+    "id": "0bb7f3af-cc01-4486-80a6-e67f345c6339",
+    "name": "Çatalpınar",
+    "cityId": "c9501aa4-a7c7-4917-9bd6-ffcca47987d3"
+  },
+  {
+    "id": "9bdbce04-cbf4-405e-aada-d2b017a41da7",
+    "name": "Çaybaşı",
+    "cityId": "c9501aa4-a7c7-4917-9bd6-ffcca47987d3"
+  },
+  {
+    "id": "0b5a2c13-51ff-4d7d-a778-a2f3496ca5a6",
+    "name": "Fatsa",
+    "cityId": "c9501aa4-a7c7-4917-9bd6-ffcca47987d3"
+  },
+  {
+    "id": "22f40891-2084-4a5f-9126-e124274558d1",
+    "name": "Gölköy",
+    "cityId": "c9501aa4-a7c7-4917-9bd6-ffcca47987d3"
+  },
+  {
+    "id": "ab7d9398-1a4b-4e1c-a091-d5a2c0355e76",
+    "name": "Gülyalı",
+    "cityId": "c9501aa4-a7c7-4917-9bd6-ffcca47987d3"
+  },
+  {
+    "id": "e9c1a275-6968-4e74-985c-30335c05bb18",
+    "name": "Gürgentepe",
+    "cityId": "c9501aa4-a7c7-4917-9bd6-ffcca47987d3"
+  },
+  {
+    "id": "99f1cad2-9b67-4137-92c2-b08ac8fad989",
+    "name": "İkizce",
+    "cityId": "c9501aa4-a7c7-4917-9bd6-ffcca47987d3"
+  },
+  {
+    "id": "bf762b4a-64bd-4ab5-b9af-c1e0d092fcff",
+    "name": "Kabadüz",
+    "cityId": "c9501aa4-a7c7-4917-9bd6-ffcca47987d3"
+  },
+  {
+    "id": "51863fcc-b295-4824-b56a-a026f8ee41b1",
+    "name": "Kabataş",
+    "cityId": "c9501aa4-a7c7-4917-9bd6-ffcca47987d3"
+  },
+  {
+    "id": "3b9d4cb3-6a64-4f3f-bfb7-6054c785a248",
+    "name": "Korgan",
+    "cityId": "c9501aa4-a7c7-4917-9bd6-ffcca47987d3"
+  },
+  {
+    "id": "2166150b-bd9f-43a7-a875-c21d8312097a",
+    "name": "Kumru",
+    "cityId": "c9501aa4-a7c7-4917-9bd6-ffcca47987d3"
+  },
+  {
+    "id": "80214a80-2771-444e-9952-39b02f13ceba",
+    "name": "Mesudiye",
+    "cityId": "c9501aa4-a7c7-4917-9bd6-ffcca47987d3"
+  },
+  {
+    "id": "affe2867-2f9d-41c0-8c43-c8e4f94119ee",
+    "name": "Perşembe",
+    "cityId": "c9501aa4-a7c7-4917-9bd6-ffcca47987d3"
+  },
+  {
+    "id": "06ffb58b-94b9-489f-8072-fbab711b458c",
+    "name": "Ulubey",
+    "cityId": "c9501aa4-a7c7-4917-9bd6-ffcca47987d3"
+  },
+  {
+    "id": "1d91d74e-4d7a-4a3b-b6a3-975ea7abbad0",
+    "name": "Ünye",
+    "cityId": "c9501aa4-a7c7-4917-9bd6-ffcca47987d3"
+  },
+  {
+    "id": "a778eaae-dd33-4905-8d22-2b6abaabdf20",
+    "name": "Bahçe",
+    "cityId": "574c44f7-c0c4-4d3b-928d-16d2e86401ad"
+  },
+  {
+    "id": "06bfd949-dd39-49d1-86a1-9d67c8a2fc37",
+    "name": "Düziçi",
+    "cityId": "574c44f7-c0c4-4d3b-928d-16d2e86401ad"
+  },
+  {
+    "id": "7703665d-134c-457d-a330-8f0e9a1cfd32",
+    "name": "Hasanbeyli",
+    "cityId": "574c44f7-c0c4-4d3b-928d-16d2e86401ad"
+  },
+  {
+    "id": "ac6a8a10-15d9-4985-ab42-942558c3bb6d",
+    "name": "Kadirli",
+    "cityId": "574c44f7-c0c4-4d3b-928d-16d2e86401ad"
+  },
+  {
+    "id": "6fc8a7e4-8cf8-462f-809e-fa6b1781513e",
+    "name": "Merkez",
+    "cityId": "574c44f7-c0c4-4d3b-928d-16d2e86401ad"
+  },
+  {
+    "id": "84cdc79e-8f82-434e-9163-985d1af4b39e",
+    "name": "Sumbas",
+    "cityId": "574c44f7-c0c4-4d3b-928d-16d2e86401ad"
+  },
+  {
+    "id": "6c567d40-89eb-4297-af1e-369a0b4ed13f",
+    "name": "Toprakkale",
+    "cityId": "574c44f7-c0c4-4d3b-928d-16d2e86401ad"
+  },
+  {
+    "id": "60ca795a-8d19-42da-bcae-63b36b4ea952",
+    "name": "Ardeşen",
+    "cityId": "bad9be30-330b-4c3c-9043-c110c83f570b"
+  },
+  {
+    "id": "50f5103d-4f1b-4a06-bafb-9655406a6640",
+    "name": "Çamlıhemşin",
+    "cityId": "bad9be30-330b-4c3c-9043-c110c83f570b"
+  },
+  {
+    "id": "480ffbbf-1e33-43d9-97b7-69212e64430d",
+    "name": "Çayeli",
+    "cityId": "bad9be30-330b-4c3c-9043-c110c83f570b"
+  },
+  {
+    "id": "32256a04-7dad-4584-823d-7c2bd2b2657d",
+    "name": "Derepazarı",
+    "cityId": "bad9be30-330b-4c3c-9043-c110c83f570b"
+  },
+  {
+    "id": "21739d49-531d-4421-b7e3-19d86372ef23",
+    "name": "Fındıklı",
+    "cityId": "bad9be30-330b-4c3c-9043-c110c83f570b"
+  },
+  {
+    "id": "dc72cc2c-218e-4bdf-a0d3-10aac579763a",
+    "name": "Güneysu",
+    "cityId": "bad9be30-330b-4c3c-9043-c110c83f570b"
+  },
+  {
+    "id": "032bca8b-9a0c-42ec-b9a6-0121354e1a06",
+    "name": "Hemşin",
+    "cityId": "bad9be30-330b-4c3c-9043-c110c83f570b"
+  },
+  {
+    "id": "c643c33c-3f96-4662-bbed-d0e145fc23cd",
+    "name": "İkizdere",
+    "cityId": "bad9be30-330b-4c3c-9043-c110c83f570b"
+  },
+  {
+    "id": "be1c8170-5863-4790-8abc-6485afdea6b4",
+    "name": "İyidere",
+    "cityId": "bad9be30-330b-4c3c-9043-c110c83f570b"
+  },
+  {
+    "id": "465db9c0-bfff-4f77-8561-3a9a69d6c29d",
+    "name": "Kalkandere",
+    "cityId": "bad9be30-330b-4c3c-9043-c110c83f570b"
+  },
+  {
+    "id": "0e2d4907-c172-450c-8829-86df3ae270a0",
+    "name": "Merkez",
+    "cityId": "bad9be30-330b-4c3c-9043-c110c83f570b"
+  },
+  {
+    "id": "32dbf03e-16dd-431e-9069-8381fd348f4c",
+    "name": "Pazar",
+    "cityId": "bad9be30-330b-4c3c-9043-c110c83f570b"
+  },
+  {
+    "id": "014e0eb6-b024-40a2-86c6-089bc38e6afb",
+    "name": "Adapazarı",
+    "cityId": "aa604a60-6446-4c35-a60e-31085d7f89a9"
+  },
+  {
+    "id": "f9db5de1-8c20-4764-aa04-3210eebe73d4",
+    "name": "Akyazı",
+    "cityId": "aa604a60-6446-4c35-a60e-31085d7f89a9"
+  },
+  {
+    "id": "212ec2e0-7208-473b-9152-dbcb97b1bd89",
+    "name": "Arifiye",
+    "cityId": "aa604a60-6446-4c35-a60e-31085d7f89a9"
+  },
+  {
+    "id": "d69ac7ec-1426-4735-b905-c96dc56f493e",
+    "name": "Erenler",
+    "cityId": "aa604a60-6446-4c35-a60e-31085d7f89a9"
+  },
+  {
+    "id": "85640c73-5fb9-4b7e-b7f6-db254e55509b",
+    "name": "Ferizli",
+    "cityId": "aa604a60-6446-4c35-a60e-31085d7f89a9"
+  },
+  {
+    "id": "7e93e6cf-0957-4a88-ae22-c95ae6d5d81d",
+    "name": "Geyve",
+    "cityId": "aa604a60-6446-4c35-a60e-31085d7f89a9"
+  },
+  {
+    "id": "880d7292-87ef-4171-af19-76a96aad70ab",
+    "name": "Hendek",
+    "cityId": "aa604a60-6446-4c35-a60e-31085d7f89a9"
+  },
+  {
+    "id": "11ae415a-80f9-42fa-b6f5-1d2c102534bb",
+    "name": "Karapürçek",
+    "cityId": "aa604a60-6446-4c35-a60e-31085d7f89a9"
+  },
+  {
+    "id": "184b4f97-6ae3-495c-a885-71caf4189f28",
+    "name": "Karasu",
+    "cityId": "aa604a60-6446-4c35-a60e-31085d7f89a9"
+  },
+  {
+    "id": "5fd1ee2f-968f-49c6-85a7-50e1f6dcc1bf",
+    "name": "Kaynarca",
+    "cityId": "aa604a60-6446-4c35-a60e-31085d7f89a9"
+  },
+  {
+    "id": "53c77d9c-09f4-42f4-9a02-c7bc76f42a2b",
+    "name": "Kocaali",
+    "cityId": "aa604a60-6446-4c35-a60e-31085d7f89a9"
+  },
+  {
+    "id": "7c332973-5d74-49dd-8d79-aa22b302cbdb",
+    "name": "Pamukova",
+    "cityId": "aa604a60-6446-4c35-a60e-31085d7f89a9"
+  },
+  {
+    "id": "ceab870b-eeb8-4e39-b388-6d3958efb124",
+    "name": "Sapanca",
+    "cityId": "aa604a60-6446-4c35-a60e-31085d7f89a9"
+  },
+  {
+    "id": "05ca17bb-2714-420d-90d9-35504eaaf4e4",
+    "name": "Serdivan",
+    "cityId": "aa604a60-6446-4c35-a60e-31085d7f89a9"
+  },
+  {
+    "id": "ede3e4ae-4051-49c3-b755-0bd9a7d26d7d",
+    "name": "Söğütlü",
+    "cityId": "aa604a60-6446-4c35-a60e-31085d7f89a9"
+  },
+  {
+    "id": "0f3f0af4-1f5e-455c-86ea-4d1b3259499e",
+    "name": "Taraklı",
+    "cityId": "aa604a60-6446-4c35-a60e-31085d7f89a9"
+  },
+  {
+    "id": "a70f1b78-f3c6-40f2-ac72-9472e3c5b0b9",
+    "name": "19 Mayıs",
+    "cityId": "ee377b0f-1241-49d9-aaf4-b6d392609bdd"
+  },
+  {
+    "id": "6ce79acc-d234-492e-9a5d-4057a05f7872",
+    "name": "Alaçam",
+    "cityId": "ee377b0f-1241-49d9-aaf4-b6d392609bdd"
+  },
+  {
+    "id": "4251946e-08bc-46c3-afa1-b5e40e1ba086",
+    "name": "Asarcık",
+    "cityId": "ee377b0f-1241-49d9-aaf4-b6d392609bdd"
+  },
+  {
+    "id": "3fdea04f-1c54-4d82-9595-fe25bc65ebc7",
+    "name": "Atakum",
+    "cityId": "ee377b0f-1241-49d9-aaf4-b6d392609bdd"
+  },
+  {
+    "id": "969459a8-ec39-4e1c-a83e-cde80a03c436",
+    "name": "Ayvacık",
+    "cityId": "ee377b0f-1241-49d9-aaf4-b6d392609bdd"
+  },
+  {
+    "id": "65538d16-3ed7-45da-b21f-ed1f0fba6cae",
+    "name": "Bafra",
+    "cityId": "ee377b0f-1241-49d9-aaf4-b6d392609bdd"
+  },
+  {
+    "id": "cd897fab-acb3-40e7-9014-83435f308d2f",
+    "name": "Canik",
+    "cityId": "ee377b0f-1241-49d9-aaf4-b6d392609bdd"
+  },
+  {
+    "id": "81666a2a-5552-4871-b56b-00ce565f875f",
+    "name": "Çarşamba",
+    "cityId": "ee377b0f-1241-49d9-aaf4-b6d392609bdd"
+  },
+  {
+    "id": "55a22de4-b41c-4128-a19b-9bf0774a43cb",
+    "name": "Havza",
+    "cityId": "ee377b0f-1241-49d9-aaf4-b6d392609bdd"
+  },
+  {
+    "id": "beba99fb-9771-4b63-adc6-53f9ac5702fc",
+    "name": "İlkadım",
+    "cityId": "ee377b0f-1241-49d9-aaf4-b6d392609bdd"
+  },
+  {
+    "id": "109cc212-d5a0-4fc5-a252-4519ff2b38f4",
+    "name": "Kavak",
+    "cityId": "ee377b0f-1241-49d9-aaf4-b6d392609bdd"
+  },
+  {
+    "id": "519e1c84-f302-41bb-b6c5-cb8db3248092",
+    "name": "Ladik",
+    "cityId": "ee377b0f-1241-49d9-aaf4-b6d392609bdd"
+  },
+  {
+    "id": "b02e98e2-9b92-4b67-a570-a5ae63724747",
+    "name": "Salıpazarı",
+    "cityId": "ee377b0f-1241-49d9-aaf4-b6d392609bdd"
+  },
+  {
+    "id": "9512dce1-8fc7-437a-8c95-62424bacf269",
+    "name": "Tekkeköy",
+    "cityId": "ee377b0f-1241-49d9-aaf4-b6d392609bdd"
+  },
+  {
+    "id": "f58ecf1b-5ac9-4a1f-9f71-54292318bd39",
+    "name": "Terme",
+    "cityId": "ee377b0f-1241-49d9-aaf4-b6d392609bdd"
+  },
+  {
+    "id": "71a6596d-4eb8-4a17-a7e1-cb7522f9e4db",
+    "name": "Vezirköprü",
+    "cityId": "ee377b0f-1241-49d9-aaf4-b6d392609bdd"
+  },
+  {
+    "id": "fc549720-3a1e-4e4a-9468-ebb752a3aea1",
+    "name": "Yakakent",
+    "cityId": "ee377b0f-1241-49d9-aaf4-b6d392609bdd"
+  },
+  {
+    "id": "f59ae3eb-76a8-46cc-bf58-d367e64bc7ef",
+    "name": "Baykan",
+    "cityId": "e5aa2f4f-9f93-44d5-8041-7d7a3b27c61f"
+  },
+  {
+    "id": "cbeb3a26-c890-4a16-8157-17c86acd9308",
+    "name": "Eruh",
+    "cityId": "e5aa2f4f-9f93-44d5-8041-7d7a3b27c61f"
+  },
+  {
+    "id": "bc26a39f-c0b9-4d58-a119-aa4f1afbc69d",
+    "name": "Kurtalan",
+    "cityId": "e5aa2f4f-9f93-44d5-8041-7d7a3b27c61f"
+  },
+  {
+    "id": "ce59d9bb-cb83-46ae-99e6-79de5e674cc8",
+    "name": "Merkez",
+    "cityId": "e5aa2f4f-9f93-44d5-8041-7d7a3b27c61f"
+  },
+  {
+    "id": "bddcf67b-4ff2-4f50-8cc6-d5f32fd5bd51",
+    "name": "Pervari",
+    "cityId": "e5aa2f4f-9f93-44d5-8041-7d7a3b27c61f"
+  },
+  {
+    "id": "23fd1f71-98a0-4db0-9117-0039c689a1e6",
+    "name": "Şirvan",
+    "cityId": "e5aa2f4f-9f93-44d5-8041-7d7a3b27c61f"
+  },
+  {
+    "id": "61c11d9b-acd4-44be-bdd9-93b50fbb593f",
+    "name": "Tillo",
+    "cityId": "e5aa2f4f-9f93-44d5-8041-7d7a3b27c61f"
+  },
+  {
+    "id": "072930a0-83b5-49bd-b641-f0460b916e8b",
+    "name": "Ayancık",
+    "cityId": "aec79c15-ff86-4ff5-81e0-b5a53defa8a1"
+  },
+  {
+    "id": "16055332-3566-4ec5-a9cb-7c901cb3b14b",
+    "name": "Boyabat",
+    "cityId": "aec79c15-ff86-4ff5-81e0-b5a53defa8a1"
+  },
+  {
+    "id": "0fa64c89-ef35-4a8c-8f6c-6e540b3b27ed",
+    "name": "Dikmen",
+    "cityId": "aec79c15-ff86-4ff5-81e0-b5a53defa8a1"
+  },
+  {
+    "id": "554a6e35-96d3-4527-8790-622638033d34",
+    "name": "Durağan",
+    "cityId": "aec79c15-ff86-4ff5-81e0-b5a53defa8a1"
+  },
+  {
+    "id": "ab99e5d1-c1c4-4fff-936b-e42abe47f73a",
+    "name": "Erfelek",
+    "cityId": "aec79c15-ff86-4ff5-81e0-b5a53defa8a1"
+  },
+  {
+    "id": "4d6cf7e6-92f1-45fe-9544-93b62aa3226e",
+    "name": "Gerze",
+    "cityId": "aec79c15-ff86-4ff5-81e0-b5a53defa8a1"
+  },
+  {
+    "id": "4de37789-60f6-466a-b505-81090c0a8616",
+    "name": "Merkez",
+    "cityId": "aec79c15-ff86-4ff5-81e0-b5a53defa8a1"
+  },
+  {
+    "id": "93d60a54-381e-45be-96d4-1860611f6523",
+    "name": "Saraydüzü",
+    "cityId": "aec79c15-ff86-4ff5-81e0-b5a53defa8a1"
+  },
+  {
+    "id": "8b45114b-2f4b-472b-9ba6-6fb1337750ad",
+    "name": "Türkeli",
+    "cityId": "aec79c15-ff86-4ff5-81e0-b5a53defa8a1"
+  },
+  {
+    "id": "3286159e-8e97-47ea-9d16-86aa45fd8770",
+    "name": "Akıncılar",
+    "cityId": "409a54be-c0b6-4bf2-869e-a908b37fc0cf"
+  },
+  {
+    "id": "f9624a11-c455-491a-b729-dd67cf829886",
+    "name": "Altınyayla",
+    "cityId": "409a54be-c0b6-4bf2-869e-a908b37fc0cf"
+  },
+  {
+    "id": "fdc47a51-2299-4783-93cc-49002720af00",
+    "name": "Divriği",
+    "cityId": "409a54be-c0b6-4bf2-869e-a908b37fc0cf"
+  },
+  {
+    "id": "20bdb602-4214-4975-b890-9e2784fc91ef",
+    "name": "Doğanşar",
+    "cityId": "409a54be-c0b6-4bf2-869e-a908b37fc0cf"
+  },
+  {
+    "id": "1c94f332-60bf-47d7-b93f-5abf1e78a99b",
+    "name": "Gemerek",
+    "cityId": "409a54be-c0b6-4bf2-869e-a908b37fc0cf"
+  },
+  {
+    "id": "86aff1b7-a0d4-440d-87e1-c3b57c6d7815",
+    "name": "Gölova",
+    "cityId": "409a54be-c0b6-4bf2-869e-a908b37fc0cf"
+  },
+  {
+    "id": "aa9c9468-972e-4b9a-b285-77e27484aab8",
+    "name": "Gürün",
+    "cityId": "409a54be-c0b6-4bf2-869e-a908b37fc0cf"
+  },
+  {
+    "id": "6c50a561-c9aa-40de-afb9-f70734fc4697",
+    "name": "Hafik",
+    "cityId": "409a54be-c0b6-4bf2-869e-a908b37fc0cf"
+  },
+  {
+    "id": "a15e3d6d-db4b-4841-9381-080de2c232e1",
+    "name": "İmranlı",
+    "cityId": "409a54be-c0b6-4bf2-869e-a908b37fc0cf"
+  },
+  {
+    "id": "c9a3c165-74a3-4653-b07a-b863111fef5a",
+    "name": "Kangal",
+    "cityId": "409a54be-c0b6-4bf2-869e-a908b37fc0cf"
+  },
+  {
+    "id": "6c839df5-48f4-4169-a038-d27ce92cc1cf",
+    "name": "Koyulhisar",
+    "cityId": "409a54be-c0b6-4bf2-869e-a908b37fc0cf"
+  },
+  {
+    "id": "5ecf7f4d-0f98-498d-b592-fd57ca20833a",
+    "name": "Merkez",
+    "cityId": "409a54be-c0b6-4bf2-869e-a908b37fc0cf"
+  },
+  {
+    "id": "739b44e9-b629-485b-9b0c-a9fa24de77c8",
+    "name": "Suşehri",
+    "cityId": "409a54be-c0b6-4bf2-869e-a908b37fc0cf"
+  },
+  {
+    "id": "32f52796-dfb1-4141-a7ef-a48a52e0c6ef",
+    "name": "Şarkışla",
+    "cityId": "409a54be-c0b6-4bf2-869e-a908b37fc0cf"
+  },
+  {
+    "id": "5d516d7c-5a39-4a8f-a897-9466365f0406",
+    "name": "Ulaş",
+    "cityId": "409a54be-c0b6-4bf2-869e-a908b37fc0cf"
+  },
+  {
+    "id": "e385e581-d798-4083-afd3-918321f44287",
+    "name": "Yıldızeli",
+    "cityId": "409a54be-c0b6-4bf2-869e-a908b37fc0cf"
+  },
+  {
+    "id": "8fdd660d-bdb7-458b-8e0f-ffcd0ba3ffcb",
+    "name": "Zara",
+    "cityId": "409a54be-c0b6-4bf2-869e-a908b37fc0cf"
+  },
+  {
+    "id": "6cf463c8-93d4-4a58-a8ea-855281a6b25c",
+    "name": "Akçakale",
+    "cityId": "04676348-fb8c-484e-aeb9-4d30091b1f78"
+  },
+  {
+    "id": "1a6f8c57-6bb3-4130-8fc0-35f27bca5994",
+    "name": "Birecik",
+    "cityId": "04676348-fb8c-484e-aeb9-4d30091b1f78"
+  },
+  {
+    "id": "40705068-4aa0-4be1-b8c3-ecc6d0433888",
+    "name": "Bozova",
+    "cityId": "04676348-fb8c-484e-aeb9-4d30091b1f78"
+  },
+  {
+    "id": "4c668909-a4ee-4c3a-a246-affc063349bf",
+    "name": "Ceylanpınar",
+    "cityId": "04676348-fb8c-484e-aeb9-4d30091b1f78"
+  },
+  {
+    "id": "22677ef3-4bfb-4572-8f6c-4bbf36bb9377",
+    "name": "Eyyübiye",
+    "cityId": "04676348-fb8c-484e-aeb9-4d30091b1f78"
+  },
+  {
+    "id": "7301ffab-bcef-4a76-86d1-5b3086ffa202",
+    "name": "Halfeti",
+    "cityId": "04676348-fb8c-484e-aeb9-4d30091b1f78"
+  },
+  {
+    "id": "8b401e17-b4df-4704-aa95-9fb402b4f4a9",
+    "name": "Haliliye",
+    "cityId": "04676348-fb8c-484e-aeb9-4d30091b1f78"
+  },
+  {
+    "id": "b1677efc-a4ab-4a4a-a0c6-f7e483ced8cd",
+    "name": "Harran",
+    "cityId": "04676348-fb8c-484e-aeb9-4d30091b1f78"
+  },
+  {
+    "id": "8281f8fd-a875-4dd8-9704-f782eca52bde",
+    "name": "Hilvan",
+    "cityId": "04676348-fb8c-484e-aeb9-4d30091b1f78"
+  },
+  {
+    "id": "c88b47f6-7cce-4d75-9ecc-8d2540cd7000",
+    "name": "Karaköprü",
+    "cityId": "04676348-fb8c-484e-aeb9-4d30091b1f78"
+  },
+  {
+    "id": "62edfe38-3e80-4276-82ad-1fb647db88ea",
+    "name": "Siverek",
+    "cityId": "04676348-fb8c-484e-aeb9-4d30091b1f78"
+  },
+  {
+    "id": "d0464744-88e1-4f68-afe1-962d4c6996b2",
+    "name": "Suruç",
+    "cityId": "04676348-fb8c-484e-aeb9-4d30091b1f78"
+  },
+  {
+    "id": "819cad5b-453a-4281-9b70-da3fa3504e4f",
+    "name": "Viranşehir",
+    "cityId": "04676348-fb8c-484e-aeb9-4d30091b1f78"
+  },
+  {
+    "id": "93d39fd4-0749-428f-8950-fc5e95f3e845",
+    "name": "Beytüşşebap",
+    "cityId": "d57213e8-c0d2-44ad-a073-1f487a1da414"
+  },
+  {
+    "id": "226d234a-e17e-4ec4-90f9-8b14c9c9379c",
+    "name": "Cizre",
+    "cityId": "d57213e8-c0d2-44ad-a073-1f487a1da414"
+  },
+  {
+    "id": "e8676a79-2f94-4397-acbb-e982a9b62950",
+    "name": "Güçlükonak",
+    "cityId": "d57213e8-c0d2-44ad-a073-1f487a1da414"
+  },
+  {
+    "id": "035c3746-1842-46bc-b8c8-a17b7cf4369e",
+    "name": "İdil",
+    "cityId": "d57213e8-c0d2-44ad-a073-1f487a1da414"
+  },
+  {
+    "id": "6fb78099-a04b-42f2-a5ca-f1a4eed0a1cc",
+    "name": "Merkez",
+    "cityId": "d57213e8-c0d2-44ad-a073-1f487a1da414"
+  },
+  {
+    "id": "6b0e4b8f-a291-4275-9dfd-c601f90be3fe",
+    "name": "Silopi",
+    "cityId": "d57213e8-c0d2-44ad-a073-1f487a1da414"
+  },
+  {
+    "id": "3c0d160b-1163-4275-95b3-1b4fa36f8aaa",
+    "name": "Uludere",
+    "cityId": "d57213e8-c0d2-44ad-a073-1f487a1da414"
+  },
+  {
+    "id": "2a7bcb34-d65d-4e4a-af9d-5365dffc99f9",
+    "name": "Çerkezköy",
+    "cityId": "81de9320-5ee8-4ad9-8dd7-1f7838cb89cf"
+  },
+  {
+    "id": "10f2b2ef-8234-4b39-813a-df21822840e1",
+    "name": "Çorlu",
+    "cityId": "81de9320-5ee8-4ad9-8dd7-1f7838cb89cf"
+  },
+  {
+    "id": "1ef1a7ce-5cda-4555-86d2-bc68e8aa1408",
+    "name": "Ergene",
+    "cityId": "81de9320-5ee8-4ad9-8dd7-1f7838cb89cf"
+  },
+  {
+    "id": "347bc20f-1c4c-45cb-9cf0-f2d44af8bd9b",
+    "name": "Hayrabolu",
+    "cityId": "81de9320-5ee8-4ad9-8dd7-1f7838cb89cf"
+  },
+  {
+    "id": "499e7e4b-c11d-4e67-857d-8b5d1a9e6596",
+    "name": "Kapaklı",
+    "cityId": "81de9320-5ee8-4ad9-8dd7-1f7838cb89cf"
+  },
+  {
+    "id": "e26e88a7-66de-4c7b-9de8-82c7857ff4e9",
+    "name": "Malkara",
+    "cityId": "81de9320-5ee8-4ad9-8dd7-1f7838cb89cf"
+  },
+  {
+    "id": "0c89dcba-da5e-4009-980a-9c0c4c69b236",
+    "name": "Marmaraereğlisi",
+    "cityId": "81de9320-5ee8-4ad9-8dd7-1f7838cb89cf"
+  },
+  {
+    "id": "ff47ba9c-1470-479d-92ae-fd7d27938ff1",
+    "name": "Muratlı",
+    "cityId": "81de9320-5ee8-4ad9-8dd7-1f7838cb89cf"
+  },
+  {
+    "id": "755a80d5-dd06-48db-8984-bd7ada7f9cf3",
+    "name": "Saray",
+    "cityId": "81de9320-5ee8-4ad9-8dd7-1f7838cb89cf"
+  },
+  {
+    "id": "b40ed591-797e-465b-a43e-5ad4850843d8",
+    "name": "Süleymanpaşa",
+    "cityId": "81de9320-5ee8-4ad9-8dd7-1f7838cb89cf"
+  },
+  {
+    "id": "094e7bea-b5fd-4cf7-9cc6-d39816749690",
+    "name": "Şarköy",
+    "cityId": "81de9320-5ee8-4ad9-8dd7-1f7838cb89cf"
+  },
+  {
+    "id": "77e4d9cc-aa0d-4d4b-a2e6-5c56b43e133f",
+    "name": "Almus",
+    "cityId": "46e861f2-fb30-4671-a571-7ca80003b7d6"
+  },
+  {
+    "id": "01493d56-d38c-4fee-9bd8-98ef6c25644e",
+    "name": "Artova",
+    "cityId": "46e861f2-fb30-4671-a571-7ca80003b7d6"
+  },
+  {
+    "id": "0eac4706-4bae-48c4-8b40-532b4a4e90e1",
+    "name": "Başçiftlik",
+    "cityId": "46e861f2-fb30-4671-a571-7ca80003b7d6"
+  },
+  {
+    "id": "8ecaef09-ca33-4ee5-9528-86f0a6180e47",
+    "name": "Erbaa",
+    "cityId": "46e861f2-fb30-4671-a571-7ca80003b7d6"
+  },
+  {
+    "id": "393ecd95-bf74-4f76-b93c-9757313f9e22",
+    "name": "Merkez",
+    "cityId": "46e861f2-fb30-4671-a571-7ca80003b7d6"
+  },
+  {
+    "id": "bf3e0fdf-e453-4037-84a8-b2f98c2c1f58",
+    "name": "Niksar",
+    "cityId": "46e861f2-fb30-4671-a571-7ca80003b7d6"
+  },
+  {
+    "id": "55861fe0-0176-419c-860b-ba8ac7d59e01",
+    "name": "Pazar",
+    "cityId": "46e861f2-fb30-4671-a571-7ca80003b7d6"
+  },
+  {
+    "id": "4d1df57a-562f-41f6-923f-dfb7f9d8403f",
+    "name": "Reşadiye",
+    "cityId": "46e861f2-fb30-4671-a571-7ca80003b7d6"
+  },
+  {
+    "id": "39235fa4-1fbe-4a67-82fc-02181fa441ad",
+    "name": "Sulusaray",
+    "cityId": "46e861f2-fb30-4671-a571-7ca80003b7d6"
+  },
+  {
+    "id": "96a83fd6-d58e-43f8-b952-6df410d662c3",
+    "name": "Turhal",
+    "cityId": "46e861f2-fb30-4671-a571-7ca80003b7d6"
+  },
+  {
+    "id": "b0fc15d3-317d-4115-8935-ab2d1f342a73",
+    "name": "Yeşilyurt",
+    "cityId": "46e861f2-fb30-4671-a571-7ca80003b7d6"
+  },
+  {
+    "id": "9c6b2c89-820b-4589-ad0b-61433b1c7bd4",
+    "name": "Zile",
+    "cityId": "46e861f2-fb30-4671-a571-7ca80003b7d6"
+  },
+  {
+    "id": "c668569e-8e81-4f15-934e-fc713dba14b5",
+    "name": "Akçaabat",
+    "cityId": "da3791d4-c438-4a11-a46c-e3272e480b72"
+  },
+  {
+    "id": "0e16ea47-d9a6-4be3-a272-5bbdeaafccf0",
+    "name": "Araklı",
+    "cityId": "da3791d4-c438-4a11-a46c-e3272e480b72"
+  },
+  {
+    "id": "b713a903-72fe-43a8-a96c-89d9ac0a96cd",
+    "name": "Arsin",
+    "cityId": "da3791d4-c438-4a11-a46c-e3272e480b72"
+  },
+  {
+    "id": "9c59ece1-90d1-4a65-9fd8-d226f3fde74b",
+    "name": "Beşikdüzü",
+    "cityId": "da3791d4-c438-4a11-a46c-e3272e480b72"
+  },
+  {
+    "id": "e75b69c2-aab1-45de-9760-9d0dd80db00e",
+    "name": "Çarşıbaşı",
+    "cityId": "da3791d4-c438-4a11-a46c-e3272e480b72"
+  },
+  {
+    "id": "e20442ef-4b4d-4d94-a260-f4711827c5cd",
+    "name": "Çaykara",
+    "cityId": "da3791d4-c438-4a11-a46c-e3272e480b72"
+  },
+  {
+    "id": "3c8ee480-2f05-4caf-b70b-0344ec8d0283",
+    "name": "Dernekpazarı",
+    "cityId": "da3791d4-c438-4a11-a46c-e3272e480b72"
+  },
+  {
+    "id": "9d17be6e-4661-49f5-82a5-3e9d0b6ec2cf",
+    "name": "Düzköy",
+    "cityId": "da3791d4-c438-4a11-a46c-e3272e480b72"
+  },
+  {
+    "id": "bb7ee669-3d4b-4404-8df2-61a2588eeecd",
+    "name": "Hayrat",
+    "cityId": "da3791d4-c438-4a11-a46c-e3272e480b72"
+  },
+  {
+    "id": "cfa2a0ab-0dc6-4dfe-8caf-ec3fda9820b1",
+    "name": "Köprübaşı",
+    "cityId": "da3791d4-c438-4a11-a46c-e3272e480b72"
+  },
+  {
+    "id": "a005a3d5-8502-440c-a918-e0641a23b136",
+    "name": "Maçka",
+    "cityId": "da3791d4-c438-4a11-a46c-e3272e480b72"
+  },
+  {
+    "id": "33afdbfe-3754-43a9-b46d-3b6fad53a411",
+    "name": "Of",
+    "cityId": "da3791d4-c438-4a11-a46c-e3272e480b72"
+  },
+  {
+    "id": "a3fef256-1d1c-4f56-8dd1-8b675ed3ad2e",
+    "name": "Ortahisar",
+    "cityId": "da3791d4-c438-4a11-a46c-e3272e480b72"
+  },
+  {
+    "id": "64b5dd0c-570c-42a8-bf18-24c84a0db2ea",
+    "name": "Sürmene",
+    "cityId": "da3791d4-c438-4a11-a46c-e3272e480b72"
+  },
+  {
+    "id": "cf1225ee-2a7c-4af6-b01a-6cb4c77be5c2",
+    "name": "Şalpazarı",
+    "cityId": "da3791d4-c438-4a11-a46c-e3272e480b72"
+  },
+  {
+    "id": "235beefc-3638-49c5-8d21-57486893fc50",
+    "name": "Tonya",
+    "cityId": "da3791d4-c438-4a11-a46c-e3272e480b72"
+  },
+  {
+    "id": "37c2008a-cfdd-4f1b-994d-46a8e24ced8c",
+    "name": "Vakfıkebir",
+    "cityId": "da3791d4-c438-4a11-a46c-e3272e480b72"
+  },
+  {
+    "id": "d848e8da-d0f6-4dba-9c71-3475a6e7ac44",
+    "name": "Yomra",
+    "cityId": "da3791d4-c438-4a11-a46c-e3272e480b72"
+  },
+  {
+    "id": "9cb68bf4-5b1f-4521-8c29-27118dedaee1",
+    "name": "Çemişgezek",
+    "cityId": "33054197-5f15-48a4-9ead-731abc2431fe"
+  },
+  {
+    "id": "4df82376-8b65-461f-a5d8-f3bbb5e61ed0",
+    "name": "Hozat",
+    "cityId": "33054197-5f15-48a4-9ead-731abc2431fe"
+  },
+  {
+    "id": "887946ee-c08d-44c4-a852-cc1c40a64d7f",
+    "name": "Mazgirt",
+    "cityId": "33054197-5f15-48a4-9ead-731abc2431fe"
+  },
+  {
+    "id": "55fc4987-251b-4ba1-bda7-12988e953a19",
+    "name": "Merkez",
+    "cityId": "33054197-5f15-48a4-9ead-731abc2431fe"
+  },
+  {
+    "id": "c5396661-cd87-41ce-b777-7e1d2da5b0c2",
+    "name": "Nazımiye",
+    "cityId": "33054197-5f15-48a4-9ead-731abc2431fe"
+  },
+  {
+    "id": "74b57e47-9682-409a-84e6-2a62b91eef04",
+    "name": "Ovacık",
+    "cityId": "33054197-5f15-48a4-9ead-731abc2431fe"
+  },
+  {
+    "id": "039023f3-068b-4b85-b530-3af5f1f14b5b",
+    "name": "Pertek",
+    "cityId": "33054197-5f15-48a4-9ead-731abc2431fe"
+  },
+  {
+    "id": "5dae6e77-cd78-457c-aaf6-c9d0c4abc827",
+    "name": "Pülümür",
+    "cityId": "33054197-5f15-48a4-9ead-731abc2431fe"
+  },
+  {
+    "id": "f88c4cff-f3ed-41aa-b97e-26e247cd82e0",
+    "name": "Banaz",
+    "cityId": "2c4da51b-fd98-4625-8ce2-07a601005000"
+  },
+  {
+    "id": "b4a3d156-49c6-4fbf-88a7-a9821dc8ab50",
+    "name": "Eşme",
+    "cityId": "2c4da51b-fd98-4625-8ce2-07a601005000"
+  },
+  {
+    "id": "2364c7a2-86d2-4e7f-bf80-6c4cf61f2f7d",
+    "name": "Karahallı",
+    "cityId": "2c4da51b-fd98-4625-8ce2-07a601005000"
+  },
+  {
+    "id": "77eb3d32-5ef7-4965-8eee-8d15699fe3c7",
+    "name": "Merkez",
+    "cityId": "2c4da51b-fd98-4625-8ce2-07a601005000"
+  },
+  {
+    "id": "de226676-a457-4333-bd43-d5ba16d3e215",
+    "name": "Sivaslı",
+    "cityId": "2c4da51b-fd98-4625-8ce2-07a601005000"
+  },
+  {
+    "id": "83b54e12-e780-450d-b700-91eebb0b961a",
+    "name": "Ulubey",
+    "cityId": "2c4da51b-fd98-4625-8ce2-07a601005000"
+  },
+  {
+    "id": "62855334-ae94-483b-8b0a-b8f89e14bcef",
+    "name": "Bahçesaray",
+    "cityId": "afc1afe4-d4a7-46ac-93f7-a61dcdd9d24e"
+  },
+  {
+    "id": "4de258f2-e44b-459b-9c2b-38c0b17c12fb",
+    "name": "Başkale",
+    "cityId": "afc1afe4-d4a7-46ac-93f7-a61dcdd9d24e"
+  },
+  {
+    "id": "4e02dc09-426e-4f75-a8c6-3912f10a80df",
+    "name": "Çaldıran",
+    "cityId": "afc1afe4-d4a7-46ac-93f7-a61dcdd9d24e"
+  },
+  {
+    "id": "b1603490-c211-4707-9c54-aa6a892fd81f",
+    "name": "Çatak",
+    "cityId": "afc1afe4-d4a7-46ac-93f7-a61dcdd9d24e"
+  },
+  {
+    "id": "4500a8f7-7c3e-49dc-a2f4-d29f195b774f",
+    "name": "Edremit",
+    "cityId": "afc1afe4-d4a7-46ac-93f7-a61dcdd9d24e"
+  },
+  {
+    "id": "eb630273-8b01-47ed-bf6d-4ae209eaa2af",
+    "name": "Erciş",
+    "cityId": "afc1afe4-d4a7-46ac-93f7-a61dcdd9d24e"
+  },
+  {
+    "id": "1839a165-018a-417b-be55-dcbfece2a2f3",
+    "name": "Gevaş",
+    "cityId": "afc1afe4-d4a7-46ac-93f7-a61dcdd9d24e"
+  },
+  {
+    "id": "6f3f54f8-8769-4c71-97ae-9d98d41d8053",
+    "name": "Gürpınar",
+    "cityId": "afc1afe4-d4a7-46ac-93f7-a61dcdd9d24e"
+  },
+  {
+    "id": "20438341-6ade-495a-89c4-b83cfd4e9719",
+    "name": "İpekyolu",
+    "cityId": "afc1afe4-d4a7-46ac-93f7-a61dcdd9d24e"
+  },
+  {
+    "id": "f90f188a-beaa-479f-9341-15939368d583",
+    "name": "Muradiye",
+    "cityId": "afc1afe4-d4a7-46ac-93f7-a61dcdd9d24e"
+  },
+  {
+    "id": "c4b12f6e-f927-4e62-ad4d-e5f1d3033c19",
+    "name": "Özalp",
+    "cityId": "afc1afe4-d4a7-46ac-93f7-a61dcdd9d24e"
+  },
+  {
+    "id": "b9ebfd7c-5525-47b2-b728-70675e6731c9",
+    "name": "Saray",
+    "cityId": "afc1afe4-d4a7-46ac-93f7-a61dcdd9d24e"
+  },
+  {
+    "id": "e2543a51-21b1-4496-a0d4-67553a2205e8",
+    "name": "Tuşba",
+    "cityId": "afc1afe4-d4a7-46ac-93f7-a61dcdd9d24e"
+  },
+  {
+    "id": "91ce4bd7-b172-4337-9640-6b771ab30994",
+    "name": "Altınova",
+    "cityId": "803bc03b-fa89-4659-bc4e-abe11b9e8ad7"
+  },
+  {
+    "id": "734150a0-d4d7-43f6-84cc-e5b16f76f20e",
+    "name": "Armutlu",
+    "cityId": "803bc03b-fa89-4659-bc4e-abe11b9e8ad7"
+  },
+  {
+    "id": "a21ba70b-90dd-4185-b174-630ba8ddd198",
+    "name": "Çınarcık",
+    "cityId": "803bc03b-fa89-4659-bc4e-abe11b9e8ad7"
+  },
+  {
+    "id": "a1bd5e69-42e8-49d1-a491-2afa3cce143f",
+    "name": "Çiftlikköy",
+    "cityId": "803bc03b-fa89-4659-bc4e-abe11b9e8ad7"
+  },
+  {
+    "id": "6e768162-7721-4622-8bd7-9ccb401c4e32",
+    "name": "Merkez",
+    "cityId": "803bc03b-fa89-4659-bc4e-abe11b9e8ad7"
+  },
+  {
+    "id": "285bdbc4-db3e-43f9-b7cf-cfb259992a08",
+    "name": "Termal",
+    "cityId": "803bc03b-fa89-4659-bc4e-abe11b9e8ad7"
+  },
+  {
+    "id": "891488da-0d04-4b76-88d2-002306657ac7",
+    "name": "Akdağmadeni",
+    "cityId": "70745b7b-87b2-4d2b-a0cf-1f8472e12fef"
+  },
+  {
+    "id": "c89da341-66a2-4320-9018-dbe8a969ce62",
+    "name": "Aydıncık",
+    "cityId": "70745b7b-87b2-4d2b-a0cf-1f8472e12fef"
+  },
+  {
+    "id": "72e3c24c-deb4-4541-90f1-598f607224a7",
+    "name": "Boğazlıyan",
+    "cityId": "70745b7b-87b2-4d2b-a0cf-1f8472e12fef"
+  },
+  {
+    "id": "6dba2705-3550-4de4-a23c-d7e31926b1e3",
+    "name": "Çandır",
+    "cityId": "70745b7b-87b2-4d2b-a0cf-1f8472e12fef"
+  },
+  {
+    "id": "b8474c2b-6ac4-4b35-ae23-4bc4ed7723fc",
+    "name": "Çayıralan",
+    "cityId": "70745b7b-87b2-4d2b-a0cf-1f8472e12fef"
+  },
+  {
+    "id": "9e95a0cd-f7a5-411f-a76c-08328978644b",
+    "name": "Çekerek",
+    "cityId": "70745b7b-87b2-4d2b-a0cf-1f8472e12fef"
+  },
+  {
+    "id": "8069d6d6-790a-46c1-a757-07e53d2d977b",
+    "name": "Kadışehri",
+    "cityId": "70745b7b-87b2-4d2b-a0cf-1f8472e12fef"
+  },
+  {
+    "id": "e9054a2c-ce0d-4b9c-8d37-be328b3a0374",
+    "name": "Merkez",
+    "cityId": "70745b7b-87b2-4d2b-a0cf-1f8472e12fef"
+  },
+  {
+    "id": "57fde9db-c1f6-4876-af16-27d57b1a8913",
+    "name": "Saraykent",
+    "cityId": "70745b7b-87b2-4d2b-a0cf-1f8472e12fef"
+  },
+  {
+    "id": "d123dc77-6c4e-4c07-bc88-bf90ecdc9bb2",
+    "name": "Sarıkaya",
+    "cityId": "70745b7b-87b2-4d2b-a0cf-1f8472e12fef"
+  },
+  {
+    "id": "8692fb27-d759-46d6-bfb1-8e7feb003231",
+    "name": "Sorgun",
+    "cityId": "70745b7b-87b2-4d2b-a0cf-1f8472e12fef"
+  },
+  {
+    "id": "bea697d6-50e0-4343-b0ed-557df7b226e0",
+    "name": "Şefaatli",
+    "cityId": "70745b7b-87b2-4d2b-a0cf-1f8472e12fef"
+  },
+  {
+    "id": "7c92e831-a446-458f-972e-626e12fe90eb",
+    "name": "Yenifakılı",
+    "cityId": "70745b7b-87b2-4d2b-a0cf-1f8472e12fef"
+  },
+  {
+    "id": "19feb8ad-12e6-45e1-9eeb-09264a358cdb",
+    "name": "Yerköy",
+    "cityId": "70745b7b-87b2-4d2b-a0cf-1f8472e12fef"
+  },
+  {
+    "id": "a8198da9-7bcb-4238-82aa-5c8b21055490",
+    "name": "Alaplı",
+    "cityId": "f4f8de86-0b38-4d2f-86eb-32ee6b2321e3"
+  },
+  {
+    "id": "38adf566-07f5-4d0b-982e-21f4353f125d",
+    "name": "Çaycuma",
+    "cityId": "f4f8de86-0b38-4d2f-86eb-32ee6b2321e3"
+  },
+  {
+    "id": "57b50381-f90e-4ae9-9b02-10bc14caa859",
+    "name": "Devrek",
+    "cityId": "f4f8de86-0b38-4d2f-86eb-32ee6b2321e3"
+  },
+  {
+    "id": "46fcb40e-1967-4084-8dbf-4a27156866f0",
+    "name": "Ereğli",
+    "cityId": "f4f8de86-0b38-4d2f-86eb-32ee6b2321e3"
+  },
+  {
+    "id": "3d9a7ecd-b567-49e1-bce6-66394e42d1a0",
+    "name": "Gökçebey",
+    "cityId": "f4f8de86-0b38-4d2f-86eb-32ee6b2321e3"
+  },
+  {
+    "id": "609064f3-cf08-4f63-a774-2f44f1822867",
+    "name": "Kilimli",
+    "cityId": "f4f8de86-0b38-4d2f-86eb-32ee6b2321e3"
+  },
+  {
+    "id": "d8edb661-4196-457f-b19c-1800b5ada82b",
+    "name": "Kozlu",
+    "cityId": "f4f8de86-0b38-4d2f-86eb-32ee6b2321e3"
+  },
+  {
+    "id": "133ef6a8-8f1f-4c12-89ed-ea31fab592e2",
+    "name": "Merkez",
+    "cityId": "f4f8de86-0b38-4d2f-86eb-32ee6b2321e3"
+  }
+]

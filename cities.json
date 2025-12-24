@@ -1,0 +1,407 @@
+[
+  {
+    "id": "9cc75dac-977f-4a01-8087-e4116e70d806",
+    "code": "01",
+    "name": "Adana"
+  },
+  {
+    "id": "cf6b150a-3cb9-49cc-856f-261ab84a4fc2",
+    "code": "02",
+    "name": "Adıyaman"
+  },
+  {
+    "id": "31cda2f2-632c-480b-a3ba-da3fa15f738b",
+    "code": "03",
+    "name": "Afyonkarahisar"
+  },
+  {
+    "id": "9ff24049-3b43-4c73-991d-19e1eb2e564c",
+    "code": "04",
+    "name": "Ağrı"
+  },
+  {
+    "id": "356b182c-d875-46f1-b6b2-0ab5d8c69e1a",
+    "code": "68",
+    "name": "Aksaray"
+  },
+  {
+    "id": "e3908421-bbaa-4fda-835e-8cec29d5bf1d",
+    "code": "05",
+    "name": "Amasya"
+  },
+  {
+    "id": "63a0ed87-b2cc-4957-885c-aec518190ad4",
+    "code": "06",
+    "name": "Ankara"
+  },
+  {
+    "id": "93dcfbe3-c5e2-469f-98b5-4e4c98e88c69",
+    "code": "07",
+    "name": "Antalya"
+  },
+  {
+    "id": "4e820994-ca18-4757-b7ed-05d323c18040",
+    "code": "75",
+    "name": "Ardahan"
+  },
+  {
+    "id": "e50602be-f0ad-4f37-b1c7-5df916959f1d",
+    "code": "08",
+    "name": "Artvin"
+  },
+  {
+    "id": "4af06bdf-d077-4126-86c4-a30ad0a7f7a4",
+    "code": "09",
+    "name": "Aydın"
+  },
+  {
+    "id": "04b23187-9123-491f-8f94-feaeb2fa58d6",
+    "code": "10",
+    "name": "Balıkesir"
+  },
+  {
+    "id": "cc29c9b1-1246-4b76-9d5e-bb3f2db513ac",
+    "code": "74",
+    "name": "Bartın"
+  },
+  {
+    "id": "070f7574-18dc-4578-ab93-aadb83e50657",
+    "code": "72",
+    "name": "Batman"
+  },
+  {
+    "id": "89480c36-cf0f-4ae6-87cf-b14e4869c1e6",
+    "code": "69",
+    "name": "Bayburt"
+  },
+  {
+    "id": "f28afe6a-7e97-42ec-b21a-7d8950f02658",
+    "code": "11",
+    "name": "Bilecik"
+  },
+  {
+    "id": "d59380ad-3903-4635-b433-288c540d64e5",
+    "code": "12",
+    "name": "Bingöl"
+  },
+  {
+    "id": "b13db116-574e-4af3-a269-e574c5d76137",
+    "code": "13",
+    "name": "Bitlis"
+  },
+  {
+    "id": "f0b8a135-bf50-4221-b042-371627e2e15c",
+    "code": "14",
+    "name": "Bolu"
+  },
+  {
+    "id": "3d43f641-9423-4158-bbb8-d4c773196b83",
+    "code": "15",
+    "name": "Burdur"
+  },
+  {
+    "id": "288b9a09-554b-4588-b989-699d8b6017b9",
+    "code": "16",
+    "name": "Bursa"
+  },
+  {
+    "id": "52015c55-31a2-4a9c-8fdc-d5e1f55f71a2",
+    "code": "17",
+    "name": "Çanakkale"
+  },
+  {
+    "id": "ec6da5ab-03f6-4c9f-a86a-967d833fddec",
+    "code": "18",
+    "name": "Çankırı"
+  },
+  {
+    "id": "347771ff-b92f-4d99-bb06-9eb148508961",
+    "code": "19",
+    "name": "Çorum"
+  },
+  {
+    "id": "99695ae1-5541-482e-b078-cecc8c5c97e2",
+    "code": "20",
+    "name": "Denizli"
+  },
+  {
+    "id": "668a7d3b-0b85-4400-8516-be7e162843f8",
+    "code": "21",
+    "name": "Diyarbakır"
+  },
+  {
+    "id": "0cecec0c-bbdc-4a84-821f-c4cf771bb70b",
+    "code": "81",
+    "name": "Düzce"
+  },
+  {
+    "id": "08bfd33c-6d78-4958-a890-29091eb357ef",
+    "code": "22",
+    "name": "Edirne"
+  },
+  {
+    "id": "35439a7f-020d-4af2-9fc1-7f0f00acf19b",
+    "code": "23",
+    "name": "Elazığ"
+  },
+  {
+    "id": "6f1abf3f-723a-4906-aea7-74d90b0a46b0",
+    "code": "24",
+    "name": "Erzincan"
+  },
+  {
+    "id": "0eca5e61-06c2-458e-860d-08fec8a0c8b4",
+    "code": "25",
+    "name": "Erzurum"
+  },
+  {
+    "id": "bc16d811-0cf1-4331-a5c3-264e675cdd7e",
+    "code": "26",
+    "name": "Eskişehir"
+  },
+  {
+    "id": "76bc86f4-403d-4fe1-b427-ca5c5c1b7038",
+    "code": "27",
+    "name": "Gaziantep"
+  },
+  {
+    "id": "23ade6e4-3bc1-4959-9b9b-4dbf97cb8b05",
+    "code": "28",
+    "name": "Giresun"
+  },
+  {
+    "id": "f2f9e0b5-0ee7-416b-b998-2b10917b9cf4",
+    "code": "29",
+    "name": "Gümüşhane"
+  },
+  {
+    "id": "41bc52cd-5c70-454b-8401-bb9fd18212f7",
+    "code": "30",
+    "name": "Hakkari"
+  },
+  {
+    "id": "ac8c14eb-9674-43bb-83b9-826a08a6c666",
+    "code": "31",
+    "name": "Hatay"
+  },
+  {
+    "id": "9f5224a5-9b5a-4432-9b57-7c21538baff9",
+    "code": "76",
+    "name": "Iğdır"
+  },
+  {
+    "id": "3ff45819-a93a-4fd5-bd7e-bb879ef618b7",
+    "code": "32",
+    "name": "Isparta"
+  },
+  {
+    "id": "8086828b-94c4-4da3-b5c8-43d20988fea0",
+    "code": "34",
+    "name": "İstanbul"
+  },
+  {
+    "id": "dfd40fec-0f97-41a2-af07-876193faa874",
+    "code": "35",
+    "name": "İzmir"
+  },
+  {
+    "id": "caa7e3a4-de26-4208-b993-16310e9749c7",
+    "code": "46",
+    "name": "Kahramanmaraş"
+  },
+  {
+    "id": "dcc2e5be-e8d5-456c-86b7-d9c0505bb065",
+    "code": "78",
+    "name": "Karabük"
+  },
+  {
+    "id": "497b063a-4ca3-40be-b9d5-d9ab70b27944",
+    "code": "70",
+    "name": "Karaman"
+  },
+  {
+    "id": "75c7ae96-ef9b-4a4c-bfbb-9acb81d1c078",
+    "code": "36",
+    "name": "Kars"
+  },
+  {
+    "id": "4235cc3b-33a0-4c13-9ab8-f2848bbd4f99",
+    "code": "37",
+    "name": "Kastamonu"
+  },
+  {
+    "id": "c90ab6c6-55a1-4ad3-87db-1fbc2157be17",
+    "code": "38",
+    "name": "Kayseri"
+  },
+  {
+    "id": "e31dbb90-dc4a-4c90-b613-d6f17f6ccede",
+    "code": "71",
+    "name": "Kırıkkale"
+  },
+  {
+    "id": "95f081cc-6964-487c-a3d4-4a5f5bc8bc17",
+    "code": "39",
+    "name": "Kırklareli"
+  },
+  {
+    "id": "4c9f45ac-9a11-4b5c-b899-ab96e84271e0",
+    "code": "40",
+    "name": "Kırşehir"
+  },
+  {
+    "id": "0100d6d1-151c-41c9-8636-e4aad4d4a9dc",
+    "code": "79",
+    "name": "Kilis"
+  },
+  {
+    "id": "2a074ccc-7ff3-4fc3-be61-63ede6c7a5b5",
+    "code": "41",
+    "name": "Kocaeli"
+  },
+  {
+    "id": "3df1a81a-fc0e-41a3-a221-add8db806b22",
+    "code": "42",
+    "name": "Konya"
+  },
+  {
+    "id": "77cfeae0-3c4e-49ee-932c-763e9279aec5",
+    "code": "43",
+    "name": "Kütahya"
+  },
+  {
+    "id": "b0c7a183-61fb-4f61-99ea-3a1081057aec",
+    "code": "44",
+    "name": "Malatya"
+  },
+  {
+    "id": "42e73cc3-099d-44ac-86b6-428cf63bde28",
+    "code": "45",
+    "name": "Manisa"
+  },
+  {
+    "id": "89330d19-0f1a-49e6-87c6-0ccb88bde1b8",
+    "code": "47",
+    "name": "Mardin"
+  },
+  {
+    "id": "530d1321-4bab-4ca9-b8f2-60e6f782fac1",
+    "code": "33",
+    "name": "Mersin"
+  },
+  {
+    "id": "6d264b90-af93-4edc-8bcc-b41f82d7a6c7",
+    "code": "48",
+    "name": "Muğla"
+  },
+  {
+    "id": "282b585b-9df4-4e91-a91d-8d9da20184ff",
+    "code": "49",
+    "name": "Muş"
+  },
+  {
+    "id": "31642fff-4329-48e2-9f01-416601fadc25",
+    "code": "50",
+    "name": "Nevşehir"
+  },
+  {
+    "id": "e7c67691-7f25-4884-8601-cdc3fc23763a",
+    "code": "51",
+    "name": "Niğde"
+  },
+  {
+    "id": "c9501aa4-a7c7-4917-9bd6-ffcca47987d3",
+    "code": "52",
+    "name": "Ordu"
+  },
+  {
+    "id": "574c44f7-c0c4-4d3b-928d-16d2e86401ad",
+    "code": "80",
+    "name": "Osmaniye"
+  },
+  {
+    "id": "bad9be30-330b-4c3c-9043-c110c83f570b",
+    "code": "53",
+    "name": "Rize"
+  },
+  {
+    "id": "aa604a60-6446-4c35-a60e-31085d7f89a9",
+    "code": "54",
+    "name": "Sakarya"
+  },
+  {
+    "id": "ee377b0f-1241-49d9-aaf4-b6d392609bdd",
+    "code": "55",
+    "name": "Samsun"
+  },
+  {
+    "id": "e5aa2f4f-9f93-44d5-8041-7d7a3b27c61f",
+    "code": "56",
+    "name": "Siirt"
+  },
+  {
+    "id": "aec79c15-ff86-4ff5-81e0-b5a53defa8a1",
+    "code": "57",
+    "name": "Sinop"
+  },
+  {
+    "id": "409a54be-c0b6-4bf2-869e-a908b37fc0cf",
+    "code": "58",
+    "name": "Sivas"
+  },
+  {
+    "id": "04676348-fb8c-484e-aeb9-4d30091b1f78",
+    "code": "63",
+    "name": "Şanlıurfa"
+  },
+  {
+    "id": "d57213e8-c0d2-44ad-a073-1f487a1da414",
+    "code": "73",
+    "name": "Şırnak"
+  },
+  {
+    "id": "81de9320-5ee8-4ad9-8dd7-1f7838cb89cf",
+    "code": "59",
+    "name": "Tekirdağ"
+  },
+  {
+    "id": "46e861f2-fb30-4671-a571-7ca80003b7d6",
+    "code": "60",
+    "name": "Tokat"
+  },
+  {
+    "id": "da3791d4-c438-4a11-a46c-e3272e480b72",
+    "code": "61",
+    "name": "Trabzon"
+  },
+  {
+    "id": "33054197-5f15-48a4-9ead-731abc2431fe",
+    "code": "62",
+    "name": "Tunceli"
+  },
+  {
+    "id": "2c4da51b-fd98-4625-8ce2-07a601005000",
+    "code": "64",
+    "name": "Uşak"
+  },
+  {
+    "id": "afc1afe4-d4a7-46ac-93f7-a61dcdd9d24e",
+    "code": "65",
+    "name": "Van"
+  },
+  {
+    "id": "803bc03b-fa89-4659-bc4e-abe11b9e8ad7",
+    "code": "77",
+    "name": "Yalova"
+  },
+  {
+    "id": "70745b7b-87b2-4d2b-a0cf-1f8472e12fef",
+    "code": "66",
+    "name": "Yozgat"
+  },
+  {
+    "id": "f4f8de86-0b38-4d2f-86eb-32ee6b2321e3",
+    "code": "67",
+    "name": "Zonguldak"
+  }
+]
